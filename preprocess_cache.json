@@ -94932,5 +94932,320 @@
     "all_sectors_in_article": [
       "00"
     ]
+  },
+  "6126c535e9edca89e514c3d0d73dd9ed": {
+    "feed": "Politie.nl",
+    "title": "Getuigenoproep steekincident Westblaak",
+    "url": "https://www.politie.nl/nieuws/2026/november/29/07-getuigenoproep-steekincident-westblaak.html",
+    "published": "Sun, 29 Nov 2026 09:35:00 GMT",
+    "summary": "In de nacht van zaterdag 28 naar zondag 29 november heeft er een steekincident plaatsgevonden op de Westblaak. Hierbij is één persoon gewond geraakt. Er is nog niemand aangehouden en de politie doet onderzoek.",
+    "full_text": "Rond 01.00 uur krijgt de politie een melding van een steekincident. Wanneer agenten aankomen treffen zij een 22-jarige man uit Rotterdam aan met enkele verwondingen. De man is aanspreekbaar en wordt dan door ambulance vervoerd naar het ziekenhuis voor behandeling aan zijn verwondingen. Wat er precies is gebeurd is tot nu toe onduidelijk. Heeft u iets gezien of gehoord op of in de omgeving van de Westblaak rond het tijdstip van het incident? Heeft u een dashcam waar eventueel iets opvallends op staat en u heeft nog niet met ons gesproken? Neem dan contact met ons op via onderstaande gegevens.",
+    "scraped_at": "2026-11-29T11:42:57.337486Z",
+    "id": "38f53021baaa04b8fd34f593ece097c99016aa535e32e9aa767976c0d171c57f",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/november/29/07-getuigenoproep-steekincident-westblaak.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Rond 01.00 uur krijgt de politie een melding van een steekincident. Wanneer agenten aankomen treffen zij een 22-jarige man uit Rotterdam aan met enkele verwondingen. De man is aanspreekbaar en wordt dan door ambulance vervoerd naar het ziekenhuis voor behandeling aan zijn verwondingen. Wat er precies is gebeurd is tot nu toe onduidelijk. Heeft u iets gezien of gehoord op of in de omgeving van de Westblaak rond het tijdstip van het incident? Heeft u een dashcam waar eventueel iets opvallends op staat en u heeft nog niet met ons gesproken? Neem dan contact met ons op via onderstaande gegevens.",
+    "locations": [
+      "Rotterdam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Rotterdam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "86",
+      "sector_name": "Human health activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Westblaak",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "86"
+    ]
+  },
+  "38ea7674306c9dc7028e078e6084d6bd": {
+    "feed": "L1 Nieuws",
+    "title": "Zorgen om vermiste hoogzwangere vrouw (23) uit Heerlen",
+    "url": "https://www.l1nieuws.nl/nieuws/3279598/zorgen-om-vermiste-hoogzwangere-vrouw-23-uit-heerlen",
+    "published": "Sat, 28 Nov 2026 14:50:01 GMT",
+    "summary": "Een hoogzwangere 23-jarige vrouw uit Heerlen is sinds vrijdag vermist.",
+    "full_text": "Een hoogzwangere 23-jarige vrouw uit Heerlen is sinds vrijdag vermist. \"We maken ons zorgen om haar welzijn\", zegt de politie. De 23-jarige Sara werd vrijdag voor het laatst gezien in Heerlen. Ze is volgens de politie vertrokken in een zwarte jas, oversized hoodie waar Miami op gedrukt staat, een joggingbroek en roze crop top. Ook deelt de politie een foto van de vrouw. \"We komen graag in contact met u als u meer informatie heeft over haar vertrek en over haar huidige verblijfplaats\", aldus de politie. Waar de vrouw voor het laatst is gezien, wordt niet gemeld.",
+    "scraped_at": "2026-11-29T11:43:05.655075Z",
+    "id": "c91ab425bb40dbb15d3cde22798f8c3fb480d9c3ef999a39536b0ee10ad65cdc",
+    "canonical_url": "https://www.l1nieuws.nl/nieuws/3279598/zorgen-om-vermiste-hoogzwangere-vrouw-23-uit-heerlen",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een hoogzwangere 23-jarige vrouw uit Heerlen is sinds vrijdag vermist. \"We maken ons zorgen om haar welzijn\", zegt de politie. De 23-jarige Sara werd vrijdag voor het laatst gezien in Heerlen. Ze is volgens de politie vertrokken in een zwarte jas, oversized hoodie waar Miami op gedrukt staat, een joggingbroek en roze crop top. Ook deelt de politie een foto van de vrouw. \"We komen graag in contact met u als u meer informatie heeft over haar vertrek en over haar huidige verblijfplaats\", aldus de politie. Waar de vrouw voor het laatst is gezien, wordt niet gemeld.",
+    "locations": [
+      "Heerlen",
+      "Heerlen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Heerlen",
+        "NL"
+      ],
+      [
+        "Heerlen",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "dc308ee57f819c5a3e16512bcfced824": {
+    "feed": "RTV Noord",
+    "title": "Groningse oud-rechtenstudent staat terecht voor het maken van bangalijsten",
+    "url": "https://www.rtvnoord.nl/misdaad/1455931/groningse-oud-rechtenstudent-staat-terecht-voor-het-maken-van-bangalijsten",
+    "published": "Sun, 29 Nov 2026 09:00:00 GMT",
+    "summary": "De Groningse oud-rechtenstudent Quincy V. (28) moet zich dinsdag en woensdag verantwoorden voor drie strafrechters in Utrecht. V. heeft zich volgens het Openbaar Ministerie schuldig gemaakt aan dwang en doxing, het openbaar maken van iemands persoonlijke gegevens. Er liggen 21 aangiftes tegen hem voor het maken van bangalijsten.",
+    "full_text": "De Groningse oud-rechtenstudent Quincy V. (28) moet zich dinsdag en woensdag verantwoorden voor drie strafrechters in Utrecht. V. heeft zich volgens het Openbaar Ministerie schuldig gemaakt aan dwang en doxing, het openbaar maken van iemands persoonlijke gegevens. Er liggen 21 aangiftes tegen hem voor het maken van bangalijsten. Hoe komt een ooit veelbelovende rechtenstudent in Groningen op het idee om een bangalijst te maken? Die vraag komt komende week aan de orde in de rechtbank in Utrecht, waar Quincy V. terechtstaat. Het verhaal begint in maart 2024. Dan komt er een powerpointpresentatie online, gemaakt door leden van het Utrechtsch Studenten Corps (USC), de Utrechtse evenknie van het Groningse Vindicat. In de ‘Grietenpresentatie jaartje 23’ werden seksuele prestaties van zo’n dertig vrouwen besproken, met daarbij persoonsgegevens en foto’s van de vrouwen. Twee weken na deze lijst komt er op berichtenservice Telegram een tweede lijst online. Opnieuw gaat het om een lijst met persoonlijke gegevens, foto’s en bedprestaties van jonge vrouwen uit de omgeving van Utrecht. In grof taalgebruik worden opmerkingen gemaakt over de uiterlijke kenmerken van de vrouwen. Die lijst gaat online rond in verschillende appgroepen en wordt door duizenden mensen bekeken. In een begeleidende brief bij deze lijst wordt verwezen naar de commotie rondom de ‘Grietenpresentatie’. Er staat: ‘Om het corps te beschermen en de woorden kracht bij te zetten publiceren wij deze slettenlijst.’ Ook sommeert de maker – later blijkt het om Quincy V. te gaan – de vrouwen op de lijst geen media-aandacht te zoeken. Uit onderzoek blijkt dat de tweede lijst helemaal niet afkomstig is van het Utrechtse corps. Dat schrijft advocaat Ina Brouwer in haar boek ‘Klik, deel, verneder, verwoest’ over de bangalijsten uit 2024. Er blijkt een ‘lone wolf’, iemand die zelfstandig handelt, achter te zitten. Brouwer beschrijft dat een van de vrouwen op de lijst opmerkt dat haar foto afkomstig is van een website waar ze zich eerder heeft ingeschreven. Op die website worden studentenkamers aangeboden waarop tegen betaling van abonnementsgeld kan worden gereageerd. De site is van V. en blijkt nep te zijn; er werden helemaal geen kamers verhuurd. Ondertussen komen er meer lijsten online. Op een derde lijst, die ook via Telegram wordt gedeeld, staan nog meer namen. De lijsten kunnen in de Telegramgroep ‘Bangalijst Utrecht’ worden gedownload. Dat gebeurt duizenden keren. Opvallend is dat V. in deze Telegramgroep ook oproept om meer namen op de lijst te zetten. Tegen betaling kunnen leden vrouwennamen aandragen om die te ‘exposen’, oftewel openbaar te maken. Het is dus een bangalijst met commerciële doeleinden. ‘Wraak nemen op een chick? Stuur ons een bericht met contactgegevens en foto’s en voor een kleine vergoeding exposen wij haar. Succes gegarandeerd’, schrijft hij. Niet veel later wordt er een vierde bangalijst gepubliceerd. Advocaat Brouwer, die onder andere slachtoffers van de eerste bangalijst heeft bijgestaan, ontvangt daarbij een dreigmail, zo schrijft ze in haar boek. In de mail staat dat Brouwer 10.000 euro aan crypto moet betalen en moet stoppen met haar werk in deze zaak, anders worden er nog meer lijsten openbaar gemaakt. Inmiddels is het de zomer van 2024. V. wordt aangehouden en verhoord. In totaal zit hij zes weken vast, daarna mag hij zijn rechtszaak in vrijheid afwachten. Er zijn 21 aangiftes tegen hem gedaan, waarvan negentien door vrouwen die op de lijsten staan, één door Brouwer en één door het USC, omdat V. zich voordeed als lid en bangalijsten maakte. V. was een actieve rechtenstudent aan de Rijksuniversiteit Groningen. Zijn bachelor had hij afgerond, tijdens het maken van de bangalijsten deed hij meerdere masteropleidingen. Hij was een bekend gezicht bij rechtenstudenten. Bij verschillende studieverenigingen had hij bestuursposities en hij was lid van de faculteitsraad van de rechtenfaculteit. Ook gaf hij bijles aan rechtenstudenten. Vroegere vrienden van V. omschrijven hem als ‘iemand die randjes opzoekt’ en ‘intimiderend over kan komen’. Hij is volgens hen iemand die commercieel is ingesteld. ‘Hij rook geld’, zegt een van hen. ‘Hij kan goed praten, en overvalt mensen daar soms mee’, beschrijft een andere oude vriend. ‘Ik wist dat hij die site voor kamerverhuur had en hij heeft weleens laten vallen dat daar wat problemen mee waren. Maar ik wist niet dat die site nep was. Hij had het over een legaal verdienmodel.’ Advocaat Claartje van Keulen laat namens V. weten dat hij 'veel wroeging heeft over wat hij heeft gedaan en hij wil ook richting de benadeelde partijen benadrukken en uitleggen onder welke omstandigheden hij destijds heeft gehandeld'. Wat V. momenteel doet, weten zijn voormalige Groningse vrienden niet. Advocaat Brouwer wil niet ingaan op vragen over de slachtoffers van V. die ze bijstaat. ‘De meesten blijven liever anoniem, omdat ze het oprakelen van de zaak niet prettig vinden’, mailt ze. ‘Een aantal van hen zal bij de inhoudelijke behandeling aanwezig zijn.’ Brouwer laat verder weten dat zij zelf een schadevergoeding eist, omdat V. haar ook zou hebben bedreigd en afgeperst. ‘Ik vind dat er een duidelijke grens moet zijn, omdat dit niet alleen individueel maar ook maatschappelijk schadelijke gevolgen heeft.’ De rechtbank in Utrecht heeft twee dagen uitgetrokken voor de zaak. Dinsdag en woensdag zal waarschijnlijk meer duidelijk worden over de toedracht.",
+    "scraped_at": "2026-11-29T11:43:44.671365Z",
+    "id": "3946d196099c73fe04a85e3ffb05709890cf8a8bda2cf435fdf312a104f4e386",
+    "canonical_url": "https://www.rtvnoord.nl/misdaad/1455931/groningse-oud-rechtenstudent-staat-terecht-voor-het-maken-van-bangalijsten",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De Groningse oud-rechtenstudent Quincy V. (28) moet zich dinsdag en woensdag verantwoorden voor drie strafrechters in Utrecht. V. heeft zich volgens het Openbaar Ministerie schuldig gemaakt aan dwang en doxing, het openbaar maken van iemands persoonlijke gegevens. Er liggen 21 aangiftes tegen hem voor het maken van bangalijsten. Hoe komt een ooit veelbelovende rechtenstudent in Groningen op het idee om een bangalijst te maken? Die vraag komt komende week aan de orde in de rechtbank in Utrecht, waar Quincy V. terechtstaat. Het verhaal begint in maart 2024. Dan komt er een powerpointpresentatie online, gemaakt door leden van het Utrechtsch Studenten Corps (USC), de Utrechtse evenknie van het Groningse Vindicat. In de ‘Grietenpresentatie jaartje 23’ werden seksuele prestaties van zo’n dertig vrouwen besproken, met daarbij persoonsgegevens en foto’s van de vrouwen. Twee weken na deze lijst komt er op berichtenservice Telegram een tweede lijst online. Opnieuw gaat het om een lijst met persoonlijke gegevens, foto’s en bedprestaties van jonge vrouwen uit de omgeving van Utrecht. In grof taalgebruik worden opmerkingen gemaakt over de uiterlijke kenmerken van de vrouwen. Die lijst gaat online rond in verschillende appgroepen en wordt door duizenden mensen bekeken. In een begeleidende brief bij deze lijst wordt verwezen naar de commotie rondom de ‘Grietenpresentatie’. Er staat: ‘Om het corps te beschermen en de woorden kracht bij te zetten publiceren wij deze slettenlijst.’ Ook sommeert de maker – later blijkt het om Quincy V. te gaan – de vrouwen op de lijst geen media-aandacht te zoeken. Uit onderzoek blijkt dat de tweede lijst helemaal niet afkomstig is van het Utrechtse corps. Dat schrijft advocaat Ina Brouwer in haar boek ‘Klik, deel, verneder, verwoest’ over de bangalijsten uit 2024. Er blijkt een ‘lone wolf’, iemand die zelfstandig handelt, achter te zitten. Brouwer beschrijft dat een van de vrouwen op de lijst opmerkt dat haar foto afkomstig is van een website waar ze zich eerder heeft ingeschreven. Op die website worden studentenkamers aangeboden waarop tegen betaling van abonnementsgeld kan worden gereageerd. De site is van V. en blijkt nep te zijn; er werden helemaal geen kamers verhuurd. Ondertussen komen er meer lijsten online. Op een derde lijst, die ook via Telegram wordt gedeeld, staan nog meer namen. De lijsten kunnen in de Telegramgroep ‘Bangalijst Utrecht’ worden gedownload. Dat gebeurt duizenden keren. Opvallend is dat V. in deze Telegramgroep ook oproept om meer namen op de lijst te zetten. Tegen betaling kunnen leden vrouwennamen aandragen om die te ‘exposen’, oftewel openbaar te maken. Het is dus een bangalijst met commerciële doeleinden. ‘Wraak nemen op een chick? Stuur ons een bericht met contactgegevens en foto’s en voor een kleine vergoeding exposen wij haar. Succes gegarandeerd’, schrijft hij. Niet veel later wordt er een vierde bangalijst gepubliceerd. Advocaat Brouwer, die onder andere slachtoffers van de eerste bangalijst heeft bijgestaan, ontvangt daarbij een dreigmail, zo schrijft ze in haar boek. In de mail staat dat Brouwer 10.000 euro aan crypto moet betalen en moet stoppen met haar werk in deze zaak, anders worden er nog meer lijsten openbaar gemaakt. Inmiddels is het de zomer van 2024. V. wordt aangehouden en verhoord. In totaal zit hij zes weken vast, daarna mag hij zijn rechtszaak in vrijheid afwachten. Er zijn 21 aangiftes tegen hem gedaan, waarvan negentien door vrouwen die op de lijsten staan, één door Brouwer en één door het USC, omdat V. zich voordeed als lid en bangalijsten maakte. V. was een actieve rechtenstudent aan de Rijksuniversiteit Groningen. Zijn bachelor had hij afgerond, tijdens het maken van de bangalijsten deed hij meerdere masteropleidingen. Hij was een bekend gezicht bij rechtenstudenten. Bij verschillende studieverenigingen had hij bestuursposities en hij was lid van de faculteitsraad van de rechtenfaculteit. Ook gaf hij bijles aan rechtenstudenten. Vroegere vrienden van V. omschrijven hem als ‘iemand die randjes opzoekt’ en ‘intimiderend over kan komen’. Hij is volgens hen iemand die commercieel is ingesteld. ‘Hij rook geld’, zegt een van hen. ‘Hij kan goed praten, en overvalt mensen daar soms mee’, beschrijft een andere oude vriend. ‘Ik wist dat hij die site voor kamerverhuur had en hij heeft weleens laten vallen dat daar wat problemen mee waren. Maar ik wist niet dat die site nep was. Hij had het over een legaal verdienmodel.’ Advocaat Claartje van Keulen laat namens V. weten dat hij 'veel wroeging heeft over wat hij heeft gedaan en hij wil ook richting de benadeelde partijen benadrukken en uitleggen onder welke omstandigheden hij destijds heeft gehandeld'. Wat V. momenteel doet, weten zijn voormalige Groningse vrienden niet. Advocaat Brouwer wil niet ingaan op vragen over de slachtoffers van V. die ze bijstaat. ‘De meesten blijven liever anoniem, omdat ze het oprakelen van de zaak niet prettig vinden’, mailt ze. ‘Een aantal van hen zal bij de inhoudelijke behandeling aanwezig zijn.’ Brouwer laat verder weten dat zij zelf een schadevergoeding eist, omdat V. haar ook zou hebben bedreigd en afgeperst. ‘Ik vind dat er een duidelijke grens moet zijn, omdat dit niet alleen individueel maar ook maatschappelijk schadelijke gevolgen heeft.’ De rechtbank in Utrecht heeft twee dagen uitgetrokken voor de zaak. Dinsdag en woensdag zal waarschijnlijk meer duidelijk worden over de toedracht.",
+    "locations": [
+      "Utrecht"
+    ],
+    "country": "NL",
+    "country_score": 0.6666666666666666,
+    "country_evidence": [
+      [
+        "Utrecht",
+        "NL"
+      ],
+      [
+        "Groningen",
+        "DE"
+      ],
+      [
+        "Utrecht",
+        "NL"
+      ],
+      [
+        "Utrecht",
+        "NL"
+      ],
+      [
+        "Keulen",
+        "DE"
+      ],
+      [
+        "Utrecht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.7071353920954992,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Quincy V.",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Quincy V.",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "USC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "lone wolf’",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "euro aan crypto",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "USC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Rijksuniversiteit Groningen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "d8efb77ba494bedbe79ee8c1db748508": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws: Auto belandt in sloot bij Marum",
+    "url": "https://www.rtvnoord.nl/112/1456168/112-nieuws-auto-belandt-in-sloot-bij-marum",
+    "published": "Sun, 29 Nov 2026 06:28:09 GMT",
+    "summary": "In dit 112-blog houden we je deze zondag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Een auto is afgelopen nacht rond 03.00 in een sloot beland aan de Postdijk in Marum. De auto raakte van de weg en kwam in de slootwal tot stilstand. Toen de politie arriveerde was de bestuurder niet meer bij het voertuig aanwezig. De auto is door een bergingsbedrijf uit de sloot gehaald.",
+    "scraped_at": "2026-11-29T11:43:46.247297Z",
+    "id": "b9e983b3c547d25dd484008db4d27ea67d3d11b1f9c33bd638cbf866be1dcf70",
+    "canonical_url": "https://www.rtvnoord.nl/112/1456168/112-nieuws-auto-belandt-in-sloot-bij-marum",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Een auto is afgelopen nacht rond 03.00 in een sloot beland aan de Postdijk in Marum. De auto raakte van de weg en kwam in de slootwal tot stilstand. Toen de politie arriveerde was de bestuurder niet meer bij het voertuig aanwezig. De auto is door een bergingsbedrijf uit de sloot gehaald.",
+    "locations": [
+      "Marum"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Marum",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "7a93e010184add80d6cf2123bb3e2853": {
+    "feed": "RTV Noord",
+    "title": "Rijkswaterstaat stopt voorlopig met ‘asfaltbotox’ uit Hoogkerk na gladde snelwegen",
+    "url": "https://www.rtvnoord.nl/economie/1455979/rijkswaterstaat-stopt-voorlopig-met-asfaltbotox-uit-hoogkerk-na-gladde-snelwegen",
+    "published": "Sat, 28 Nov 2026 06:00:00 GMT",
+    "summary": "De behandeling van asfalt met een ‘verjongingscrème’ ligt in heel het land stil. Rijkswaterstaat constateerde op onder meer twee stukken van de A7 dat het wegdek na aanbrengen van het product van ESHA in Hoogkerk te glad was. De fabrikant zegt dat het niet aan het product ligt, maar aan het wegdek zelf.",
+    "full_text": "De behandeling van asfalt met een ‘verjongingscrème’ ligt in heel het land stil. Rijkswaterstaat constateerde op onder meer twee stukken van de A7 dat het wegdek na aanbrengen van het product van ESHA in Hoogkerk te glad was. De fabrikant zegt dat het niet aan het product ligt, maar aan het wegdek zelf. Zolang het niet duidelijk is waardoor het wegdek glad is waar het asfaltbotox is aangebracht, mag het product - Pentack - even niet worden toegepast. Het leek een uitstekend idee. Door een verjongingscrème in de poriën van ZOAB - Zeer Open Asfalt Beton - te laten lopen zou de levensduur van een weg met zo’n vier jaar worden opgerekt. ZOAB wordt na verloop van tijd bros en laat dan steentjes los. Het materiaal van ESHA Infra Solutions repareert scheurtjes en maakt het bindmiddel dat steentjes bijeen houdt weer flexibel. De behandeling met Pentack scheelt enorm veel tijd en geld vergeleken met het gebruikelijke frezen en opnieuw aanbrengen van een deklaag. Een operatie die telkens ook nog voor verkeershinder zorgt. Na jarenlang testen en uitproberen van vergelijkbare producten van andere fabrikanten, gaf Rijkswaterstaat sinds 2022 ESHA opdracht meerdere delen van snelwegen in onder meer Zuid-Holland en Noord-Nederland met Pentack te behandelen. Dat gebeurt met een gepatenteerde machine die eerst een emulsie in het asfalt laat lopen, waarna er nog een laagje zandachtig materiaal overheen gaat. Rijkswaterstaat was ook van plan de crème grootschalig toe te passen. Het heeft dat na stroefheidstesten nu stilgelegd. ‘Na het aanbrengen van het middel bleek dat de normering qua stroefheid niet werd gehaald’, laat woordvoerder Anne van der Meer van Rijkswaterstaat weten. De snelheid werd op de te gladde plekken direct verlaagd naar 90 kilometer per uur. Dat gold op de A7, op de trajecten Groningen-Leek en Slochteren-Zuidbroek, in de richting van Winschoten. ‘Voorlopig zullen wij Pentack dus niet gebruiken, totdat duidelijk is waardoor de wegen glad zijn geworden’, aldus woordvoerder Van der Meer. Het glibberige wegdek heeft overigens niet tot ongelukken geleid, zegt Rijkswaterstaat, dat verrast is door de tegenvaller met de aanvankelijk veelbelovende behandelmethode. ‘Wij hebben eerder geen signalen gehad dat deze crème gladheid kon veroorzaken’, aldus Van der Meer. ‘Het middel is goedgekeurd, omdat destijds uit de tests kwam dat de weg voldoende stroef zou blijven. We moeten nu dus uitzoeken waarom dat nu toch niet zo was.’ Dat doet Rijkswaterstaat samen met ESHA, dat nog altijd het volste vertrouwen heeft in het product. ’We hebben het ontwikkeld na jaren onderzoek en testen, samen met Rijkswaterstaat, TNO en de TU Delft’, verklaart ESHA-directeur Jan Fokko Nijdam. Hij blijft overtuigd van de werking van zijn product. Dat een deklaag wat gladder is na behandeling met het middel klopt, zegt Nijdam. Maar dat is volgens hem een uur of drie nadat de crème is aangebracht weer voorbij. Daarna is het wegdek even stroef of glad als voor het behandelproces, stelt hij. En daar zit volgens Nijdam de crux. ‘Voordat wij aan de slag gaan horen wij van de aannemer data te krijgen over de aanvangsstroefheid. Vaak krijgen we die gegevens niet of niet op tijd. Dus dan starten we ergens zonder dat we echt voldoende weten of het wegdek voldoende stroef was.’ Plekken die nu als te glad worden aangewezen na behandeling waren dat volgens Nijdam dus voor die tijd ook al. Nijdam: ’De gladheid heeft nul met de verjongingscrème te maken. Het zit hem dus in de communicatie vooraf. De crème zelf verbetert of verslechtert de gladheid niet.’ Nijdam ziet de kwestie als een incident. Hij wijst erop dat het middel op tal van plekken geen enkel probleem veroorzaakt. Zo is recent de Zuidelijke Ring van Groningen ervan voorzien. ‘Tot volle tevredenheid’, aldus Nijdam. Veel gebeurt er momenteel overigens sowieso niet, vult Nijdam aan. Pas vanaf april, wanneer het warmer wordt en de lucht minder vochtig kan ESHA weer met de speciale crème aan de slag. Hij wijst er tenslotte op dat het gladheidsprobleem ook alleen speelt op snelwegen, waar de maximumsnelheid 120 kilometer per uur of soms meer is. Op provinciale wegen of wegen in beheer van gemeenten is het volgens Nijdam sowieso niet aan de orde.",
+    "scraped_at": "2026-11-29T11:43:54.712329Z",
+    "id": "16969ebca83a57daed844ed09d0b83230d15b3c740b51d7d3e458f1590c27f52",
+    "canonical_url": "https://www.rtvnoord.nl/economie/1455979/rijkswaterstaat-stopt-voorlopig-met-asfaltbotox-uit-hoogkerk-na-gladde-snelwegen",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De behandeling van asfalt met een ‘verjongingscrème’ ligt in heel het land stil. Rijkswaterstaat constateerde op onder meer twee stukken van de A7 dat het wegdek na aanbrengen van het product van ESHA in Hoogkerk te glad was. De fabrikant zegt dat het niet aan het product ligt, maar aan het wegdek zelf. Zolang het niet duidelijk is waardoor het wegdek glad is waar het asfaltbotox is aangebracht, mag het product - Pentack - even niet worden toegepast. Het leek een uitstekend idee. Door een verjongingscrème in de poriën van ZOAB - Zeer Open Asfalt Beton - te laten lopen zou de levensduur van een weg met zo’n vier jaar worden opgerekt. ZOAB wordt na verloop van tijd bros en laat dan steentjes los. Het materiaal van ESHA Infra Solutions repareert scheurtjes en maakt het bindmiddel dat steentjes bijeen houdt weer flexibel. De behandeling met Pentack scheelt enorm veel tijd en geld vergeleken met het gebruikelijke frezen en opnieuw aanbrengen van een deklaag. Een operatie die telkens ook nog voor verkeershinder zorgt. Na jarenlang testen en uitproberen van vergelijkbare producten van andere fabrikanten, gaf Rijkswaterstaat sinds 2022 ESHA opdracht meerdere delen van snelwegen in onder meer Zuid-Holland en Noord-Nederland met Pentack te behandelen. Dat gebeurt met een gepatenteerde machine die eerst een emulsie in het asfalt laat lopen, waarna er nog een laagje zandachtig materiaal overheen gaat. Rijkswaterstaat was ook van plan de crème grootschalig toe te passen. Het heeft dat na stroefheidstesten nu stilgelegd. ‘Na het aanbrengen van het middel bleek dat de normering qua stroefheid niet werd gehaald’, laat woordvoerder Anne van der Meer van Rijkswaterstaat weten. De snelheid werd op de te gladde plekken direct verlaagd naar 90 kilometer per uur. Dat gold op de A7, op de trajecten Groningen-Leek en Slochteren-Zuidbroek, in de richting van Winschoten. ‘Voorlopig zullen wij Pentack dus niet gebruiken, totdat duidelijk is waardoor de wegen glad zijn geworden’, aldus woordvoerder Van der Meer. Het glibberige wegdek heeft overigens niet tot ongelukken geleid, zegt Rijkswaterstaat, dat verrast is door de tegenvaller met de aanvankelijk veelbelovende behandelmethode. ‘Wij hebben eerder geen signalen gehad dat deze crème gladheid kon veroorzaken’, aldus Van der Meer. ‘Het middel is goedgekeurd, omdat destijds uit de tests kwam dat de weg voldoende stroef zou blijven. We moeten nu dus uitzoeken waarom dat nu toch niet zo was.’ Dat doet Rijkswaterstaat samen met ESHA, dat nog altijd het volste vertrouwen heeft in het product. ’We hebben het ontwikkeld na jaren onderzoek en testen, samen met Rijkswaterstaat, TNO en de TU Delft’, verklaart ESHA-directeur Jan Fokko Nijdam. Hij blijft overtuigd van de werking van zijn product. Dat een deklaag wat gladder is na behandeling met het middel klopt, zegt Nijdam. Maar dat is volgens hem een uur of drie nadat de crème is aangebracht weer voorbij. Daarna is het wegdek even stroef of glad als voor het behandelproces, stelt hij. En daar zit volgens Nijdam de crux. ‘Voordat wij aan de slag gaan horen wij van de aannemer data te krijgen over de aanvangsstroefheid. Vaak krijgen we die gegevens niet of niet op tijd. Dus dan starten we ergens zonder dat we echt voldoende weten of het wegdek voldoende stroef was.’ Plekken die nu als te glad worden aangewezen na behandeling waren dat volgens Nijdam dus voor die tijd ook al. Nijdam: ’De gladheid heeft nul met de verjongingscrème te maken. Het zit hem dus in de communicatie vooraf. De crème zelf verbetert of verslechtert de gladheid niet.’ Nijdam ziet de kwestie als een incident. Hij wijst erop dat het middel op tal van plekken geen enkel probleem veroorzaakt. Zo is recent de Zuidelijke Ring van Groningen ervan voorzien. ‘Tot volle tevredenheid’, aldus Nijdam. Veel gebeurt er momenteel overigens sowieso niet, vult Nijdam aan. Pas vanaf april, wanneer het warmer wordt en de lucht minder vochtig kan ESHA weer met de speciale crème aan de slag. Hij wijst er tenslotte op dat het gladheidsprobleem ook alleen speelt op snelwegen, waar de maximumsnelheid 120 kilometer per uur of soms meer is. Op provinciale wegen of wegen in beheer van gemeenten is het volgens Nijdam sowieso niet aan de orde.",
+    "locations": [
+      "Noord-Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Zuid-Holland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304617553614768,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "ESHA",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Pentack",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "ZOAB",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Zeer Open",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "ZOAB",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "ESHA Infra",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Solutions",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "flexibel",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Pentack",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "ESHA",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
   }
 }
