@@ -1922,5 +1922,17 @@
   "Marum": {
     "lat": 53.1442439,
     "lon": 6.2647308
+  },
+  "Midden-Groningen": {
+    "lat": 53.1846736,
+    "lon": 6.7795735
+  },
+  "Roderwolde": {
+    "lat": 53.1676143,
+    "lon": 6.4685809
+  },
+  "gemeente Hardenberg": {
+    "lat": 52.4846343,
+    "lon": 6.6389136
   }
 }

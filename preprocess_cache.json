@@ -95247,5 +95247,315 @@
     "all_sectors_in_article": [
       "00"
     ]
+  },
+  "d574a594a0bc01ffd50b55b740a68950": {
+    "feed": "Politie.nl",
+    "title": "Twee verdachten aangehouden voor illegale handel in geneesmiddelen",
+    "url": "https://www.politie.nl/nieuws/2026/november/30/twee-verdachten-aangehouden-voor-illegale-handel-in-geneesmiddelen.html",
+    "published": "Mon, 30 Nov 2026 11:21:00 GMT",
+    "summary": "De politie heeft zondag 22 november twee mannen aangehouden voor illegale handel in geneesmiddelen. In een auto en op twee locaties werden duizenden kamagra pillen en verboden geneesmiddelen aangetroffen. De geneesmiddelen zijn in beslag genomen.",
+    "full_text": "Agenten van de Eenheid Landelijke Expertise en Operaties controleerden zondag 22 november een auto op de A15 ter hoogte van Hardinxveld-Giessendam. In de achterbak van de auto zat een doos met daarin 12.000 kamagra pillen. De 67-jarige bestuurder uit gemeente Hardenberg werd aangehouden op verdenking van handel in geneesmiddelen en de pillen zijn in beslag genomen. Deze aanhouding gaf verdere aanwijzingen naar twee locaties. In een woning in Papendrecht trof de politie ruim 30.000 kamagra pillen aan en verboden geneesmiddelen. De geneesmiddelen zijn in beslag genomen en een man van 45 jaar uit Papendrecht werd aangehouden. Ook heeft de politie een bedrijfspand in Dordrecht doorzocht. De twee verdachten zijn inmiddels heengezonden, maar blijven verdachten in het onderzoek.",
+    "scraped_at": "2026-11-30T13:10:01.619071Z",
+    "id": "26f47262d08cdbfd48c83b2963e3d62c07868948f5edbd307631f7fb922d1fe8",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/november/30/twee-verdachten-aangehouden-voor-illegale-handel-in-geneesmiddelen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Agenten van de Eenheid Landelijke Expertise en Operaties controleerden zondag 22 november een auto op de A15 ter hoogte van Hardinxveld-Giessendam. In de achterbak van de auto zat een doos met daarin 12.000 kamagra pillen. De 67-jarige bestuurder uit gemeente Hardenberg werd aangehouden op verdenking van handel in geneesmiddelen en de pillen zijn in beslag genomen. Deze aanhouding gaf verdere aanwijzingen naar twee locaties. In een woning in Papendrecht trof de politie ruim 30.000 kamagra pillen aan en verboden geneesmiddelen. De geneesmiddelen zijn in beslag genomen en een man van 45 jaar uit Papendrecht werd aangehouden. Ook heeft de politie een bedrijfspand in Dordrecht doorzocht. De twee verdachten zijn inmiddels heengezonden, maar blijven verdachten in het onderzoek.",
+    "locations": [
+      "Hardinxveld-Giessendam",
+      "gemeente Hardenberg",
+      "Papendrecht",
+      "Dordrecht"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Hardinxveld-Giessendam",
+        "NL"
+      ],
+      [
+        "gemeente Hardenberg",
+        "NL"
+      ],
+      [
+        "Papendrecht",
+        "NL"
+      ],
+      [
+        "Dordrecht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Landelijke Expertise",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "doos",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "944a40d978f25849ef335493672baa1c": {
+    "feed": "Politie.nl",
+    "title": "Zelfgemaakt vuurwerk in woning Enkhuizen, verdachte aangehouden.",
+    "url": "https://www.politie.nl/nieuws/2026/november/30/04-zelfgemaakt-vuurwerk-in-woning-enkhuizen-verdachte-aangehouden.html",
+    "published": "Mon, 30 Nov 2026 10:05:00 GMT",
+    "summary": "Een 27-jarige man uit Enkhuizen is op 28 november 2026 aangehouden voor het bezit van en de handel in vuurwerk. In een woning werd 45 kilo vuurwerk gevonden, waaronder zelfgemaakt vuurwerk.",
+    "full_text": "Onderzoek Agenten gingen naar aanleiding van een onderzoek met een machtiging de woning in Enkhuizen binnen. Daar vonden zij grote hoeveelheden vuurwerk. Een explosievenverkenner van de politie kwam naar de woning om het vuurwerk te beoordelen. Een speciaal bedrijf heeft de 45 kilo vuurwerk afgevoerd om het te vernietigen. Verdachte zit vast Een 27-jarige man uit Enkhuizen is aangehouden en in verzekering gesteld. De recherche van het Basisteam Hoorn doet onderzoek. Melden Het bewaren van vuurwerk in een woonwijk kan levensgevaarlijk zijn. Dit brengt risico's mee voor ontploffing en brand. Heeft u informatie over de handel in of opslag van vuurwerk? Bel 0900-8844 of meld het anoniem via Meld Misdaad Anoniem op 0800-7000.",
+    "scraped_at": "2026-11-30T13:10:01.619385Z",
+    "id": "c1be926488c5e1580299801034cbdc685c34601fbc2006f364fab857ebbcf0e7",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/november/30/04-zelfgemaakt-vuurwerk-in-woning-enkhuizen-verdachte-aangehouden.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Onderzoek Agenten gingen naar aanleiding van een onderzoek met een machtiging de woning in Enkhuizen binnen. Daar vonden zij grote hoeveelheden vuurwerk. Een explosievenverkenner van de politie kwam naar de woning om het vuurwerk te beoordelen. Een speciaal bedrijf heeft de 45 kilo vuurwerk afgevoerd om het te vernietigen. Verdachte zit vast Een 27-jarige man uit Enkhuizen is aangehouden en in verzekering gesteld. De recherche van het Basisteam Hoorn doet onderzoek. Melden Het bewaren van vuurwerk in een woonwijk kan levensgevaarlijk zijn. Dit brengt risico's mee voor ontploffing en brand. Heeft u informatie over de handel in of opslag van vuurwerk? Bel 0900-8844 of meld het anoniem via Meld Misdaad Anoniem op 0800-7000.",
+    "locations": [
+      "Melden"
+    ],
+    "country": "BE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Melden",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Basisteam Hoorn",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "dcb8ac78b047804e7f8f3c99995642aa": {
+    "feed": "Politie.nl",
+    "title": "Groot opsporingsoffensief om coldcase Antoinette Bont op te lossen ",
+    "url": "https://www.politie.nl/nieuws/2026/november/30/groot-opsporingsoffensief-om-coldcase-antoinette-bont-op-te-lossen%E2%80%AF.html",
+    "published": "Mon, 30 Nov 2026 06:00:00 GMT",
+    "summary": "Wie zit er achter de gruwelijke dood van Antoinette Bont? Politie en OM lanceren samen met Opsporing Verzocht voor het eerst een unieke politietekening en een uitgebreid online interactief dossier om antwoorden te vinden in deze cold case. De dood van Antoinette is een van de gruwelijkste onopgeloste zaken van Nederland. Delen van haar lichaam werden op twee plekken teruggevonden: in het Peizerdiep vlakbij Roderwolde en in het Winschoterdiep bij Zuidbroek. Na 31 jaar is nog steeds de vraag: wie deed dit Antoinette en haar nabestaanden aan?",
+    "full_text": "In de uitzending van Opsporing Verzocht van maandag 30 november om 21.15 uur op NPO2, geven politie en OM een toelichting op de specifieke details die worden vrijgegeven in het onderzoek naar de gewelddadige dood van Antoinette Bont. Sommige details zijn nooit eerder bekend gemaakt. Zo zijn er bij de lichaamsdelen van Antoinette destijds gekleurde kopspelden gevonden. Ook deelt de politie nu dat er honden- én kattenharen zijn achtergebleven op de lichaamsdelen en het verpakkingsmateriaal. Mogelijk had de dader zelf een hond en/of een kat of is het misdrijf gepleegd op een plek waar katten en honden kwamen. De dader liet opvallend veel aanwijzingen achter die elk iets zeggen over de dader. Alle aanknopingspunten zijn nu samengebracht in een politietekening en in een speciaal online interactief dossier . Met paginagrote krantenadvertenties, online advertenties, tientallen posters langs de weg en een thema-uitzending van Opsporing Verzocht wordt het publiek opgeroepen om mee te denken en namen van de mogelijke dader of daders door te geven. De beloning voor de gouden tip is recent verhoogd naar 25.000 euro. Een gruwelijk einde Antoinette Bont is pas 24 jaar als ze in de zomer van 1995 om het leven wordt gebracht. Ze wordt voor het laatst gezien in de prostitutiezone, waar ze werkte onder de naam 'Saskia'. Op 31 juli wordt haar romp gevonden in het Winschoterdiep bij Zuidbroek. Enkele dagen later worden haar ledematen gevonden in een sporttas in het Peizerdiep bij Roderwolde. Haar hoofd is nooit teruggevonden. Nabestaanden Voor de nabestaanden van Antoinette is het onverdraaglijk dat de dader van dit gruwelijke misdrijf nooit is gevonden. Voor hen was Antoinette een lieve jonge vrouw die door tragische omstandigheden in de prostitutie terecht was gekomen. Zij missen Antoinette nog elke dag en hopen dat haar alsnog recht wordt gedaan, ook na al die jaren. Ook de recherche wil deze zaak oplossen. De belangrijkste vragen zijn nog steeds onbeantwoord. Waarom deed iemand Antoinette dit aan? Waarom moest zij zo gruwelijk aan haar einde komen? En wie is hiervoor verantwoordelijk? Politietekening met aanwijzingen Op de nieuwe politietekening zijn tien aanwijzingen over de dader te zien, bijvoorbeeld specifieke stenen die gebruikt zijn om de lichaamsdelen in het water te verzwaren, een roodgekleurd touw dat amateuristisch geknoopt was en een opvallende sporttas met een bijzonder verhaal. Zo'n tas was halverwege jaren ’90  onderdeel van een kerstpakket voor medewerkers van energiebedrijf EDON. Toch heeft onderzoek naar de toenmalige medewerkers nooit geleid tot duidelijkheid over de dader. Ook over de vermoedelijk gebruikte wapens, een luchtbuks en een vuurwapen waarmee hagel kon worden afgeschoten, deelt de politie nu meer informatie. Voor het eerst is er in een onderzoek voor gekozen om een overzicht van belangrijke aanwijzingen met het publiek te delen via één unieke politietekening. De tekening is door een forensic artist van de politie gemaakt op basis van informatie uit het politiedossier. Interactief dossier De politie en het OM roepen iedereen op om zich in het dossier van Antoinette te verdiepen. Daarom is voor het eerst speciaal voor deze zaak door Opsporing Verzocht een online interactief dossier samengesteld, waarmee iedereen de aanwijzingen kan bekijken. Ook de verhalen van nabestaanden van Antoinette en informatie van getuigen hebben hierin een plek gekregen. Het dossier is te raadplegen via www.politie.nl/bont . Het doel van de politietekening en het online dossier is om mensen aan het denken te zetten. Wie past in het profiel van de dader? Heeft u vermoedens wie de dader kan zijn? Dan is dit het moment om dat aan politie en OM te laten weten. Tips en beloning Tips doorgeven kan in het dossier en ook via onderstaande kanalen. Voor de gouden tip is de beloning verhoogd naar 25.000 euro. Wie in het geheim en vertrouwelijk informatie wil delen kan contact opnemen met Team Criminele Inlichtingen via telefoonnummer 06-53916788. Dat kan via het sturen van een bericht of door te bellen via WhatsApp of Signal naar dit nummer.",
+    "scraped_at": "2026-11-30T13:10:01.620110Z",
+    "id": "85d4a666c93fe2d45057a28a911df00513c534cb68af4e5485d086859f1a7bf1",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/november/30/groot-opsporingsoffensief-om-coldcase-antoinette-bont-op-te-lossen%E2%80%AF.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "In de uitzending van Opsporing Verzocht van maandag 30 november om 21.15 uur op NPO2, geven politie en OM een toelichting op de specifieke details die worden vrijgegeven in het onderzoek naar de gewelddadige dood van Antoinette Bont. Sommige details zijn nooit eerder bekend gemaakt. Zo zijn er bij de lichaamsdelen van Antoinette destijds gekleurde kopspelden gevonden. Ook deelt de politie nu dat er honden- én kattenharen zijn achtergebleven op de lichaamsdelen en het verpakkingsmateriaal. Mogelijk had de dader zelf een hond en/of een kat of is het misdrijf gepleegd op een plek waar katten en honden kwamen. De dader liet opvallend veel aanwijzingen achter die elk iets zeggen over de dader. Alle aanknopingspunten zijn nu samengebracht in een politietekening en in een speciaal online interactief dossier . Met paginagrote krantenadvertenties, online advertenties, tientallen posters langs de weg en een thema-uitzending van Opsporing Verzocht wordt het publiek opgeroepen om mee te denken en namen van de mogelijke dader of daders door te geven. De beloning voor de gouden tip is recent verhoogd naar 25.000 euro. Een gruwelijk einde Antoinette Bont is pas 24 jaar als ze in de zomer van 1995 om het leven wordt gebracht. Ze wordt voor het laatst gezien in de prostitutiezone, waar ze werkte onder de naam 'Saskia'. Op 31 juli wordt haar romp gevonden in het Winschoterdiep bij Zuidbroek. Enkele dagen later worden haar ledematen gevonden in een sporttas in het Peizerdiep bij Roderwolde. Haar hoofd is nooit teruggevonden. Nabestaanden Voor de nabestaanden van Antoinette is het onverdraaglijk dat de dader van dit gruwelijke misdrijf nooit is gevonden. Voor hen was Antoinette een lieve jonge vrouw die door tragische omstandigheden in de prostitutie terecht was gekomen. Zij missen Antoinette nog elke dag en hopen dat haar alsnog recht wordt gedaan, ook na al die jaren. Ook de recherche wil deze zaak oplossen. De belangrijkste vragen zijn nog steeds onbeantwoord. Waarom deed iemand Antoinette dit aan? Waarom moest zij zo gruwelijk aan haar einde komen? En wie is hiervoor verantwoordelijk? Politietekening met aanwijzingen Op de nieuwe politietekening zijn tien aanwijzingen over de dader te zien, bijvoorbeeld specifieke stenen die gebruikt zijn om de lichaamsdelen in het water te verzwaren, een roodgekleurd touw dat amateuristisch geknoopt was en een opvallende sporttas met een bijzonder verhaal. Zo'n tas was halverwege jaren ’90  onderdeel van een kerstpakket voor medewerkers van energiebedrijf EDON. Toch heeft onderzoek naar de toenmalige medewerkers nooit geleid tot duidelijkheid over de dader. Ook over de vermoedelijk gebruikte wapens, een luchtbuks en een vuurwapen waarmee hagel kon worden afgeschoten, deelt de politie nu meer informatie. Voor het eerst is er in een onderzoek voor gekozen om een overzicht van belangrijke aanwijzingen met het publiek te delen via één unieke politietekening. De tekening is door een forensic artist van de politie gemaakt op basis van informatie uit het politiedossier. Interactief dossier De politie en het OM roepen iedereen op om zich in het dossier van Antoinette te verdiepen. Daarom is voor het eerst speciaal voor deze zaak door Opsporing Verzocht een online interactief dossier samengesteld, waarmee iedereen de aanwijzingen kan bekijken. Ook de verhalen van nabestaanden van Antoinette en informatie van getuigen hebben hierin een plek gekregen. Het dossier is te raadplegen via www.politie.nl/bont . Het doel van de politietekening en het online dossier is om mensen aan het denken te zetten. Wie past in het profiel van de dader? Heeft u vermoedens wie de dader kan zijn? Dan is dit het moment om dat aan politie en OM te laten weten. Tips en beloning Tips doorgeven kan in het dossier en ook via onderstaande kanalen. Voor de gouden tip is de beloning verhoogd naar 25.000 euro. Wie in het geheim en vertrouwelijk informatie wil delen kan contact opnemen met Team Criminele Inlichtingen via telefoonnummer 06-53916788. Dat kan via het sturen van een bericht of door te bellen via WhatsApp of Signal naar dit nummer.",
+    "locations": [
+      "Roderwolde"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Zuidbroek",
+        "NL"
+      ],
+      [
+        "Roderwolde",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Antoinette Bont",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Saskia",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Antoinette",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Antoinette",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Antoinette",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Antoinette",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Waarom",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "kerstpakket voor medewerkers van energiebedrijf",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "EDON",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Antoinette",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "6a9d82d5d154c7ea6a1d24030de9b8db": {
+    "feed": "L1 Nieuws",
+    "title": "Vermiste hoogzwangere vrouw (23) in goede gezondheid teruggevonden",
+    "url": "https://www.l1nieuws.nl/nieuws/3279768/vermiste-hoogzwangere-vrouw-23-in-goede-gezondheid-teruggevonden",
+    "published": "Sun, 29 Nov 2026 11:52:29 GMT",
+    "summary": "De 23-jarige hoogzwangere vrouw uit Heerlen die sinds vrijdag vermist was, is in goede gezondheid aangetroffen.",
+    "full_text": "De 23-jarige hoogzwangere vrouw uit Heerlen die sinds vrijdag vermist was, is in goede gezondheid aangetroffen. Dat meldt de politie zondag. De vrouw werd zaterdag als vermist opgegeven. De politie maakte zich zorgen om haar welzijn en riep mensen op om uit te kijken naar de vrouw. Waar en hoe ze is teruggevonden, is niet bekendgemaakt. De politie bedankt iedereen die tips heeft gegeven over haar mogelijke verblijfplaats.",
+    "scraped_at": "2026-11-30T13:10:12.069290Z",
+    "id": "80d4e3ba220029cb4cf5fae8a366855c72547fd5180c9ed843d61f1404989d3b",
+    "canonical_url": "https://www.l1nieuws.nl/nieuws/3279768/vermiste-hoogzwangere-vrouw-23-in-goede-gezondheid-teruggevonden",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De 23-jarige hoogzwangere vrouw uit Heerlen die sinds vrijdag vermist was, is in goede gezondheid aangetroffen. Dat meldt de politie zondag. De vrouw werd zaterdag als vermist opgegeven. De politie maakte zich zorgen om haar welzijn en riep mensen op om uit te kijken naar de vrouw. Waar en hoe ze is teruggevonden, is niet bekendgemaakt. De politie bedankt iedereen die tips heeft gegeven over haar mogelijke verblijfplaats.",
+    "locations": [
+      "Heerlen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Heerlen",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "8486a1aceb57bfa9309b397fc6b0c340": {
+    "feed": "RTV Noord",
+    "title": "'Zoutwinning kan gevolgen hebben voor wegen in Veendam'",
+    "url": "https://www.rtvnoord.nl/economie/1456396/zoutwinning-kan-gevolgen-hebben-voor-wegen-in-veendam",
+    "published": "Mon, 30 Nov 2026 12:15:16 GMT",
+    "summary": "De bodemdaling door de zoutwinning van Nedmag leidt naar verwachting niet direct tot schade aan huizen en wegen in Veendam. Toch kunnen er via het grondwater wél gevolgen zijn. Dat staat in een onderzoek van ingenieursbureau Witteveen+Bos.",
+    "full_text": "De bodemdaling door de zoutwinning van Nedmag leidt naar verwachting niet direct tot schade aan huizen en wegen in Veendam. Toch kunnen er via het grondwater wél gevolgen zijn. Dat staat in een onderzoek van ingenieursbureau Witteveen+Bos. Dat onderzoek heeft de gemeente Veendam nu naar de gemeenteraad gestuurd, meldt streekomroep RTV1 . De gemeente laat nog extra onderzoek doen naar de riolering. Veendam en Midden-Groningen vroegen Witteveen+Bos om alle bestaande onderzoeken naar de bodemdaling door te lichten. De vraag was of de gevolgen voor gemeentelijke eigendommen, zoals wegen, bruggen en beschoeiingen, goed genoeg in beeld zijn. Het bureau deed zelf geen nieuwe metingen of berekeningen. De conclusie: er ontbreekt geen belangrijke kennis. Volgens de onderzoeken zakt de bodem diep en gelijkmatig, en daardoor wordt geen directe schade verwacht. In het diepste punt zakt de bodem door de zoutwinning tot 2045 met maximaal 95 centimeter . Eerdere onderzoeken gingen nog uit van 65 centimeter. Witteveen+Bos ziet een risico bij het waterpeil. Omdat de bodem zakt, moet waterschap Hunze en Aa’s het waterpeil steeds aanpassen. Daalt het water meer dan de bodem, dan kan veen in de grond uitdrogen en inklinken. Zakt het water juist minder, dan wordt de grond natter. Dat kan gevolgen hebben voor wegen op een venige ondergrond. Volgens het bureau is daar in eerdere onderzoeken nauwelijks naar gekeken. Het rapport noemt als voorbeelden de Woortmanslaan, de Nijveenlaan en de Grote Zilverreiger in Veendam. Ook rond het Borgerswold en de zeilplas kunnen wegen en beschoeiingen last krijgen. Daarnaast zijn de onderzoeken naar waterkwaliteit en wateroverlast mogelijk verouderd. Ze zijn rond 2018 gemaakt, en sindsdien is er meer bekend over hevige buien en droogte. De riolering viel buiten het onderzoek. Daar loopt een apart onderzoek naar, dat de gemeente na het rapport heeft laten starten. De uitkomsten zijn er nog niet. In de najaarsrapportage schreef de gemeente al dat door de bodemdaling het water minder goed door het riool stroomt en dat er sneller water op straat kan komen. Nedmag betaalt de kosten van het onderzoek. Veendam, Midden-Groningen en het waterschap sloten in 2022 een overeenkomst waarin het bedrijf beloofde de schade aan hun eigendommen te vergoeden. Het rapport gaat alleen over eigendommen van de gemeenten, niet over woonhuizen. Omwonenden in het gebied zeggen al jaren dat hun huizen wel schade hebben door de zoutwinning. Vorige week oordeelde de Raad van State dat die stelling onvoldoende is onderbouwd.",
+    "scraped_at": "2026-11-30T13:10:55.468466Z",
+    "id": "819ab56a9e5a6e549c3b5c74001e294f2700e892eff198b55562d755ce7e211f",
+    "canonical_url": "https://www.rtvnoord.nl/economie/1456396/zoutwinning-kan-gevolgen-hebben-voor-wegen-in-veendam",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De bodemdaling door de zoutwinning van Nedmag leidt naar verwachting niet direct tot schade aan huizen en wegen in Veendam. Toch kunnen er via het grondwater wél gevolgen zijn. Dat staat in een onderzoek van ingenieursbureau Witteveen+Bos. Dat onderzoek heeft de gemeente Veendam nu naar de gemeenteraad gestuurd, meldt streekomroep RTV1 . De gemeente laat nog extra onderzoek doen naar de riolering. Veendam en Midden-Groningen vroegen Witteveen+Bos om alle bestaande onderzoeken naar de bodemdaling door te lichten. De vraag was of de gevolgen voor gemeentelijke eigendommen, zoals wegen, bruggen en beschoeiingen, goed genoeg in beeld zijn. Het bureau deed zelf geen nieuwe metingen of berekeningen. De conclusie: er ontbreekt geen belangrijke kennis. Volgens de onderzoeken zakt de bodem diep en gelijkmatig, en daardoor wordt geen directe schade verwacht. In het diepste punt zakt de bodem door de zoutwinning tot 2045 met maximaal 95 centimeter . Eerdere onderzoeken gingen nog uit van 65 centimeter. Witteveen+Bos ziet een risico bij het waterpeil. Omdat de bodem zakt, moet waterschap Hunze en Aa’s het waterpeil steeds aanpassen. Daalt het water meer dan de bodem, dan kan veen in de grond uitdrogen en inklinken. Zakt het water juist minder, dan wordt de grond natter. Dat kan gevolgen hebben voor wegen op een venige ondergrond. Volgens het bureau is daar in eerdere onderzoeken nauwelijks naar gekeken. Het rapport noemt als voorbeelden de Woortmanslaan, de Nijveenlaan en de Grote Zilverreiger in Veendam. Ook rond het Borgerswold en de zeilplas kunnen wegen en beschoeiingen last krijgen. Daarnaast zijn de onderzoeken naar waterkwaliteit en wateroverlast mogelijk verouderd. Ze zijn rond 2018 gemaakt, en sindsdien is er meer bekend over hevige buien en droogte. De riolering viel buiten het onderzoek. Daar loopt een apart onderzoek naar, dat de gemeente na het rapport heeft laten starten. De uitkomsten zijn er nog niet. In de najaarsrapportage schreef de gemeente al dat door de bodemdaling het water minder goed door het riool stroomt en dat er sneller water op straat kan komen. Nedmag betaalt de kosten van het onderzoek. Veendam, Midden-Groningen en het waterschap sloten in 2022 een overeenkomst waarin het bedrijf beloofde de schade aan hun eigendommen te vergoeden. Het rapport gaat alleen over eigendommen van de gemeenten, niet over woonhuizen. Omwonenden in het gebied zeggen al jaren dat hun huizen wel schade hebben door de zoutwinning. Vorige week oordeelde de Raad van State dat die stelling onvoldoende is onderbouwd.",
+    "locations": [
+      "Midden-Groningen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Veendam",
+        "NL"
+      ],
+      [
+        "gemeente Veendam",
+        "NL"
+      ],
+      [
+        "Veendam",
+        "NL"
+      ],
+      [
+        "Midden-Groningen",
+        "NL"
+      ],
+      [
+        "Veendam",
+        "NL"
+      ],
+      [
+        "Veendam",
+        "NL"
+      ],
+      [
+        "Midden-Groningen",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Raad van State",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
   }
 }
