@@ -97098,5 +97098,147 @@
     "all_sectors_in_article": [
       "00"
     ]
+  },
+  "abd9561e6c47f554b5c5a837b4acafe5": {
+    "feed": "Politie.nl",
+    "title": "Aanhoudingen na dreiging met vuurwapen bij A13, politie lost waarschuwingsschoten",
+    "url": "https://www.politie.nl/nieuws/2026/december/6/06-aanhoudingen-na-dreiging-met-vuurwapen-bij-a13-politie-lost-waarschuwingsschoten.html",
+    "published": "Sun, 06 Dec 2026 09:00:00 GMT",
+    "summary": "Zaterdagavond 5 december heeft de politie twee verdachten aangehouden, naar aanleiding van een conflict langs de A13. Bij de aanhouding zijn meerdere waarschuwingsschoten gelost.",
+    "full_text": "Rond 21.30 kreeg de politie de melding dat er bij een tankstation langs de A13 een conflict was tussen een man en een vrouw. Hierbij was gedreigd met een vuurwapen, deze personen vertrokken uiteindelijk met een voertuig. ANPR Het kenteken van het voertuig is in de Automatic Number Plate Recognition (ANPR), ofwel automatische kentekenplaatherkenning gezet. De ANPR-camera’s zijn bedoeld voor de herkenning van kentekens van voorbijrijdende voertuigen. Al snel was er een herkenning van het voertuig op de A12, dit was rond 22.00 uur. Uiteindelijk troffen de agenten de auto van de verdachten aan op het Koning Willem-Alexanderviaduct en hebben zij deze geblokkeerd. De verdachten zijn aangehouden door middel van de Benaderingstechniek Gevaarlijke Personen (BTGP). Hierbij zijn twee waarschuwingsschoten gelost en niemand raakte gewond. Het vuurwapen werd aangetroffen in het voertuig en is in beslag genomen en zal verder worden onderzocht door TEV. De aangehouden verdachten zijn een 37-jarige man en 29-jarige vrouw, beide woonachtig in Den Haag. De politie doet verder onderzoek.",
+    "scraped_at": "2026-12-06T11:33:52.290797Z",
+    "id": "4cf43a468b1b2fa590998a0da6283b646f7c17a321b70c38eca270cf448c456c",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/6/06-aanhoudingen-na-dreiging-met-vuurwapen-bij-a13-politie-lost-waarschuwingsschoten.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Rond 21.30 kreeg de politie de melding dat er bij een tankstation langs de A13 een conflict was tussen een man en een vrouw. Hierbij was gedreigd met een vuurwapen, deze personen vertrokken uiteindelijk met een voertuig. ANPR Het kenteken van het voertuig is in de Automatic Number Plate Recognition (ANPR), ofwel automatische kentekenplaatherkenning gezet. De ANPR-camera’s zijn bedoeld voor de herkenning van kentekens van voorbijrijdende voertuigen. Al snel was er een herkenning van het voertuig op de A12, dit was rond 22.00 uur. Uiteindelijk troffen de agenten de auto van de verdachten aan op het Koning Willem-Alexanderviaduct en hebben zij deze geblokkeerd. De verdachten zijn aangehouden door middel van de Benaderingstechniek Gevaarlijke Personen (BTGP). Hierbij zijn twee waarschuwingsschoten gelost en niemand raakte gewond. Het vuurwapen werd aangetroffen in het voertuig en is in beslag genomen en zal verder worden onderzocht door TEV. De aangehouden verdachten zijn een 37-jarige man en 29-jarige vrouw, beide woonachtig in Den Haag. De politie doet verder onderzoek.",
+    "locations": [
+      "Den Haag"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Den Haag",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "A13",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "ANPR",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Plate Recognition",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "ANPR",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Benaderingstechniek Gevaarlijke Personen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "BTGP",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "TEV",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "2d70323a366c321b8458b89346d1d508": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws zaterdag 5 december: Zwaargewonde (24) bij steekpartij in Stad • Woningbrand in Haren",
+    "url": "https://www.rtvnoord.nl/112/1457661/112-nieuws-zaterdag-5-december-zwaargewonde-24-bij-steekpartij-in-stad-woningbrand-in-haren",
+    "published": "Sat, 05 Dec 2026 12:08:20 GMT",
+    "summary": "In dit 112-blog houden we je deze zaterdag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Drie mannen van 18, 20 en 27 jaar zijn aangehouden bij Midwolda, nadat ze geld hadden opgenomen met een gestolen pinpas. De pas was meegenomen bij een 86-jarig slachtoffer uit de gemeente Eemsdelta. In een woning aan de Korhoenlaan in Haren is brand uitgebroken in een schoorsteen. Volgens een woordvoerder van de brandweer zorgde het vuur voor veel rook in de woning. De bewoners zijn veilig naar buiten gekomen. Ook de buren zijn tijdelijk uit huis gehaald. Bij de nachtelijke steekpartij in de Groninger binnenstad, is een 24-jarige man uit Stad zwaargewond geraakt. Dat heeft de politie bekendgemaakt. Behalve de steekpartij, was er ook een mishandeling aan de Nieuwe Markt. Daarvan werd een 26-jarige Stadjer het slachtoffer. Er is nog niemand aangehouden. Bij een steekpartij aan de Nieuwe Markt in de binnenstad van Groningen is iemand gewond geraakt. Dat gebeurde rond 02.00 uur, in de nacht van vrijdag op zaterdag. Het slachtoffer is per ambulance naar het ziekenhuis gebracht. De politie onderzoekt wat er is gebeurd. De drie werden donderdagmiddag op de N362 door de politie aan de kant gezet, op aanwijzingen van getuigen. Zo hadden kort daarvoor grote hoeveelheden geld opgenomen met de pas. Dat schrijft de politie op Instagram . Ze hadden zich voorgedaan als bankmedewerkers. De drie aangehouden mannen komen uit Den Helder en Heerhugowaard. De auto waarin de mannen reden is in beslag genomen, net als het geld dat ze bij zich hadden.",
+    "scraped_at": "2026-12-06T11:34:53.396673Z",
+    "id": "6249ae80b20c67c21fbf033b71950e6982d05a7dba62f86a5d91dbe08c116da5",
+    "canonical_url": "https://www.rtvnoord.nl/112/1457661/112-nieuws-zaterdag-5-december-zwaargewonde-24-bij-steekpartij-in-stad-woningbrand-in-haren",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Drie mannen van 18, 20 en 27 jaar zijn aangehouden bij Midwolda, nadat ze geld hadden opgenomen met een gestolen pinpas. De pas was meegenomen bij een 86-jarig slachtoffer uit de gemeente Eemsdelta. In een woning aan de Korhoenlaan in Haren is brand uitgebroken in een schoorsteen. Volgens een woordvoerder van de brandweer zorgde het vuur voor veel rook in de woning. De bewoners zijn veilig naar buiten gekomen. Ook de buren zijn tijdelijk uit huis gehaald. Bij de nachtelijke steekpartij in de Groninger binnenstad, is een 24-jarige man uit Stad zwaargewond geraakt. Dat heeft de politie bekendgemaakt. Behalve de steekpartij, was er ook een mishandeling aan de Nieuwe Markt. Daarvan werd een 26-jarige Stadjer het slachtoffer. Er is nog niemand aangehouden. Bij een steekpartij aan de Nieuwe Markt in de binnenstad van Groningen is iemand gewond geraakt. Dat gebeurde rond 02.00 uur, in de nacht van vrijdag op zaterdag. Het slachtoffer is per ambulance naar het ziekenhuis gebracht. De politie onderzoekt wat er is gebeurd. De drie werden donderdagmiddag op de N362 door de politie aan de kant gezet, op aanwijzingen van getuigen. Zo hadden kort daarvoor grote hoeveelheden geld opgenomen met de pas. Dat schrijft de politie op Instagram . Ze hadden zich voorgedaan als bankmedewerkers. De drie aangehouden mannen komen uit Den Helder en Heerhugowaard. De auto waarin de mannen reden is in beslag genomen, net als het geld dat ze bij zich hadden.",
+    "locations": [
+      "Haren"
+    ],
+    "country": "NL",
+    "country_score": 0.6,
+    "country_evidence": [
+      [
+        "Midwolda",
+        "NL"
+      ],
+      [
+        "Haren",
+        "DE"
+      ],
+      [
+        "Groningen",
+        "DE"
+      ],
+      [
+        "Den Helder",
+        "NL"
+      ],
+      [
+        "Heerhugowaard",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304614602696039,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "meegenomen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Stadjer",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
   }
 }
