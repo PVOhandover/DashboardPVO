@@ -97240,5 +97240,405 @@
     "all_sectors_in_article": [
       "62"
     ]
+  },
+  "81ea2ec6e4622c05e842bde4b34acc9a": {
+    "feed": "Politie.nl",
+    "title": "Drie nepagenten aangehouden na verschillende meldingen in Zeeuws-Vlaanderen",
+    "url": "https://www.politie.nl/nieuws/2026/december/7/08-drie-nepagenten-aangehouden-na-verschillende-meldingen-in-zeeuws-vlaanderen.html",
+    "published": "Mon, 07 Dec 2026 13:24:00 GMT",
+    "summary": "Bij de politie kwamen op zondag 6 december verschillende meldingen binnen over nepagenten. Tot nu toe weten we dat één persoon slachtoffer is geworden.\r\nNa een zoektocht en een samenwerking met de politie-eenheid Landelijke Expertise en Operaties zijn later op de avond drie verdachten aangehouden in de omgeving van Nijmegen.",
+    "full_text": "Verschillende meldingen Bij de meldkamer van de politie zijn zondag 6 december verschillende meldingen gemaakt over nepagenten in Zeeuws-Vlaanderen. In onder andere Terneuzen, Sas van Gent, Zaamslag en Westdorpe werden mensen benaderd. De nepagenten vertelden de mensen dat zij mogelijk slachtoffer waren geworden van criminelen. Vervolgens gaven zij aan dat de politie zou langskomen om de sloten te controleren en geld en sieraden veilig te stellen. Zoektocht Verschillende agenten zochten in de omgeving naar personen en voertuigen. In het onderzoek ter plaatse wisten agenten een kenteken te achterhalen van de vermoedelijke verdachten. De meldkamer verspreidde het kenteken onder alle agenten in Zeeland en daarbuiten. Ook werd het kenteken verspreid naar andere politie-eenheden. Rond 21.40 uur zagen agenten het voertuig rijden op de A50, in de omgeving van Nijmegen. Zij gaven de bestuurder een stopteken. Drie verdachten aangehouden Op last van de officier van justitie werden de drie verdachten buiten heterdaad aangehouden. In het voertuig vonden agenten sieraden. Onderzoek moet uitwijzen of deze sieraden afkomstig zijn van diefstal. De telefoons van de verdachten zijn in beslag genomen voor onderzoek. Het gaat om een 23-jarige man, een 19-jarige vrouw en een minderjarige uit Arnhem. Zij zitten nog vast en worden verhoord. Onderzoek moet uitwijzen of de drie verdachten verantwoordelijkheid zijn voor de verschillende meldingen van nepagenten in Zeeuws-Vlaanderen. Is het een nepagent, of is het oké? Check het via 112! De politie zal nooit bellen of aan de deur komen om bijvoorbeeld sieraden, geld of een pinpas op te halen. De politie adviseert om altijd 112 te bellen als er door een (vermoedelijke) oplichter wordt gebeld of als er een (vermoedelijke) oplichter aan de deur staat. De politie kan dan controleren of het gaat om een babbeltruc.",
+    "scraped_at": "2026-12-07T12:55:16.936580Z",
+    "id": "306c9d1f4fe252c637b0f0b392517fe205a692ecf324a1c934dc2b76d315179b",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/7/08-drie-nepagenten-aangehouden-na-verschillende-meldingen-in-zeeuws-vlaanderen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Verschillende meldingen Bij de meldkamer van de politie zijn zondag 6 december verschillende meldingen gemaakt over nepagenten in Zeeuws-Vlaanderen. In onder andere Terneuzen, Sas van Gent, Zaamslag en Westdorpe werden mensen benaderd. De nepagenten vertelden de mensen dat zij mogelijk slachtoffer waren geworden van criminelen. Vervolgens gaven zij aan dat de politie zou langskomen om de sloten te controleren en geld en sieraden veilig te stellen. Zoektocht Verschillende agenten zochten in de omgeving naar personen en voertuigen. In het onderzoek ter plaatse wisten agenten een kenteken te achterhalen van de vermoedelijke verdachten. De meldkamer verspreidde het kenteken onder alle agenten in Zeeland en daarbuiten. Ook werd het kenteken verspreid naar andere politie-eenheden. Rond 21.40 uur zagen agenten het voertuig rijden op de A50, in de omgeving van Nijmegen. Zij gaven de bestuurder een stopteken. Drie verdachten aangehouden Op last van de officier van justitie werden de drie verdachten buiten heterdaad aangehouden. In het voertuig vonden agenten sieraden. Onderzoek moet uitwijzen of deze sieraden afkomstig zijn van diefstal. De telefoons van de verdachten zijn in beslag genomen voor onderzoek. Het gaat om een 23-jarige man, een 19-jarige vrouw en een minderjarige uit Arnhem. Zij zitten nog vast en worden verhoord. Onderzoek moet uitwijzen of de drie verdachten verantwoordelijkheid zijn voor de verschillende meldingen van nepagenten in Zeeuws-Vlaanderen. Is het een nepagent, of is het oké? Check het via 112! De politie zal nooit bellen of aan de deur komen om bijvoorbeeld sieraden, geld of een pinpas op te halen. De politie adviseert om altijd 112 te bellen als er door een (vermoedelijke) oplichter wordt gebeld of als er een (vermoedelijke) oplichter aan de deur staat. De politie kan dan controleren of het gaat om een babbeltruc.",
+    "locations": [
+      "Gent"
+    ],
+    "country": "NL",
+    "country_score": 0.8,
+    "country_evidence": [
+      [
+        "Gent",
+        "BE"
+      ],
+      [
+        "Zaamslag",
+        "NL"
+      ],
+      [
+        "Zeeland",
+        "NL"
+      ],
+      [
+        "Nijmegen",
+        "NL"
+      ],
+      [
+        "Arnhem",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Westdorpe",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": []
+  },
+  "39cad07976da196bd62e6f8b0694e442": {
+    "feed": "Politie.nl",
+    "title": "Verdachte aangehouden in witwasonderzoek",
+    "url": "https://www.politie.nl/nieuws/2026/december/7/03-verdachte-aangehouden-in-witwasonderzoek.html",
+    "published": "Mon, 07 Dec 2026 10:05:00 GMT",
+    "summary": "Op dinsdag 24 november heeft de politie een 38-jarige man uit Soest aangehouden op verdenking van valsheid in geschrifte en witwassen. Hierop zijn ook de woning en het bedrijfspand van de verdachte doorzocht en is beslag gelegd op onder meer 11 panden, een auto en een geldbedrag. Het onderzoek gaat door.",
+    "full_text": "Naar aanleiding van een binnengekomen signaal bij de politie heeft de districtsrecherche onderzoek verricht onder de onderzoeksnaam Prunus. De verdachte wordt verdacht van valsheid in geschrifte en witwassen en is hiervoor aangehouden. De 11 in beslag genomen panden zijn gevestigd in Soest, Baarn, Amersfoort en Nijkerk. Het onderzoeksteam gaat verder met het onderzoek. Witwassen Witwassen is het uitvoeren van transacties om de herkomst van illegaal verkregen geld te verbergen. Het gaat om geld afkomstig van criminele activiteiten zoals drugshandel, mensenhandel, diefstal, sociale en fiscale fraude. Vreemd of verdacht? Vind je iets vreemd of verdacht? Luister dan naar je onderbuikgevoel. Meld het bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem: 0800-7000. Bij direct gevaar, bel 112.",
+    "scraped_at": "2026-12-07T12:55:16.956125Z",
+    "id": "3c37fc83a31f6ba55b775bc5aef90652b91e9162109e2b9dfdbbc72b2cbc542d",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/7/03-verdachte-aangehouden-in-witwasonderzoek.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Naar aanleiding van een binnengekomen signaal bij de politie heeft de districtsrecherche onderzoek verricht onder de onderzoeksnaam Prunus. De verdachte wordt verdacht van valsheid in geschrifte en witwassen en is hiervoor aangehouden. De 11 in beslag genomen panden zijn gevestigd in Soest, Baarn, Amersfoort en Nijkerk. Het onderzoeksteam gaat verder met het onderzoek. Witwassen Witwassen is het uitvoeren van transacties om de herkomst van illegaal verkregen geld te verbergen. Het gaat om geld afkomstig van criminele activiteiten zoals drugshandel, mensenhandel, diefstal, sociale en fiscale fraude. Vreemd of verdacht? Vind je iets vreemd of verdacht? Luister dan naar je onderbuikgevoel. Meld het bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem: 0800-7000. Bij direct gevaar, bel 112.",
+    "locations": [
+      "Nijkerk"
+    ],
+    "country": "NL",
+    "country_score": 0.75,
+    "country_evidence": [
+      [
+        "Soest",
+        "DE"
+      ],
+      [
+        "Baarn",
+        "NL"
+      ],
+      [
+        "Amersfoort",
+        "NL"
+      ],
+      [
+        "Nijkerk",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected"
+    ]
+  },
+  "db543694624fefd281a4262d7a344fd8": {
+    "feed": "Politie.nl",
+    "title": "Nieuwe informatie en beloning in onderzoek naar overleden Atilla",
+    "url": "https://www.politie.nl/nieuws/2026/december/7/06-nieuwe-informatie-en-beloning-in-onderzoek-naar-overleden-atilla.html",
+    "published": "Mon, 07 Dec 2026 07:00:00 GMT",
+    "summary": "​​​​​​​De politie doet opnieuw een oproep aan getuigen in het onderzoek naar de man die twee jaar geleden overleed in een brandende bestelbus op een parkeerplaats aan de Rijksstraatweg, langs de A13. Daarbij wordt specifiek informatie gevraagd over een auto die ten tijde van het incident, dat zondagochtend 8 december 2024 plaatsvond, in de buurt van de plaats delict stond. Ook zijn er aanwijzingen dat een man voorafgaand aan het incident nog op de parkeerplaats is geweest. De politie komt graag alsnog in contact met deze man of met mensen die weten om wie het hier gaat. De hoofdofficier van het Openbaar Ministerie looft 20.000 euro uit voor de gouden tip die leidt naar de oplossing in dit onderzoek.",
+    "full_text": "Een voorbijganger meldde zondagochtend 8 december 2024 omstreeks 08.00 uur dat op een parkeerplaats aan de Rijksstraatweg in Delfgauw een voertuig in brand stond. In de brandende auto, een witte Mercedes Citan, werd een zwaargewonde man aangetroffen. Ondanks inspanningen van de hulpdiensten overleed het slachtoffer ter plaatse aan zijn verwondingen. Slachtoffer Het slachtoffer bleek de 45-jarige Atilla te zijn. Hij liet ruim twee jaar eerder zijn volledige bestaan achter in Turkije en kwam naar Nederland. In Nederland kwam hij in een asielzoekerscentrum terecht in Ter Apel en probeerde hij in afwachting van een eigen plek een nieuw leven op te bouwen. Hij werkte onder meer als pakketbezorger en reed om die reden in een bestelbus. Misdrijf De politie startte direct na het incident een groot onderzoek door een Team Grootschalige Opsporing (TGO). Gedurende het onderzoek zijn verschillende scenario’s onderzocht en de politie ging naar aanleiding hiervan uit van een misdrijf. Laatste uren Op basis van het onderzoek kon een tijdslijn gemaakt worden van de laatste uren dat Atilla in leven was. Hij is de avond voorafgaand aan het incident, zaterdagavond 7 december 2024, omstreeks 22.00 uur in Assen geweest. Omstreeks 00.30 uur was hij bij KFC aan het Marconiplein in Rotterdam, waar hij nog iets heeft gekocht. Vervolgens heeft hij rond 01.00 uur getankt bij pomp 2 van pompstation Ruyven aan de Rijksstraatweg in Delfgauw. Hier rekende hij in de winkel af, waarna hij richting de parkeerplaats vertrok. Mannen-ontmoetingsplaats De parkeerplaats waar het slachtoffer is aangetroffen, ligt aan de Rijksstraatweg in Delfgauw. Dit is vlak achter pompstation Ruyven langs de A13, in de richting van Rotterdam naar Den Haag. De parkeerplaats is over het algemeen een vrij drukbezochte parkeerplaats waarvan bekend is dat het een mannenontmoetingsplaats is. Het slachtoffer was actief op datingplatforms zoals Grindr, Badoo, Hornet en Bullchat en was daar bekend onder zijn alter ego Arya Stark. Nieuwe informatie Inmiddels is het bijna twee jaar na dato en het onderzoek is nog altijd gaande. In de tussentijd heeft uitgebreid aanvullend onderzoek plaatsgevonden. Daarbij zijn onder meer data en camerabeelden onderzocht en op basis hiervan is vastgesteld dat het incident tussen 05.15 en 08.00 uur plaatsgevonden heeft. Rond 06.45 uur is mogelijk een man op de parkeerplaats geweest van wie de identiteit tot op heden onbekend is gebleven. Hij zou zonder voertuig het parkeerterrein op zijn gekomen en nog met een andere man gesproken hebben. Omdat deze persoon mogelijk informatie heeft die in dit onderzoek kan helpen, komt de politie alsnog graag in contact met deze man of met mensen die weten om wie het hier gaat. Ook zijn er aanwijzingen dat ten tijde van het incident een voertuig in de buurt van de plaats delict heeft gestaan. De politie komt graag in contact met de bestuurder van deze auto of mensen die weten om wiens auto het gaat. Mogelijk staat deze vaker op deze locatie geparkeerd. Het gaat om de locatie zoals bovenaan dit bericht is te zien. Deel informatie via het Team Bijzondere Getuigen Het is inmiddels twee jaar geleden dat dit incident plaatsvond, dit was tijdens het weekend waarin ook de explosie aan de Tarwekamp in Den Haag plaatsvond. Deze ingrijpende gebeurtenis maakt mogelijk dat mensen de gebeurtenissen uit dat weekend nog goed kunnen herinneren. De politie doet opnieuw de nadrukkelijke oproep om informatie die in dit onderzoek kan helpen te delen. Heeft u informatie over het voertuig dat in de buurt van de plaats delict geparkeerd stond? Bent of kent u de man die vlak voor het incident nog op de parkeerplaats was? Of heeft u op een andere manier informatie die in dit onderzoek kan helpen? Laat het dan alstublieft weten. Vanwege de gevoeligheid rondom de locatie, die bekendstaat als mannen-ontmoetingsplaats, bestaat de mogelijkheid dat u meer informatie heeft, maar dit nog niet met de politie gedeeld heeft. Bijvoorbeeld omdat u bang bent uit de anonimiteit te raken. Daarom benadrukt de politie dat informatie ook volledig anoniem gedeeld kan worden. Dat kan via het Team Bijzondere Getuigen (088-6617734). Mensen die via deze weg melden, hoeven zich geen zorgen te maken dat zij uit de anonimiteit raken als zij informatie delen. Melders kunnen via deze weg wel aanspraak maken op de beloning van 20.000 euro. Niet-anoniem melden kan daarnaast via de opsporingstiplijn (0800-6070). Bulk-sms Als u op 7-12-2026 een sms heeft ontvangen van de politie, heeft de politie uw hulp nodig in dit onderzoek. De politie heeft toestemming van de rechter-commissaris gekregen om te achterhalen welke telefoonnummers op de mast in de buurt van de parkeerplaats aan de Rijksstraatweg in Delfgauw hebben aangestraald op zondag 8 december 2024 omstreeks 07.00 uur. Het kan dus zijn dat u daar op dat moment was of langsreed. Mogelijk heeft u toen iets opvallends gezien dat van belang kan zijn in dit onderzoek. Alle informatie, hoe klein of onbelangrijk het ook lijkt, kan helpen.",
+    "scraped_at": "2026-12-07T12:55:16.956996Z",
+    "id": "89bcb450367f38fe2822d17a4d587da0f8c7209ab1454164d5ba2ec637bd3553",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/7/06-nieuwe-informatie-en-beloning-in-onderzoek-naar-overleden-atilla.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een voorbijganger meldde zondagochtend 8 december 2024 omstreeks 08.00 uur dat op een parkeerplaats aan de Rijksstraatweg in Delfgauw een voertuig in brand stond. In de brandende auto, een witte Mercedes Citan, werd een zwaargewonde man aangetroffen. Ondanks inspanningen van de hulpdiensten overleed het slachtoffer ter plaatse aan zijn verwondingen. Slachtoffer Het slachtoffer bleek de 45-jarige Atilla te zijn. Hij liet ruim twee jaar eerder zijn volledige bestaan achter in Turkije en kwam naar Nederland. In Nederland kwam hij in een asielzoekerscentrum terecht in Ter Apel en probeerde hij in afwachting van een eigen plek een nieuw leven op te bouwen. Hij werkte onder meer als pakketbezorger en reed om die reden in een bestelbus. Misdrijf De politie startte direct na het incident een groot onderzoek door een Team Grootschalige Opsporing (TGO). Gedurende het onderzoek zijn verschillende scenario’s onderzocht en de politie ging naar aanleiding hiervan uit van een misdrijf. Laatste uren Op basis van het onderzoek kon een tijdslijn gemaakt worden van de laatste uren dat Atilla in leven was. Hij is de avond voorafgaand aan het incident, zaterdagavond 7 december 2024, omstreeks 22.00 uur in Assen geweest. Omstreeks 00.30 uur was hij bij KFC aan het Marconiplein in Rotterdam, waar hij nog iets heeft gekocht. Vervolgens heeft hij rond 01.00 uur getankt bij pomp 2 van pompstation Ruyven aan de Rijksstraatweg in Delfgauw. Hier rekende hij in de winkel af, waarna hij richting de parkeerplaats vertrok. Mannen-ontmoetingsplaats De parkeerplaats waar het slachtoffer is aangetroffen, ligt aan de Rijksstraatweg in Delfgauw. Dit is vlak achter pompstation Ruyven langs de A13, in de richting van Rotterdam naar Den Haag. De parkeerplaats is over het algemeen een vrij drukbezochte parkeerplaats waarvan bekend is dat het een mannenontmoetingsplaats is. Het slachtoffer was actief op datingplatforms zoals Grindr, Badoo, Hornet en Bullchat en was daar bekend onder zijn alter ego Arya Stark. Nieuwe informatie Inmiddels is het bijna twee jaar na dato en het onderzoek is nog altijd gaande. In de tussentijd heeft uitgebreid aanvullend onderzoek plaatsgevonden. Daarbij zijn onder meer data en camerabeelden onderzocht en op basis hiervan is vastgesteld dat het incident tussen 05.15 en 08.00 uur plaatsgevonden heeft. Rond 06.45 uur is mogelijk een man op de parkeerplaats geweest van wie de identiteit tot op heden onbekend is gebleven. Hij zou zonder voertuig het parkeerterrein op zijn gekomen en nog met een andere man gesproken hebben. Omdat deze persoon mogelijk informatie heeft die in dit onderzoek kan helpen, komt de politie alsnog graag in contact met deze man of met mensen die weten om wie het hier gaat. Ook zijn er aanwijzingen dat ten tijde van het incident een voertuig in de buurt van de plaats delict heeft gestaan. De politie komt graag in contact met de bestuurder van deze auto of mensen die weten om wiens auto het gaat. Mogelijk staat deze vaker op deze locatie geparkeerd. Het gaat om de locatie zoals bovenaan dit bericht is te zien. Deel informatie via het Team Bijzondere Getuigen Het is inmiddels twee jaar geleden dat dit incident plaatsvond, dit was tijdens het weekend waarin ook de explosie aan de Tarwekamp in Den Haag plaatsvond. Deze ingrijpende gebeurtenis maakt mogelijk dat mensen de gebeurtenissen uit dat weekend nog goed kunnen herinneren. De politie doet opnieuw de nadrukkelijke oproep om informatie die in dit onderzoek kan helpen te delen. Heeft u informatie over het voertuig dat in de buurt van de plaats delict geparkeerd stond? Bent of kent u de man die vlak voor het incident nog op de parkeerplaats was? Of heeft u op een andere manier informatie die in dit onderzoek kan helpen? Laat het dan alstublieft weten. Vanwege de gevoeligheid rondom de locatie, die bekendstaat als mannen-ontmoetingsplaats, bestaat de mogelijkheid dat u meer informatie heeft, maar dit nog niet met de politie gedeeld heeft. Bijvoorbeeld omdat u bang bent uit de anonimiteit te raken. Daarom benadrukt de politie dat informatie ook volledig anoniem gedeeld kan worden. Dat kan via het Team Bijzondere Getuigen (088-6617734). Mensen die via deze weg melden, hoeven zich geen zorgen te maken dat zij uit de anonimiteit raken als zij informatie delen. Melders kunnen via deze weg wel aanspraak maken op de beloning van 20.000 euro. Niet-anoniem melden kan daarnaast via de opsporingstiplijn (0800-6070). Bulk-sms Als u op 7-12-2026 een sms heeft ontvangen van de politie, heeft de politie uw hulp nodig in dit onderzoek. De politie heeft toestemming van de rechter-commissaris gekregen om te achterhalen welke telefoonnummers op de mast in de buurt van de parkeerplaats aan de Rijksstraatweg in Delfgauw hebben aangestraald op zondag 8 december 2024 omstreeks 07.00 uur. Het kan dus zijn dat u daar op dat moment was of langsreed. Mogelijk heeft u toen iets opvallends gezien dat van belang kan zijn in dit onderzoek. Alle informatie, hoe klein of onbelangrijk het ook lijkt, kan helpen.",
+    "locations": [
+      "Delfgauw"
+    ],
+    "country": "NL",
+    "country_score": 0.8461538461538461,
+    "country_evidence": [
+      [
+        "Delfgauw",
+        "NL"
+      ],
+      [
+        "Turkije",
+        "BE"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Ter Apel",
+        "NL"
+      ],
+      [
+        "Assen",
+        "DE"
+      ],
+      [
+        "Rotterdam",
+        "NL"
+      ],
+      [
+        "Delfgauw",
+        "NL"
+      ],
+      [
+        "Delfgauw",
+        "NL"
+      ],
+      [
+        "Rotterdam",
+        "NL"
+      ],
+      [
+        "Den Haag",
+        "NL"
+      ],
+      [
+        "Den Haag",
+        "NL"
+      ],
+      [
+        "Delfgauw",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Atilla",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Team Grootschalige Opsporing",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "TGO",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Atilla",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "KFC",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "pompstation Ruyven",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "A13",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Arya Stark",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Team Bijzondere",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Team Bijzondere Getuigen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "2104cdf6f479795c7170ca39065bbb77": {
+    "feed": "L1 Nieuws",
+    "title": "Fatbiker gewond bij aanrijding in Roermond, automobilist vlucht",
+    "url": "https://www.l1nieuws.nl/nieuws/3283249/fatbiker-gewond-bij-aanrijding-in-roermond-automobilist-vlucht",
+    "published": "Sun, 06 Dec 2026 23:04:20 GMT",
+    "summary": "Een fietser is zondagavond gewond geraakt bij een aanrijding met een auto in Roermond. Het ongeval gebeurde rond 23:00 uur op de Keulsebaan.",
+    "full_text": "Een fietser is zondagavond gewond geraakt bij een aanrijding met een auto in Roermond. Het ongeval gebeurde rond 23:00 uur op de Keulsebaan. Volgens een correspondent ter plaatse reed de fietser over de Louis Pasteurweg en werd hij aangereden toen hij de weg wilde oversteken. De automobilist is na de aanrijding doorgereden. De politie heeft een Burgernetbericht verstuurd in de zoektocht naar de bestuurder van een Volkswagen Golf. De auto zou schade aan de bestuurderskant hebben. Even voor middernacht meldde de politie dat de auto gevonden was. Het slachtoffer is met de ambulance naar het ziekenhuis gebracht. De politie onderzoekt de toedracht van het ongeval.",
+    "scraped_at": "2026-12-07T12:55:21.668313Z",
+    "id": "f6579d237c39e2d433ce7d5df8f1dfbdc45ea858b271f2d69374f7b97b7cd805",
+    "canonical_url": "https://www.l1nieuws.nl/nieuws/3283249/fatbiker-gewond-bij-aanrijding-in-roermond-automobilist-vlucht",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een fietser is zondagavond gewond geraakt bij een aanrijding met een auto in Roermond. Het ongeval gebeurde rond 23:00 uur op de Keulsebaan. Volgens een correspondent ter plaatse reed de fietser over de Louis Pasteurweg en werd hij aangereden toen hij de weg wilde oversteken. De automobilist is na de aanrijding doorgereden. De politie heeft een Burgernetbericht verstuurd in de zoektocht naar de bestuurder van een Volkswagen Golf. De auto zou schade aan de bestuurderskant hebben. Even voor middernacht meldde de politie dat de auto gevonden was. Het slachtoffer is met de ambulance naar het ziekenhuis gebracht. De politie onderzoekt de toedracht van het ongeval.",
+    "locations": [
+      "Roermond"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Roermond",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "86",
+      "sector_name": "Human health activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Louis Pasteurweg",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Golf",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "86"
+    ]
+  },
+  "c68f0991483c9f159c605a80cef6d005": {
+    "feed": "RTV Noord",
+    "title": "'Verdachte dodelijke steekpartij Bourtange werd gepest door slachtoffer'",
+    "url": "https://www.rtvnoord.nl/misdaad/1457901/verdachte-dodelijke-steekpartij-bourtange-werd-gepest-door-slachtoffer",
+    "published": "Mon, 07 Dec 2026 08:59:04 GMT",
+    "summary": "De 46-jarige man uit de gemeente Westerwolde die eind augustus werd opgepakt voor een dodelijke steekpartij bij zorgboerderij Als Thuus in Bourtange, zou zijn gepest door het slachtoffer. Dat zegt zijn advocaat tijdens de eerste openbare rechtszaak.",
+    "full_text": "De 46-jarige man uit de gemeente Westerwolde die eind augustus werd opgepakt voor een dodelijke steekpartij bij zorgboerderij Als Thuus in Bourtange, zou zijn gepest door het slachtoffer. Dat zegt zijn advocaat tijdens de eerste openbare rechtszaak. De man blijft de komende drie maanden vastzitten. Op 23 augustus werd hij aangehouden, nadat hij binnen de muren van de zorgboerderij een medepatiënt van 49 jaar zou hebben neergestoken. De man wordt de komende tijd onderzocht door een psycholoog en een psychiater. Eerder lieten familieleden van de verdachte aan RTV Noord weten dat hij het verstandelijke vermogen heeft van een kind van twaalf en dat hij zware medicijnen tegen psychoses zou slikken. Vanwege de vermeende pesterijen wil de advocaat van de verdachte dat een aantal medewerkers van de zorgboerderij wordt verhoord. Zij kunnen volgens hem meer zeggen over de onderlinge strubbelingen en verhoudingen. Ook wordt de komende tijd aanvullend onderzoek gedaan naar de doodsoorzaak van het slachtoffer. Een groepsleider heeft, zo zegt de rechter, het mes uit de rug van het slachtoffer gehaald. De vraag is of dat mogelijk heeft bijgedragen aan het overlijden van de man. De volgende niet-inhoudelijke zitting staat gepland op 16 februari.",
+    "scraped_at": "2026-12-07T12:56:05.621371Z",
+    "id": "275964f5e8fc95c18028df15a89a93c397083e10d9ade0645e956576a80045b1",
+    "canonical_url": "https://www.rtvnoord.nl/misdaad/1457901/verdachte-dodelijke-steekpartij-bourtange-werd-gepest-door-slachtoffer",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De 46-jarige man uit de gemeente Westerwolde die eind augustus werd opgepakt voor een dodelijke steekpartij bij zorgboerderij Als Thuus in Bourtange, zou zijn gepest door het slachtoffer. Dat zegt zijn advocaat tijdens de eerste openbare rechtszaak. De man blijft de komende drie maanden vastzitten. Op 23 augustus werd hij aangehouden, nadat hij binnen de muren van de zorgboerderij een medepatiënt van 49 jaar zou hebben neergestoken. De man wordt de komende tijd onderzocht door een psycholoog en een psychiater. Eerder lieten familieleden van de verdachte aan RTV Noord weten dat hij het verstandelijke vermogen heeft van een kind van twaalf en dat hij zware medicijnen tegen psychoses zou slikken. Vanwege de vermeende pesterijen wil de advocaat van de verdachte dat een aantal medewerkers van de zorgboerderij wordt verhoord. Zij kunnen volgens hem meer zeggen over de onderlinge strubbelingen en verhoudingen. Ook wordt de komende tijd aanvullend onderzoek gedaan naar de doodsoorzaak van het slachtoffer. Een groepsleider heeft, zo zegt de rechter, het mes uit de rug van het slachtoffer gehaald. De vraag is of dat mogelijk heeft bijgedragen aan het overlijden van de man. De volgende niet-inhoudelijke zitting staat gepland op 16 februari.",
+    "locations": [
+      "gemeente Westerwolde",
+      "Bourtange"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Bourtange",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Als Thuus",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "56.3"
+    ]
+  },
+  "d80461c1c2601cfd6deb719826074715": {
+    "feed": "RTV Noord",
+    "title": "Ruim 500 tips over moord op Antoinette Bont: 'concrete namen genoemd'",
+    "url": "https://www.rtvnoord.nl/misdaad/1457885/ruim-500-tips-over-moord-op-antoinette-bont-concrete-namen-genoemd",
+    "published": "Mon, 07 Dec 2026 05:42:31 GMT",
+    "summary": "De politie heeft ruim 500 tips gekregen over de moord op Antoinette Bont. Dat zei Martin Sitalsing, politiechef van Noord-Nederland, zondagavond in de talkshow Pauw &amp; De Wit.",
+    "full_text": "De politie heeft ruim 500 tips gekregen over de moord op Antoinette Bont. Dat zei Martin Sitalsing, politiechef van Noord-Nederland, zondagavond in de talkshow Pauw & De Wit. 'Dat zijn veel tips', zei Sitalsing. 'Daar zitten concrete namen bij, daar zitten aanwijzingen bij.' De meeste tips zijn volgens Sitalsing 'onderzoekswaardig'. De 24-jarige Antoinette Bont werd in 1995 in Groningen vermoord. Ze werkte als sekswerker onder de naam Saskia. Enkele dagen nadat ze bij iemand in de auto was gestapt, werden haar romp en ledematen aangetroffen. Haar hoofd is nooit gevonden. Opsporing Verzocht besteedde vorige week maandag aandacht aan de zaak en de politie zette een interactief dossier online. Justitie loofde 25.000 euro uit voor de gouden tip. Zaterdag werd bekend dat de Peter R. de Vries Foundation daar 100.000 euro bovenop legt.",
+    "scraped_at": "2026-12-07T12:56:07.527325Z",
+    "id": "deb7f06ac1ce96f140f4a0444993ba8482f3d51fd927dde2c3cbf8b5822c3a2c",
+    "canonical_url": "https://www.rtvnoord.nl/misdaad/1457885/ruim-500-tips-over-moord-op-antoinette-bont-concrete-namen-genoemd",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De politie heeft ruim 500 tips gekregen over de moord op Antoinette Bont. Dat zei Martin Sitalsing, politiechef van Noord-Nederland, zondagavond in de talkshow Pauw & De Wit. 'Dat zijn veel tips', zei Sitalsing. 'Daar zitten concrete namen bij, daar zitten aanwijzingen bij.' De meeste tips zijn volgens Sitalsing 'onderzoekswaardig'. De 24-jarige Antoinette Bont werd in 1995 in Groningen vermoord. Ze werkte als sekswerker onder de naam Saskia. Enkele dagen nadat ze bij iemand in de auto was gestapt, werden haar romp en ledematen aangetroffen. Haar hoofd is nooit gevonden. Opsporing Verzocht besteedde vorige week maandag aandacht aan de zaak en de politie zette een interactief dossier online. Justitie loofde 25.000 euro uit voor de gouden tip. Zaterdag werd bekend dat de Peter R. de Vries Foundation daar 100.000 euro bovenop legt.",
+    "locations": [
+      "Noord-Nederland"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Groningen",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Martin Sitalsing",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Saskia",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Peter",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62",
+      "not_affected"
+    ]
   }
 }
