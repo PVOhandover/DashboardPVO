@@ -99505,5 +99505,197 @@
     "all_sectors_in_article": [
       "not_affected"
     ]
+  },
+  "a51c393927935e88b78cbeea9989fd18": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws: Traumahelikopter landt bij boerderij in Numero Dertien",
+    "url": "https://www.rtvnoord.nl/112/1458957/112-nieuws-traumahelikopter-landt-bij-boerderij-in-numero-dertien",
+    "published": "Sat, 12 Dec 2026 16:41:14 GMT",
+    "summary": "In dit 112-blog houden we je deze zaterdag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. De brandweer is in actie gekomen aan de Munnekemoer Oost in Ter Apel. Bij werkzaamheden rondom een kachel en schoorsteen heeft hout vlam gevat. De brandweer kon het buiten blussen. Hoe de brand kon ontstaan in niet bekend. Bij de rotonde aan de Bovenhuizen in Uithuizen is een auto in de sloot terechtgekomen. Voor zover bekend zijn er geen gewonden gevallen. Alleen de politie was aanwezig. Hoe het ongeval heeft kunnen gebeuren, is niet bekend. Hulpdiensten, waaronder een traumahelikopter, waren aanwezig bij een boerderij in het gehucht Numero Dertien bij Veendam. Het is niet bekend wat er zich precies heeft afgespeeld. Aan de Euvelgunnerweg in Stad is een auto in de sloot beland. Dat gebeurde vrijdagavond rond 23.00 uur. Hoe de auto daar belandde, is niet duidelijk.",
+    "scraped_at": "2026-12-12T17:54:17.273460Z",
+    "id": "9e76c282992955a0c99af82ec61ba38eb7a5d7d97ef5b1dcbf1eb32b0d72d399",
+    "canonical_url": "https://www.rtvnoord.nl/112/1458957/112-nieuws-traumahelikopter-landt-bij-boerderij-in-numero-dertien",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. De brandweer is in actie gekomen aan de Munnekemoer Oost in Ter Apel. Bij werkzaamheden rondom een kachel en schoorsteen heeft hout vlam gevat. De brandweer kon het buiten blussen. Hoe de brand kon ontstaan in niet bekend. Bij de rotonde aan de Bovenhuizen in Uithuizen is een auto in de sloot terechtgekomen. Voor zover bekend zijn er geen gewonden gevallen. Alleen de politie was aanwezig. Hoe het ongeval heeft kunnen gebeuren, is niet bekend. Hulpdiensten, waaronder een traumahelikopter, waren aanwezig bij een boerderij in het gehucht Numero Dertien bij Veendam. Het is niet bekend wat er zich precies heeft afgespeeld. Aan de Euvelgunnerweg in Stad is een auto in de sloot beland. Dat gebeurde vrijdagavond rond 23.00 uur. Hoe de auto daar belandde, is niet duidelijk.",
+    "locations": [
+      "Uithuizen"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Ter Apel",
+        "NL"
+      ],
+      [
+        "Uithuizen",
+        "NL"
+      ],
+      [
+        "Veendam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "8777fb3fd823495b51201a0c9a95f658": {
+    "feed": "Politie.nl",
+    "title": "Vuurwerk in beslag genomen na anonieme melding in Spaarndam",
+    "url": "https://www.politie.nl/nieuws/2026/december/12/04-vuurwerk-in-beslag-genomen-na-anonieme-melding-in-spaarndam.html",
+    "published": "Sat, 12 Dec 2026 13:36:00 GMT",
+    "summary": "De politie heeft op vrijdagochtend vuurwerk in beslag genomen in een woning aan het Biesheuvelplein in Spaarndam. Een melding via Meld Misdaad Anoniem was de aanleiding voor het onderzoek.",
+    "full_text": "De politie stelde op basis van de anonieme melding een vervolgonderzoek in. Agenten gingen op vrijdagochtend de woning aan het Biesheuvelplein in Spaarndam binnen. De bewoner verklaarde vuurwerk in huis te hebben. Agenten vonden onder meer een shell en cobra's. Het ging om vuurwerk uit de categorieën 2, 3 en 4. Afvoer door gespecialiseerd bedrijf De politie heeft het illegale vuurwerk in beslag genomen. Een gespecialiseerd bedrijf heeft het vuurwerk afgevoerd. Categorie 4 (F4) vuurwerk is verboden voor particulieren. Alleen een erkend pyrotechnicus met vergunningen en een geldig certificaat van vakbekwaamheid mag dit vuurwerk hebben en afsteken. Vermoeden van illegaal vuurwerk Vermoedt u dat ergens verboden consumentenvuurwerk illegaal wordt opgeslagen, verhandeld of vervoerd? Meld dit dan bij de politie. Dat kan online via de Melding vuurwerk of telefonisch via 0900-8844. Anoniem melden kan via Meld Misdaad Anoniem via 0800-7000 of online. 2026303876",
+    "scraped_at": "2026-12-12T17:53:24.989441Z",
+    "id": "45ec00cc0d9a8f98bd203a1dbff541bc0c5767ea969536440fe7984b1015e4f1",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/12/04-vuurwerk-in-beslag-genomen-na-anonieme-melding-in-spaarndam.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De politie stelde op basis van de anonieme melding een vervolgonderzoek in. Agenten gingen op vrijdagochtend de woning aan het Biesheuvelplein in Spaarndam binnen. De bewoner verklaarde vuurwerk in huis te hebben. Agenten vonden onder meer een shell en cobra's. Het ging om vuurwerk uit de categorieën 2, 3 en 4. Afvoer door gespecialiseerd bedrijf De politie heeft het illegale vuurwerk in beslag genomen. Een gespecialiseerd bedrijf heeft het vuurwerk afgevoerd. Categorie 4 (F4) vuurwerk is verboden voor particulieren. Alleen een erkend pyrotechnicus met vergunningen en een geldig certificaat van vakbekwaamheid mag dit vuurwerk hebben en afsteken. Vermoeden van illegaal vuurwerk Vermoedt u dat ergens verboden consumentenvuurwerk illegaal wordt opgeslagen, verhandeld of vervoerd? Meld dit dan bij de politie. Dat kan online via de Melding vuurwerk of telefonisch via 0900-8844. Anoniem melden kan via Meld Misdaad Anoniem via 0800-7000 of online. 2026303876",
+    "locations": [
+      "Spaarndam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Spaarndam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Anoniem",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "62"
+    ]
+  },
+  "1c01b88e500880b114fe3a2c2be8220a": {
+    "feed": "Politie.nl",
+    "title": "Drie aanhoudingen na vondst grote hoeveelheid verdovende middelen",
+    "url": "https://www.politie.nl/nieuws/2026/december/12/drie-aanhoudingen-na-vondst-grote-hoeveelheid-verdovende-middelen.html",
+    "published": "Sat, 12 Dec 2026 11:27:00 GMT",
+    "summary": "De politie heeft gisteravond drie mannen aangehouden in een woning aan de Oirsbekerweg. Bij een doorzoeking van het pand werden grote hoeveelheden verdovende middelen en contant geld aangetroffen.",
+    "full_text": "De politie kwam aanvankelijk naar het pand in verband met een geplande aanhouding buiten heterdaad. Bij aankomst roken agenten een sterke hennepgeur. Dit leidde tot nader onderzoek en een doorzoeking van de woning. Tijdens de doorzoeking troffen agenten grote hoeveelheden verdovende middelen en contant geld aan. Vervolgens werden drie mannen aangehouden op verdenking van overtreding van de Opiumwet. Het gaat om een 46-jarige man uit Eindhoven, een 22-jarige man uit Oirsbeek en een eveneens 22-jarige man uit Sittard. De politie doet verder onderzoek naar de zaak",
+    "scraped_at": "2026-12-12T17:53:24.989705Z",
+    "id": "b6721ae03d1ff8cf3859f497c5b26cde27bb73b650d2bcf211cf8533036c19d0",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/12/drie-aanhoudingen-na-vondst-grote-hoeveelheid-verdovende-middelen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De politie kwam aanvankelijk naar het pand in verband met een geplande aanhouding buiten heterdaad. Bij aankomst roken agenten een sterke hennepgeur. Dit leidde tot nader onderzoek en een doorzoeking van de woning. Tijdens de doorzoeking troffen agenten grote hoeveelheden verdovende middelen en contant geld aan. Vervolgens werden drie mannen aangehouden op verdenking van overtreding van de Opiumwet. Het gaat om een 46-jarige man uit Eindhoven, een 22-jarige man uit Oirsbeek en een eveneens 22-jarige man uit Sittard. De politie doet verder onderzoek naar de zaak",
+    "locations": [
+      "Sittard"
+    ],
+    "country": "NL",
+    "country_score": 0.6666666666666666,
+    "country_evidence": [
+      [
+        "Eindhoven",
+        "NL"
+      ],
+      [
+        "Oirsbeek",
+        "NL"
+      ],
+      [
+        "Sittard",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "6553071a5d5ff8f98bf0a2405066720b": {
+    "feed": "Politie.nl",
+    "title": "Vuurwerk aangetroffen in woning Halsteren",
+    "url": "https://www.politie.nl/nieuws/2026/december/12/08-vuurwerk-aangetroffen-in-woning-halsteren.html",
+    "published": "Sat, 12 Dec 2026 09:25:00 GMT",
+    "summary": "Naar aanleiding van een anonieme melding over vuurwerk zijn agenten vorige week een woning binnengegaan. Daar troffen zij inderdaad een flinke hoeveelheid vuurwerk aan.",
+    "full_text": "Agenten ontvingen vorige week een anonieme melding over het in bezit hebben van een flinke hoeveelheid vuurwerk. Op 8 december 2026 zijn zij een woning in het centrum van Halsteren binnen gegaan en troffen daar inderdaad vuurwerk aan. Het vuurwerk is door een gespecialiseerd bedrijf in beslag genomen en het bleek te gaan om 21 kilo categorie F2 vuurwerk. De 47-jarige bewoner heeft hiervoor een boete ontvangen. Risico's van het opslaan van vuurwerk Het opslaan van illegaal vuurwerk in huis, een schuur, garage of voertuig brengt grote risico's met zich mee. Wat misschien onschuldig lijkt, kan in korte tijd uitgroeien tot een levensgevaarlijke situatie. Illegaal vuurwerk kan bij brand, verhitting, stoten of beschadiging onverwacht tot ontploffing komen. De gevolgen kunnen enorm zijn: ernstig letsel, blijvende gehoorschade, brand, grote materiële schade en zelfs levensgevaar voor bewoners, omwonenden en hulpverleners. Realiseer je dat je met het opslaan van illegaal vuurwerk niet alleen jezelf, maar ook je gezin, buren en omgeving in gevaar brengt. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen klein vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Vuurwerk uit het buitenland Vuurwerk kopen in het buitenland en meenemen naar Nederland is strafbaar. Begin er niet aan. Je betreedt een wereld van criminelen die niet bevoegd zijn en waar mogelijk zwaar explosief materiaal wordt verhandeld. Melden De politie zet in op meldingen over het transport, de handel, opslag en het gebruik van illegaal vuurwerk, maar ook op meldingen van misbruik van vuurwerk. Melden heeft altijd zin. Illegale handel en opslag van vuurwerk kunnen levensgevaarlijke situaties opleveren. Heb je hierover informatie? Meld dit dan bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem op 0800-7000 of via www.meldmisdaadanoniem.nl . Bij een acute gevaarlijke situatie bel je 112.",
+    "scraped_at": "2026-12-12T17:53:24.990133Z",
+    "id": "8f927701a245611035f70312a9175fd73f3d073f32c9f33bcce3402c58b0e881",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/12/08-vuurwerk-aangetroffen-in-woning-halsteren.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Agenten ontvingen vorige week een anonieme melding over het in bezit hebben van een flinke hoeveelheid vuurwerk. Op 8 december 2026 zijn zij een woning in het centrum van Halsteren binnen gegaan en troffen daar inderdaad vuurwerk aan. Het vuurwerk is door een gespecialiseerd bedrijf in beslag genomen en het bleek te gaan om 21 kilo categorie F2 vuurwerk. De 47-jarige bewoner heeft hiervoor een boete ontvangen. Risico's van het opslaan van vuurwerk Het opslaan van illegaal vuurwerk in huis, een schuur, garage of voertuig brengt grote risico's met zich mee. Wat misschien onschuldig lijkt, kan in korte tijd uitgroeien tot een levensgevaarlijke situatie. Illegaal vuurwerk kan bij brand, verhitting, stoten of beschadiging onverwacht tot ontploffing komen. De gevolgen kunnen enorm zijn: ernstig letsel, blijvende gehoorschade, brand, grote materiële schade en zelfs levensgevaar voor bewoners, omwonenden en hulpverleners. Realiseer je dat je met het opslaan van illegaal vuurwerk niet alleen jezelf, maar ook je gezin, buren en omgeving in gevaar brengt. Wet veilige jaarwisseling Sinds 1 augustus 2026 is de Wet veilige jaarwisseling van kracht. Deze wet introduceert een landelijk vuurwerkverbod voor consumenten. Het is consumenten verboden om vuurwerk uit de categorieën F2 en F3 te kopen, te bezitten en af te steken. Daarnaast mogen particulieren in Nederland geen pyrotechnische artikelen (onder andere bepaalde rookbommen, rookfakkels en signaalfakkels) uit categorie P1 kopen, bezitten of afsteken. Alleen klein vuurwerk uit categorie F1, zoals sterretjes en knalerwten, blijft toegestaan. Het doel van het vuurwerkverbod is het terugdringen van het aantal gewonden, schadegevallen en incidenten rond de jaarwisseling. Vuurwerk uit het buitenland Vuurwerk kopen in het buitenland en meenemen naar Nederland is strafbaar. Begin er niet aan. Je betreedt een wereld van criminelen die niet bevoegd zijn en waar mogelijk zwaar explosief materiaal wordt verhandeld. Melden De politie zet in op meldingen over het transport, de handel, opslag en het gebruik van illegaal vuurwerk, maar ook op meldingen van misbruik van vuurwerk. Melden heeft altijd zin. Illegale handel en opslag van vuurwerk kunnen levensgevaarlijke situaties opleveren. Heb je hierover informatie? Meld dit dan bij de politie via 0900-8844 of anoniem via Meld Misdaad Anoniem op 0800-7000 of via www.meldmisdaadanoniem.nl . Bij een acute gevaarlijke situatie bel je 112.",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 0.6666666666666666,
+    "country_evidence": [
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Melden",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "49-53",
+      "sector_name": "Transportation and storage"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "47-jarige bewoner",
+        "sector_code": "49-53",
+        "sector_name": "Transportation and storage",
+        "is_victim": true
+      },
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "49-53"
+    ]
   }
 }
