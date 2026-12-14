@@ -99828,5 +99828,534 @@
     "all_sectors_in_article": [
       "62"
     ]
+  },
+  "f911e09b64cf555ff87533d26dd5727d": {
+    "feed": "Omroep West - Economie",
+    "title": "Twee beruchte panden eindelijk tegen de vlakte na jaren van branden en overlast",
+    "url": "https://www.omroepwest.nl/economie/5181985/twee-beruchte-panden-eindelijk-tegen-de-vlakte-na-jaren-van-branden-en-overlast",
+    "published": "Mon, 14 Dec 2026 05:15:00 GMT",
+    "summary": "Na jaren van overlast, branden en gevaarlijke situaties komt er een einde aan twee beruchte kantoorpanden aan het Bredewater in Zoetermeer. De sloop van de Kristalkantoren en de Mammoet begint deze maandag. De provincie Zuid-Holland heeft groen licht gegeven, waardoor niets de sloop nog in de weg staat.",
+    "full_text": "ZOETERMEER - Na jaren van overlast, branden en gevaarlijke situaties komt er een einde aan twee beruchte kantoorpanden aan het Bredewater in Zoetermeer. De sloop van de Kristalkantoren en de Mammoet begint deze maandag. De provincie Zuid-Holland heeft groen licht gegeven, waardoor niets de sloop nog in de weg staat. De leegstaande kantoorpanden kregen de afgelopen tijd regelmatig te maken met inbraken en brandstichting. De grote brand op 7 mei 2026 was het dieptepunt. Om nieuwe incidenten te voorkomen, greep de gemeente in en werd permanente beveiliging ingezet. Maar zelfs met 24-uursbewaking en hoge beveiligingskosten bleef het misgaan. Volgens het college worden er nog iedere week mensen van de hekken gehaald. Als indringers toch naar binnen weten te komen, kunnen de brandweer en politie bij een incident niet veilig optreden door de gevaarlijke staat van de gebouwen. Met de donkere wintermaanden voor de deur vindt het stadsbestuur dat de situatie niet langer kan voortduren. Hoewel de gemeente de sloopmelding al in juli goedkeurde, was op basis van ecologisch onderzoek ook nog toestemming van de provincie nodig. Op verzoek van de gemeente heeft de provincie dat besluit op 8 december genomen. Daardoor zijn de voorbereidingen direct gestart en begint de aannemer maandag daadwerkelijk met de sloop. Het sloopwerk en het zorgvuldig verwijderen van het asbest nemen naar verwachting ongeveer een jaar in beslag. Omwonenden ontvangen van de aannemer een brief met daarin de precieze werktijden, de planning en een contactpunt voor eventuele meldingen van overlast. Doordat de sloop nu snel van start gaat, kan de toekomstige eigenaar begin 2027 beginnen met de verdere plannen voor woningbouw en vernieuwing van dit deel van nieuwbouwgebied Entree.",
+    "scraped_at": "2026-12-14T18:47:27.694493Z",
+    "id": "115c1602559e74feba803e86168be0ebea71219d3e6350ca495602ef3eaaf2a7",
+    "canonical_url": "https://www.omroepwest.nl/economie/5181985/twee-beruchte-panden-eindelijk-tegen-de-vlakte-na-jaren-van-branden-en-overlast",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "ZOETERMEER - Na jaren van overlast, branden en gevaarlijke situaties komt er een einde aan twee beruchte kantoorpanden aan het Bredewater in Zoetermeer. De sloop van de Kristalkantoren en de Mammoet begint deze maandag. De provincie Zuid-Holland heeft groen licht gegeven, waardoor niets de sloop nog in de weg staat. De leegstaande kantoorpanden kregen de afgelopen tijd regelmatig te maken met inbraken en brandstichting. De grote brand op 7 mei 2026 was het dieptepunt. Om nieuwe incidenten te voorkomen, greep de gemeente in en werd permanente beveiliging ingezet. Maar zelfs met 24-uursbewaking en hoge beveiligingskosten bleef het misgaan. Volgens het college worden er nog iedere week mensen van de hekken gehaald. Als indringers toch naar binnen weten te komen, kunnen de brandweer en politie bij een incident niet veilig optreden door de gevaarlijke staat van de gebouwen. Met de donkere wintermaanden voor de deur vindt het stadsbestuur dat de situatie niet langer kan voortduren. Hoewel de gemeente de sloopmelding al in juli goedkeurde, was op basis van ecologisch onderzoek ook nog toestemming van de provincie nodig. Op verzoek van de gemeente heeft de provincie dat besluit op 8 december genomen. Daardoor zijn de voorbereidingen direct gestart en begint de aannemer maandag daadwerkelijk met de sloop. Het sloopwerk en het zorgvuldig verwijderen van het asbest nemen naar verwachting ongeveer een jaar in beslag. Omwonenden ontvangen van de aannemer een brief met daarin de precieze werktijden, de planning en een contactpunt voor eventuele meldingen van overlast. Doordat de sloop nu snel van start gaat, kan de toekomstige eigenaar begin 2027 beginnen met de verdere plannen voor woningbouw en vernieuwing van dit deel van nieuwbouwgebied Entree.",
+    "locations": [
+      "provincie Zuid-Holland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Zoetermeer",
+        "NL"
+      ],
+      [
+        "provincie Zuid-Holland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304614602696039,
+    "sector_info": {
+      "sector_code": "41-43",
+      "sector_name": "Construction"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "ZOETERMEER - Na",
+        "sector_code": "41-43",
+        "sector_name": "Construction",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "41-43"
+    ]
+  },
+  "f6ecbdd2a0d5c4b15c7a29069a0aa100": {
+    "feed": "Politie.nl",
+    "title": "17-jarige jongen overleden na steekincident in school in Dordrecht, twee verdachten aangehouden",
+    "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html",
+    "published": "Mon, 14 Dec 2026 18:35:00 GMT",
+    "summary": "Maandag 14 december heeft rond 11.30 uur een steekincident plaatsgevonden in een school aan de Patersweg in Dordrecht. Het slachtoffer is gereanimeerd, maar de 17-jarige jongen uit de gemeente Molenlanden is ter plaatse overleden. Er zijn twee verdachten aangehouden.",
+    "full_text": "Aanhoudingen Kort na het incident heeft de politie een verdachte aangehouden in de school. Later is in Papendrecht een tweede verdachte aangehouden. Het gaat om twee 17-jarige jongens uit Papendrecht. De politie doet uitgebreid onderzoek naar wat er precies is gebeurd en wat de aanleiding was. Ook de Forensische Opsporing kwam ter plaatse om sporen veilig te stellen en verder onderzoek te doen. Inmiddels heeft de politie een Team Grootschalige Opsporing (TGO) ingericht. Opvang studenten De studenten bleven na het incident eerst in de school. Nadat zij persoonlijk over het incident werden geïnformeerd, en met de politie hadden gesproken, werden ze de school uit begeleid. Studenten en medewerkers die het incident van dichtbij hebben meegemaakt krijgen passende hulp. Iets gezien of gehoord? Heeft u informatie over het steekincident, maar nog niet met de politie gesproken? Neem dan contact op via 0900 - 8844. Alle informatie kan belangrijk zijn in het onderzoek.",
+    "scraped_at": "2026-12-14T18:47:04.986589Z",
+    "id": "8bdd977692f36a54057a954a451b8c87bf796e4543268872adbdaf62f5651f83",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Aanhoudingen Kort na het incident heeft de politie een verdachte aangehouden in de school. Later is in Papendrecht een tweede verdachte aangehouden. Het gaat om twee 17-jarige jongens uit Papendrecht. De politie doet uitgebreid onderzoek naar wat er precies is gebeurd en wat de aanleiding was. Ook de Forensische Opsporing kwam ter plaatse om sporen veilig te stellen en verder onderzoek te doen. Inmiddels heeft de politie een Team Grootschalige Opsporing (TGO) ingericht. Opvang studenten De studenten bleven na het incident eerst in de school. Nadat zij persoonlijk over het incident werden geïnformeerd, en met de politie hadden gesproken, werden ze de school uit begeleid. Studenten en medewerkers die het incident van dichtbij hebben meegemaakt krijgen passende hulp. Iets gezien of gehoord? Heeft u informatie over het steekincident, maar nog niet met de politie gesproken? Neem dan contact op via 0900 - 8844. Alle informatie kan belangrijk zijn in het onderzoek.",
+    "locations": [
+      "Papendrecht"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Papendrecht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Team Grootschalige Opsporing",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "TGO",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Opvang",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected"
+    ]
+  },
+  "b04bd0246afb98d3d000f2bd24302cc1": {
+    "feed": "Politie.nl",
+    "title": "Bestuurder overleden bij aanrijding in Broekhuizenvorst",
+    "url": "https://www.politie.nl/nieuws/2026/december/14/10-bestuurder-overleden-bij-aanrijding-in-broekhuizenvorst.html",
+    "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "summary": "Op de Broekstraat in Broekhuizenvorst heeft maandagmiddag een aanrijding tussen een auto en een tractor plaatsgevonden. De bestuurder van de auto is hierbij om het leven gekomen.",
+    "full_text": "De aanrijding vond even na 17:15 uur plaats op de Broekstraat. Overleden De bestuurder van de personenauto is aan de verwondingen overleden. Onderzoek De politie doet onderzoek naar de toedracht van het fatale ongeval.",
+    "scraped_at": "2026-12-14T18:47:04.986872Z",
+    "id": "d768fd657d0ce2c90116d1a6dca068ebf544d1f87c7ead98dce68620caaf75ab",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/14/10-bestuurder-overleden-bij-aanrijding-in-broekhuizenvorst.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De aanrijding vond even na 17:15 uur plaats op de Broekstraat. Overleden De bestuurder van de personenauto is aan de verwondingen overleden. Onderzoek De politie doet onderzoek naar de toedracht van het fatale ongeval.",
+    "locations": [
+      "Broekstraat"
+    ],
+    "country": "BE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Broekstraat",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "ac167d21fb1f53ee2e31a410152cdb66": {
+    "feed": "Politie.nl",
+    "title": "Verkeerde persoon getoond in opsporingsbericht",
+    "url": "https://www.politie.nl/nieuws/2026/december/14/03-verkeerde-persoon-getoond-in-opsporingsbericht.html",
+    "published": "Mon, 14 Dec 2026 17:42:00 GMT",
+    "summary": "Woensdag 9 december toonde de politie via social media en in het regionale opsporingsprogramma Bureau NH beelden van twee personen die verdacht worden in een zaak van het oplichten van een oudere vrouw uit Kortenhoef. De getoonde jonge vrouw heeft na het zien van de beelden zichzelf gemeld. Uit verder onderzoek blijkt dat zij ten onrechte als verdachte was aangemerkt.",
+    "full_text": "De jonge vrouw kwam in beeld omdat haar pinactie overeen leek te komen met de gegevens van het pinnen met de gestolen pinpas in Amsterdam. Achteraf bleek dat door de politie hier een verkeerde conclusie is getrokken. De getoonde jonge vrouw heeft niks met deze zaak te maken. De politie deelt alleen beelden van verdachten als het nodig om een zaak op te lossen. Dit gebeurt in overleg met het Openbaar Ministerie. Het doel is misdrijven oplossen. In dit geval blijkt - na onderzoek - dat de getoonde jonge vrouw geen verdachte is. Zij is op geen enkele manier betrokken bij het oplichten van de oudere vrouw en het pinnen met de gestolen pas. De beelden van de jonge vrouw hebben wij direct verwijderd. We verzoeken iedereen die beelden heeft gedeeld om deze ook te verwijderen. Politie en het Openbaar Ministerie betreuren deze fout zeer en hebben excuses aangeboden.",
+    "scraped_at": "2026-12-14T18:47:05.005739Z",
+    "id": "d934f9e63f185d9e535829721711ed739f668ab19c3b5b1824161aa13a9369ee",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/14/03-verkeerde-persoon-getoond-in-opsporingsbericht.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De jonge vrouw kwam in beeld omdat haar pinactie overeen leek te komen met de gegevens van het pinnen met de gestolen pinpas in Amsterdam. Achteraf bleek dat door de politie hier een verkeerde conclusie is getrokken. De getoonde jonge vrouw heeft niks met deze zaak te maken. De politie deelt alleen beelden van verdachten als het nodig om een zaak op te lossen. Dit gebeurt in overleg met het Openbaar Ministerie. Het doel is misdrijven oplossen. In dit geval blijkt - na onderzoek - dat de getoonde jonge vrouw geen verdachte is. Zij is op geen enkele manier betrokken bij het oplichten van de oudere vrouw en het pinnen met de gestolen pas. De beelden van de jonge vrouw hebben wij direct verwijderd. We verzoeken iedereen die beelden heeft gedeeld om deze ook te verwijderen. Politie en het Openbaar Ministerie betreuren deze fout zeer en hebben excuses aangeboden.",
+    "locations": [
+      "Amsterdam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Amsterdam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Openbaar Ministerie",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "fd45e0332e6062041256fb43391b59a5": {
+    "feed": "Politie.nl",
+    "title": "Politie houdt verdachte aan in onderzoek naar witwassen en illegaal gokken",
+    "url": "https://www.politie.nl/nieuws/2026/december/14/09-politie-houdt-verdachte-aan-in-onderzoek-naar-witwassen-en-illegaal-gokken.html",
+    "published": "Mon, 14 Dec 2026 13:47:00 GMT",
+    "summary": "De politie heeft maandagochtend, 14 december 2026, een verdachte aangehouden in een onderzoek naar het witwassen van crimineel geld en illegaal gokken. In een horecapand aan de Woenselse Markt in Eindhoven zijn doorzoekingen gedaan.",
+    "full_text": "De politie startte dit opsporingsonderzoek naar aanleiding van eerdere strafrechtelijk onderzoeken. Al snel richtte het onderzoek zich op de verdachte en een opgebouwd netwerk rondom het aanbieden van kansspelen zonder vergunning en het grootschalig witwassen van crimineel verkregen gelden. De verdachte heeft betrokkenheid bij de horecagelegenheid. De aangehouden verdachte is een man van 44 jaar uit Eindhoven. Verder onderzoek moet uitwijzen wat zijn exacte rol was. Doorzoekingen De horecagelegenheid en de bijbehorende woning zijn door de politie doorzocht. Er is onder meer gezocht naar contant geld, administratie en gegevensdragers. Er is onder andere beslag gelegd op een voertuig, contant geld en illegale tabak. Tijdens het doorzoeken van het horecapand werden er nog zes personen aangehouden voor het overtreden van de wet op de kansspelen. Gebiedsgerichte aanpak Dit onderzoek staat niet op zichzelf, maar valt binnen een gebiedsgerichte aanpak rond de Kruisstraat en Woenselse Markt in Eindhoven. De afgelopen twee jaar hebben politie en Openbaar Ministerie intensief onderzoek gedaan in het gebied. Dat heeft geleid tot verschillende strafrechtelijke en bestuurlijke maatregelen. Zo trok de gemeente op basis van onderzoeksinformatie al zeven exploitatievergunningen in en wordt er gewerkt aan de invoering van een ondernemingsvergunning voor ondernemers in het winkelgebied. Kruisstraat en Woenselse Markt Het gebied rond de Kruisstraat en Woenselse Markt in Eindhoven is divers aan culturen, levensstijlen en ondernemerschap. Aan het versterken van de mooie kanten van dit gebied wordt hard gewerkt. Dat gebeurt als onderdeel van Pact Woensel Zuid. Eén van de ambities is dat mensen zich op de Woenselse Markt en Kruisstraat fijn en veilig voelen, thuis en op straat. Dat gebeurt bijvoorbeeld door de grote verkeersoverlast en het zwerfafval te verminderen en te werken aan een uitgebreider winkelaanbod. Tegelijkertijd is er op de Woenselse Markt en Kruisstraat ook al langer sprake van criminaliteit, overlast en openbare ordeverstoringen. In project Aurora werken onder meer de gemeente, politie, openbaar ministerie en belastingdienst daarom samen om deze hardnekkige ondermijning aan te pakken. Niet alleen dit jaar maar de komende jaren. Dat doen we onder andere door criminele netwerken op te sporen en te bestrijden. Zo willen we de aantrekkingskracht doorbreken die dit gebied ongewenst ook heeft op criminelen. Ook willen we voorkomen dat deze zich (in zijn geheel) verplaatst naar een ander gebied in de stad. Op die manier maken we ruimte voor verbetering van het gebied en dragen we bij aan een fijne en veilige buurt.",
+    "scraped_at": "2026-12-14T18:47:05.007480Z",
+    "id": "d8fbe4370d29964dfdca41572168abda94805fbbb75698104784b0c2856ed083",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/14/09-politie-houdt-verdachte-aan-in-onderzoek-naar-witwassen-en-illegaal-gokken.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De politie startte dit opsporingsonderzoek naar aanleiding van eerdere strafrechtelijk onderzoeken. Al snel richtte het onderzoek zich op de verdachte en een opgebouwd netwerk rondom het aanbieden van kansspelen zonder vergunning en het grootschalig witwassen van crimineel verkregen gelden. De verdachte heeft betrokkenheid bij de horecagelegenheid. De aangehouden verdachte is een man van 44 jaar uit Eindhoven. Verder onderzoek moet uitwijzen wat zijn exacte rol was. Doorzoekingen De horecagelegenheid en de bijbehorende woning zijn door de politie doorzocht. Er is onder meer gezocht naar contant geld, administratie en gegevensdragers. Er is onder andere beslag gelegd op een voertuig, contant geld en illegale tabak. Tijdens het doorzoeken van het horecapand werden er nog zes personen aangehouden voor het overtreden van de wet op de kansspelen. Gebiedsgerichte aanpak Dit onderzoek staat niet op zichzelf, maar valt binnen een gebiedsgerichte aanpak rond de Kruisstraat en Woenselse Markt in Eindhoven. De afgelopen twee jaar hebben politie en Openbaar Ministerie intensief onderzoek gedaan in het gebied. Dat heeft geleid tot verschillende strafrechtelijke en bestuurlijke maatregelen. Zo trok de gemeente op basis van onderzoeksinformatie al zeven exploitatievergunningen in en wordt er gewerkt aan de invoering van een ondernemingsvergunning voor ondernemers in het winkelgebied. Kruisstraat en Woenselse Markt Het gebied rond de Kruisstraat en Woenselse Markt in Eindhoven is divers aan culturen, levensstijlen en ondernemerschap. Aan het versterken van de mooie kanten van dit gebied wordt hard gewerkt. Dat gebeurt als onderdeel van Pact Woensel Zuid. Eén van de ambities is dat mensen zich op de Woenselse Markt en Kruisstraat fijn en veilig voelen, thuis en op straat. Dat gebeurt bijvoorbeeld door de grote verkeersoverlast en het zwerfafval te verminderen en te werken aan een uitgebreider winkelaanbod. Tegelijkertijd is er op de Woenselse Markt en Kruisstraat ook al langer sprake van criminaliteit, overlast en openbare ordeverstoringen. In project Aurora werken onder meer de gemeente, politie, openbaar ministerie en belastingdienst daarom samen om deze hardnekkige ondermijning aan te pakken. Niet alleen dit jaar maar de komende jaren. Dat doen we onder andere door criminele netwerken op te sporen en te bestrijden. Zo willen we de aantrekkingskracht doorbreken die dit gebied ongewenst ook heeft op criminelen. Ook willen we voorkomen dat deze zich (in zijn geheel) verplaatst naar een ander gebied in de stad. Op die manier maken we ruimte voor verbetering van het gebied en dragen we bij aan een fijne en veilige buurt.",
+    "locations": [
+      "Kruisstraat"
+    ],
+    "country": "BE",
+    "country_score": 0.625,
+    "country_evidence": [
+      [
+        "Eindhoven",
+        "NL"
+      ],
+      [
+        "Kruisstraat",
+        "BE"
+      ],
+      [
+        "Eindhoven",
+        "NL"
+      ],
+      [
+        "Kruisstraat",
+        "BE"
+      ],
+      [
+        "Kruisstraat",
+        "BE"
+      ],
+      [
+        "Eindhoven",
+        "NL"
+      ],
+      [
+        "Kruisstraat",
+        "BE"
+      ],
+      [
+        "Kruisstraat",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6304617553614768,
+    "sme_probability": 0.7071355618229913,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Woenselse Markt",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Ministerie intensief onderzoek gedaan in",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Woenselse Markt",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Woenselse Markt",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Woenselse Markt",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Woenselse Markt",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "project Aurora",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "00"
+    ]
+  },
+  "3a2014c81872b5bc4489cd9c38bccdfd": {
+    "feed": "Politie.nl",
+    "title": "Politie vervangt in 2028 stroomstootwapen",
+    "url": "https://www.politie.nl/nieuws/2026/december/14/00-politie-vervangt-in-2028-stroomstootwapen.html",
+    "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "summary": "In 2028 wordt het huidige stroomstootwapen van de politie, de Taser X2, vervangen door de Taser 10. Deze heeft een groter bereik en maakt nauwkeuriger richten mogelijk. Basisteam Amersfoort en de Dienst Speciale Interventies (DSI) gaan het wapen vanaf januari 2027 gebruiken, de rest van het land volgt een jaar later.",
+    "full_text": "Sinds 2022 gebruiken ongeveer 17.000 politiemensen in de incidentafhandeling het stroomstootwapen Taser X2. Onderzoek en de praktijk laten zien dat het wapen kan helpen escalatie te voorkomen. Het is daarmee een belangrijke aanvulling op de uitrusting van de basispolitiezorg. De fabrikant produceert de Taser X2 echter niet meer. Daarom is vervanging nodig. Nieuw model, hetzelfde doel De Taser 10 verschilt op enkele punten van de Taser X2. Het nieuwe model heeft een groter bereik (van 7 naar 13 meter) en biedt meer mogelijkheden een verdachte te raken. Anders dan bij de huidige Taser worden de pijltjes afzonderlijk − één voor één − afgeschoten, waardoor de politiemedewerker nauwkeuriger kan richten. Ook is het nieuwe model beter bestand tegen water. Geen schokmodus Een belangrijk verschil met het huidige model is dat de Taser 10 geen schokmodus heeft. Bij de Taser X2 kan een politiemedewerker het wapen onder strikte voorwaarden rechtstreeks tegen het lichaam van een verdachte houden om een pijnprikkel toe te dienen. Het nieuwe model heeft die functie niet meer. Dit model biedt wel de mogelijkheid om iemand van dichtbij met twee pijlen te raken. Het verschil met de T2 is dat dat effectiever kan. De dreigfunctie (een waarschuwende pieptoon en een stroboscoop) blijft wel behouden. Agenten kunnen zo een verdachte waarschuwen zonder te schieten. Dit werkt goed, blijkt uit een pilot in Denemarken. In ongeveer 70 procent van de gevallen is dreigen voldoende om het verzet te beëindigen. De werking en het doel van beide stroomstootwapens zijn hetzelfde. Een stroomstoot zorgt ervoor dat iemand tijdelijk de controle over zijn spieren verliest. Daardoor kan een verdachte korte tijd geen verzet bieden en krijgt de politiemedewerker de gelegenheid de situatie onder controle te brengen. Medische veiligheid onderzocht Bij de keuze voor de Taser 10 is uitgebreid gekeken naar medische veiligheid, aan de hand van verschillende onafhankelijke onderzoeken en technische tests. Zo onderzocht TNO beide typen stroomstootwapen. Uit dat onderzoek blijkt dat het risico op letsel bij de Taser 10 vergelijkbaar is met dat van de Taser X2, en in sommige gevallen zelfs lager. Eerder onderzoek wees al uit dat het stroomstootwapen zelden leidt tot ernstige verwondingen . Starten  op kleine schaal Basisteam Amersfoort en de DSI krijgen in januari 2027 het wapen in gebruik. De betrokken politiemensen krijgen eerst een opleiding en gebruiken daarna het stroomstootwapen in de praktijk. Gedurende 12 maanden wordt gekeken naar hoe het wapen in de praktijk werkt en naar opleiding, beheer en opslag. Zo is er voldoende tijd om alle verbeteringen door te voeren voor de landelijke vervanging en bijpassende opleiding in 2028.",
+    "scraped_at": "2026-12-14T18:47:05.008407Z",
+    "id": "22e7ee0743c6b1e70d8d404ac257c06caf2d9279e333adbd671f28c75d495238",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/14/00-politie-vervangt-in-2028-stroomstootwapen.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Sinds 2022 gebruiken ongeveer 17.000 politiemensen in de incidentafhandeling het stroomstootwapen Taser X2. Onderzoek en de praktijk laten zien dat het wapen kan helpen escalatie te voorkomen. Het is daarmee een belangrijke aanvulling op de uitrusting van de basispolitiezorg. De fabrikant produceert de Taser X2 echter niet meer. Daarom is vervanging nodig. Nieuw model, hetzelfde doel De Taser 10 verschilt op enkele punten van de Taser X2. Het nieuwe model heeft een groter bereik (van 7 naar 13 meter) en biedt meer mogelijkheden een verdachte te raken. Anders dan bij de huidige Taser worden de pijltjes afzonderlijk − één voor één − afgeschoten, waardoor de politiemedewerker nauwkeuriger kan richten. Ook is het nieuwe model beter bestand tegen water. Geen schokmodus Een belangrijk verschil met het huidige model is dat de Taser 10 geen schokmodus heeft. Bij de Taser X2 kan een politiemedewerker het wapen onder strikte voorwaarden rechtstreeks tegen het lichaam van een verdachte houden om een pijnprikkel toe te dienen. Het nieuwe model heeft die functie niet meer. Dit model biedt wel de mogelijkheid om iemand van dichtbij met twee pijlen te raken. Het verschil met de T2 is dat dat effectiever kan. De dreigfunctie (een waarschuwende pieptoon en een stroboscoop) blijft wel behouden. Agenten kunnen zo een verdachte waarschuwen zonder te schieten. Dit werkt goed, blijkt uit een pilot in Denemarken. In ongeveer 70 procent van de gevallen is dreigen voldoende om het verzet te beëindigen. De werking en het doel van beide stroomstootwapens zijn hetzelfde. Een stroomstoot zorgt ervoor dat iemand tijdelijk de controle over zijn spieren verliest. Daardoor kan een verdachte korte tijd geen verzet bieden en krijgt de politiemedewerker de gelegenheid de situatie onder controle te brengen. Medische veiligheid onderzocht Bij de keuze voor de Taser 10 is uitgebreid gekeken naar medische veiligheid, aan de hand van verschillende onafhankelijke onderzoeken en technische tests. Zo onderzocht TNO beide typen stroomstootwapen. Uit dat onderzoek blijkt dat het risico op letsel bij de Taser 10 vergelijkbaar is met dat van de Taser X2, en in sommige gevallen zelfs lager. Eerder onderzoek wees al uit dat het stroomstootwapen zelden leidt tot ernstige verwondingen . Starten  op kleine schaal Basisteam Amersfoort en de DSI krijgen in januari 2027 het wapen in gebruik. De betrokken politiemensen krijgen eerst een opleiding en gebruiken daarna het stroomstootwapen in de praktijk. Gedurende 12 maanden wordt gekeken naar hoe het wapen in de praktijk werkt en naar opleiding, beheer en opslag. Zo is er voldoende tijd om alle verbeteringen door te voeren voor de landelijke vervanging en bijpassende opleiding in 2028.",
+    "locations": [
+      "Denemarken"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Denemarken",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "TNO",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "DSI",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "cdb28ed4bb178d69d82ecc0e52bc30eb": {
+    "feed": "RTV Noord",
+    "title": "Vergoeding immateriële schade komt op stoom, DeHaan Advocaten roept op: 'Meld je vóór 31 december'",
+    "url": "https://www.rtvnoord.nl/politiek/1459349/vergoeding-immateriele-schade-komt-op-stoom-dehaan-advocaten-roept-op-meld-je-voor-31-december",
+    "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "summary": "Aardbevingsgedupeerden die recht hebben op een immateriële schadevergoeding via DeHaan Advocaten, opgelet: wie nog niet gereageerd heeft op de uitnodiging, heeft hiervoor tot oudjaarsdag. Dat zegt advocaat Pieter Huitema, nu de uitbetalingen van de schikking met de Nederlandse Aardoliemaatschappij (NAM) eindelijk op gang komen.",
+    "full_text": "Aardbevingsgedupeerden die recht hebben op een immateriële schadevergoeding via DeHaan Advocaten, opgelet: wie nog niet gereageerd heeft op de uitnodiging, heeft hiervoor tot oudjaarsdag. Dat zegt advocaat Pieter Huitema, nu de uitbetalingen van de schikking met de Nederlandse Aardoliemaatschappij (NAM) eindelijk op gang komen. Zo’n vijfduizend Groningers sloten zich aan bij de massaclaim die DeHaan Advocaten in 2018 startte. In de rechtbank probeerde het advocatenkantoor een schadevergoeding te regelen voor Groningers die mentale en fysieke klachten overhielden aan de gaswinning. DeHaan zei toen vaak dossiers tegen te komen waarbij extra uitzoekwerk nodig was. ‘Denk aan heel ingewikkelde gezinssituaties, overlijdensgevallen of onduidelijke schadegevallen.’ De vlag hangt er nu anders bij, vertelt advocaat Pieter Huitema. Inmiddels is bij ruim duizend gedupeerden het dossier afgesloten. Bij hen staat het geld al op de rekening of is het wachten op de betaling van de NAM. Volgens Huitema heeft iedere rechthebbende - van wie de contactgegevens bekend zijn - een uitnodiging ontvangen om het proces te starten. Wat de afgelopen maanden niet meehielp, was dat het onmogelijk bleek om met sommige rechthebbenden in contact te komen. ‘We hebben te maken met overlijdensgevallen, of mensen zijn verhuisd en hebben hun nieuwe e-mail- of woonadres niet doorgegeven’, legt Huitema uit. Het advocatenkantoor heeft de afgelopen tijd geprobeerd om toch in contact te komen met gedupeerden of hun erfgenamen, maar dat is niet bij iedereen gelukt. ‘Personen die al enkele maanden geleden zijn uitgenodigd en niet reageren, ook niet na diverse reminders en telefoontjes, hebben nog tot 31 december aanstaande om in te loggen’, aldus het advocatenkantoor. Als je meer dan drie maanden geleden een uitnodiging hebt ontvangen en nog niet eerder bent ingelogd, heb je tot 31 december om dit te doen. Anders trekt DeHaan zich terug als je advocaat en moet je een nieuw kantoor zoeken om nog aanspraak te kunnen maken op de vergoeding. Rechthebbenden kunnen ook telefonisch contact opnemen met DeHaan of uitvoeringsorganisatie RIFF. Ook mensen die nog geen uitnodiging hebben ontvangen, maar denken wel recht te hebben op een vergoeding, kunnen contact opnemen. Dat er een deadline wordt gesteld, is onderdeel van de regeling, legt Huitema uit. De advocaat stelt dat zijn kantoor er alles aan heeft gedaan om rechthebbenden te bereiken. Huitema doet daarnaast een oproep aan mensen die zich wel hebben aangemeld, maar nog niet alle gegevens hebben aangeleverd. Hij vraagt hen om dit zo snel mogelijk te doen of anders contact te zoeken. Eén van de gedupeerden die een tijd moest wachten op haar uitbetaling is Coby Westerhof-Palmbergen (76). Zij voelde zich door de gevolgen van de gaswinning uiteindelijk genoodzaakt om naar Drenthe te verhuizen. Inmiddels heeft ze haar immateriële schadevergoeding binnen. ‘Het was een lange weg’, vertelt ze over het krijgen van de vergoeding. ‘Een deel van ons schadedossier was zoek. Het was heel frustrerend, maar na lang bakkeleien is het nu klaar en hebben we het geld op de rekening. We zijn blij en opgelucht en willen het nu lekker vergeten.’ Wat ze met het geld gaan doen? ‘Mijn partner en ik zijn binnenkort 55 jaar getrouwd. Dan gaan we samen met onze dochter een fijn feestje geven.’",
+    "scraped_at": "2026-12-14T18:47:51.533174Z",
+    "id": "9872b79f8239ed8c2500399dd964b64ca0d3f2e7c8a946a259a5e8adb2ab942b",
+    "canonical_url": "https://www.rtvnoord.nl/politiek/1459349/vergoeding-immateriele-schade-komt-op-stoom-dehaan-advocaten-roept-op-meld-je-voor-31-december",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Aardbevingsgedupeerden die recht hebben op een immateriële schadevergoeding via DeHaan Advocaten, opgelet: wie nog niet gereageerd heeft op de uitnodiging, heeft hiervoor tot oudjaarsdag. Dat zegt advocaat Pieter Huitema, nu de uitbetalingen van de schikking met de Nederlandse Aardoliemaatschappij (NAM) eindelijk op gang komen. Zo’n vijfduizend Groningers sloten zich aan bij de massaclaim die DeHaan Advocaten in 2018 startte. In de rechtbank probeerde het advocatenkantoor een schadevergoeding te regelen voor Groningers die mentale en fysieke klachten overhielden aan de gaswinning. DeHaan zei toen vaak dossiers tegen te komen waarbij extra uitzoekwerk nodig was. ‘Denk aan heel ingewikkelde gezinssituaties, overlijdensgevallen of onduidelijke schadegevallen.’ De vlag hangt er nu anders bij, vertelt advocaat Pieter Huitema. Inmiddels is bij ruim duizend gedupeerden het dossier afgesloten. Bij hen staat het geld al op de rekening of is het wachten op de betaling van de NAM. Volgens Huitema heeft iedere rechthebbende - van wie de contactgegevens bekend zijn - een uitnodiging ontvangen om het proces te starten. Wat de afgelopen maanden niet meehielp, was dat het onmogelijk bleek om met sommige rechthebbenden in contact te komen. ‘We hebben te maken met overlijdensgevallen, of mensen zijn verhuisd en hebben hun nieuwe e-mail- of woonadres niet doorgegeven’, legt Huitema uit. Het advocatenkantoor heeft de afgelopen tijd geprobeerd om toch in contact te komen met gedupeerden of hun erfgenamen, maar dat is niet bij iedereen gelukt. ‘Personen die al enkele maanden geleden zijn uitgenodigd en niet reageren, ook niet na diverse reminders en telefoontjes, hebben nog tot 31 december aanstaande om in te loggen’, aldus het advocatenkantoor. Als je meer dan drie maanden geleden een uitnodiging hebt ontvangen en nog niet eerder bent ingelogd, heb je tot 31 december om dit te doen. Anders trekt DeHaan zich terug als je advocaat en moet je een nieuw kantoor zoeken om nog aanspraak te kunnen maken op de vergoeding. Rechthebbenden kunnen ook telefonisch contact opnemen met DeHaan of uitvoeringsorganisatie RIFF. Ook mensen die nog geen uitnodiging hebben ontvangen, maar denken wel recht te hebben op een vergoeding, kunnen contact opnemen. Dat er een deadline wordt gesteld, is onderdeel van de regeling, legt Huitema uit. De advocaat stelt dat zijn kantoor er alles aan heeft gedaan om rechthebbenden te bereiken. Huitema doet daarnaast een oproep aan mensen die zich wel hebben aangemeld, maar nog niet alle gegevens hebben aangeleverd. Hij vraagt hen om dit zo snel mogelijk te doen of anders contact te zoeken. Eén van de gedupeerden die een tijd moest wachten op haar uitbetaling is Coby Westerhof-Palmbergen (76). Zij voelde zich door de gevolgen van de gaswinning uiteindelijk genoodzaakt om naar Drenthe te verhuizen. Inmiddels heeft ze haar immateriële schadevergoeding binnen. ‘Het was een lange weg’, vertelt ze over het krijgen van de vergoeding. ‘Een deel van ons schadedossier was zoek. Het was heel frustrerend, maar na lang bakkeleien is het nu klaar en hebben we het geld op de rekening. We zijn blij en opgelucht en willen het nu lekker vergeten.’ Wat ze met het geld gaan doen? ‘Mijn partner en ik zijn binnenkort 55 jaar getrouwd. Dan gaan we samen met onze dochter een fijn feestje geven.’",
+    "locations": [
+      "Drenthe"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Drenthe",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "DeHaan Advocaten",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Pieter Huitema",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Nederlandse Aardoliemaatschappij",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "NAM",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Pieter Huitema",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "NAM",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "DeHaan",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "DeHaan",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "RIFF",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Coby Westerhof-Palmbergen",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "a50d492734cdd39b101274a4b0b8c758": {
+    "feed": "RTV Noord",
+    "title": "Provincie grijpt nog niet in op Eemshavenweg, ondanks 'zorgwekkende' stijging van verkeersongevallen",
+    "url": "https://www.rtvnoord.nl/verkeer/1459146/provincie-grijpt-nog-niet-in-op-eemshavenweg-ondanks-zorgwekkende-stijging-van-verkeersongevallen",
+    "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+    "summary": "Het aantal ongevallen op de Eemshavenweg (N46) blijft oplopen. Dit jaar vonden er al 27 ongevallen plaats, met achttien gewonden en drie doden tot gevolg. Hoewel de provincie spreekt van een zorgwekkende stijging ten opzichte van voorgaande jaren, worden op korte termijn geen maatregelen verwacht.",
+    "full_text": "Het aantal ongevallen op de Eemshavenweg (N46) blijft oplopen. Dit jaar vonden er al 27 ongevallen plaats, met achttien gewonden en drie doden tot gevolg. Hoewel de provincie spreekt van een zorgwekkende stijging ten opzichte van voorgaande jaren, worden op korte termijn geen maatregelen verwacht. Op 31 maart vond dit jaar het eerste ongeval met dodelijke afloop plaats op de Eemshavenweg. Een 29-jarige vrouw uit de gemeente Eemsdelta overleed enkele dagen later in het ziekenhuis aan haar verwondingen. In september verongelukte op dezelfde weg bij Sint-Annen een 44-jarige Stadjer. Begin deze maand viel het derde dodelijke slachtoffer op de Eemshavenweg. Bij Huizinge botste een auto op een bestelbus. Een 65-jarige man uit Eemsdelta overleefde het ongeval niet; de bestuurder van de bestelbus, een 37-jarige man uit Friesland, raakte gewond. In de jaren 2020 tot en met 2024 lag het aantal ongevallen op de Eemshavenweg op gemiddeld dertien per jaar, waarbij op jaarbasis tussen de drie en vijf gewonden vielen. In 2021 was bovendien sprake van één dodelijk ongeval. In 2025 schoot het aantal ongelukken omhoog. Toen waren er 22 ongevallen op de provinciale weg tussen Stad en Eemshaven, waarbij drie mensen gewond raakten en twee mensen om het leven kwamen. Dit jaar liep het aantal ongevallen verder op, met tot dusver 27 ongelukken. Vooral het aantal gewonden steeg flink, naar achttien. ‘De stijging ten opzichte van voorgaande jaren is opvallend en zorgwekkend’, aldus woordvoerder Michelle Hamers van de provincie. Toch is het volgens de provincie te vroeg om te spreken van een structurele trend of een zogenoemde ‘blackspot’, een locatie waar veel ongevallen plaatsvinden. Waar de stijging vandaan komt, is volgens Hamers nog onvoldoende duidelijk. Daarnaar lopen verschillende politieonderzoeken. ‘Elk ongeval wordt afzonderlijk beoordeeld en levert aanvullende informatie op. Tegelijkertijd kijken wij nadrukkelijk naar het totale ongevallenbeeld op de N46 om te bepalen of er patronen of gemeenschappelijke factoren zichtbaar zijn.’ Woordvoerder Sven Nijenhuis van de politie laat desgevraagd weten dat de meeste onderzoeken nog gaande zijn. ‘De ervaring met verkeersongevallen is dat onderzoeken best wel tijd in beslag nemen’, aldus Nijenhuis. Dat heeft volgens hem onder meer te maken met sporen die nagelopen moeten worden en het gebrek aan bijvoorbeeld camerabeelden. Ook worden er soms simulaties gemaakt van de ongevallen. Toch lijkt er volgens Nijenhuis een algemeen beeld te ontstaan over de ongevallen op de Eemshavenweg. ‘Over het algemeen zijn het ongevallen waarbij een van de twee auto’s op de andere weghelft terechtkomt. Dan is de vraag hoe dat komt.’ En juist dat kan per ongeval verschillen. ‘Dat kan gebeuren door uitwijken, onoplettendheid, afleiding, inhalen, noem maar op.’ Er kunnen volgens Nijenhuis bovendien meerdere factoren meespelen. ‘Is de verkeersstroom bijvoorbeeld veranderd of is het drukker door omleidingen op andere plekken?’ Tijdens het politieonderzoek wordt daarom ook gekeken naar dat soort mogelijke ‘logische verklaringen’ voor de stijging van het aantal ongevallen. Daar komt bij dat in sommige gevallen een strafrechtelijk onderzoek volgt, bijvoorbeeld als het ongeluk het gevolg is van een verkeersovertreding. Dan buigt het Openbaar Ministerie (OM) zich over de zaak, wat het onderzoek verder kan vertragen. Het OM geeft aan niets te kunnen zeggen over de oorzaken van ongevallen op de Eemshavenweg. ‘Dat is echt maatwerk en per casus verschillend’, aldus een woordvoerder. De provincie gaf onlangs aan de veiligheid op de Eemshavenweg te willen verbeteren . Maar het duurt nog wel even voordat het zover is: die aanpak wordt gecombineerd met de geplande onderhoudswerkzaamheden aan de weg, die in 2028 van start gaan. De toename van het aantal ongelukken is voor de provincie vooralsnog geen aanleiding om op korte termijn al veiligheidsmaatregelen te treffen. ‘Op dit moment zijn er geen aanvullende verkeersmaatregelen voorzien vooruitlopend op de lopende analyses’, zegt Hamers. ‘Eerst moet zorgvuldig worden vastgesteld welke maatregelen effectief, uitvoerbaar en proportioneel zijn.’ Daarbij spelen volgens haar onder meer de haalbaarheid en het beschikbare geld een rol. ‘Tegelijkertijd realiseren wij ons dat de recente ongevallen aanleiding geven om de situatie op de N46 nauwlettend te blijven volgen.’ De politie benadrukt dat er wel bij de provincie aan de bel wordt getrokken als blijkt dat ongevallen direct het resultaat zijn van de inrichting van de weg. ‘Als we concluderen dat het aan de veiligheid van de weg heeft gelegen, dan zijn de lijntjes kort’, zegt Nijenhuis. ‘Dus als blijkt dat er direct actie ondernomen moet worden, dan geven we dat aan.’ Heb jij gevaarlijke situaties meegemaakt op de Eemshavenweg? Of mijd je de weg zelfs helemaal? Laat het ons weten",
+    "scraped_at": "2026-12-14T18:47:57.870004Z",
+    "id": "67b48113b4da1b055fa94249e2328f71f697abe49060082db436619ed4022360",
+    "canonical_url": "https://www.rtvnoord.nl/verkeer/1459146/provincie-grijpt-nog-niet-in-op-eemshavenweg-ondanks-zorgwekkende-stijging-van-verkeersongevallen",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Het aantal ongevallen op de Eemshavenweg (N46) blijft oplopen. Dit jaar vonden er al 27 ongevallen plaats, met achttien gewonden en drie doden tot gevolg. Hoewel de provincie spreekt van een zorgwekkende stijging ten opzichte van voorgaande jaren, worden op korte termijn geen maatregelen verwacht. Op 31 maart vond dit jaar het eerste ongeval met dodelijke afloop plaats op de Eemshavenweg. Een 29-jarige vrouw uit de gemeente Eemsdelta overleed enkele dagen later in het ziekenhuis aan haar verwondingen. In september verongelukte op dezelfde weg bij Sint-Annen een 44-jarige Stadjer. Begin deze maand viel het derde dodelijke slachtoffer op de Eemshavenweg. Bij Huizinge botste een auto op een bestelbus. Een 65-jarige man uit Eemsdelta overleefde het ongeval niet; de bestuurder van de bestelbus, een 37-jarige man uit Friesland, raakte gewond. In de jaren 2020 tot en met 2024 lag het aantal ongevallen op de Eemshavenweg op gemiddeld dertien per jaar, waarbij op jaarbasis tussen de drie en vijf gewonden vielen. In 2021 was bovendien sprake van één dodelijk ongeval. In 2025 schoot het aantal ongelukken omhoog. Toen waren er 22 ongevallen op de provinciale weg tussen Stad en Eemshaven, waarbij drie mensen gewond raakten en twee mensen om het leven kwamen. Dit jaar liep het aantal ongevallen verder op, met tot dusver 27 ongelukken. Vooral het aantal gewonden steeg flink, naar achttien. ‘De stijging ten opzichte van voorgaande jaren is opvallend en zorgwekkend’, aldus woordvoerder Michelle Hamers van de provincie. Toch is het volgens de provincie te vroeg om te spreken van een structurele trend of een zogenoemde ‘blackspot’, een locatie waar veel ongevallen plaatsvinden. Waar de stijging vandaan komt, is volgens Hamers nog onvoldoende duidelijk. Daarnaar lopen verschillende politieonderzoeken. ‘Elk ongeval wordt afzonderlijk beoordeeld en levert aanvullende informatie op. Tegelijkertijd kijken wij nadrukkelijk naar het totale ongevallenbeeld op de N46 om te bepalen of er patronen of gemeenschappelijke factoren zichtbaar zijn.’ Woordvoerder Sven Nijenhuis van de politie laat desgevraagd weten dat de meeste onderzoeken nog gaande zijn. ‘De ervaring met verkeersongevallen is dat onderzoeken best wel tijd in beslag nemen’, aldus Nijenhuis. Dat heeft volgens hem onder meer te maken met sporen die nagelopen moeten worden en het gebrek aan bijvoorbeeld camerabeelden. Ook worden er soms simulaties gemaakt van de ongevallen. Toch lijkt er volgens Nijenhuis een algemeen beeld te ontstaan over de ongevallen op de Eemshavenweg. ‘Over het algemeen zijn het ongevallen waarbij een van de twee auto’s op de andere weghelft terechtkomt. Dan is de vraag hoe dat komt.’ En juist dat kan per ongeval verschillen. ‘Dat kan gebeuren door uitwijken, onoplettendheid, afleiding, inhalen, noem maar op.’ Er kunnen volgens Nijenhuis bovendien meerdere factoren meespelen. ‘Is de verkeersstroom bijvoorbeeld veranderd of is het drukker door omleidingen op andere plekken?’ Tijdens het politieonderzoek wordt daarom ook gekeken naar dat soort mogelijke ‘logische verklaringen’ voor de stijging van het aantal ongevallen. Daar komt bij dat in sommige gevallen een strafrechtelijk onderzoek volgt, bijvoorbeeld als het ongeluk het gevolg is van een verkeersovertreding. Dan buigt het Openbaar Ministerie (OM) zich over de zaak, wat het onderzoek verder kan vertragen. Het OM geeft aan niets te kunnen zeggen over de oorzaken van ongevallen op de Eemshavenweg. ‘Dat is echt maatwerk en per casus verschillend’, aldus een woordvoerder. De provincie gaf onlangs aan de veiligheid op de Eemshavenweg te willen verbeteren . Maar het duurt nog wel even voordat het zover is: die aanpak wordt gecombineerd met de geplande onderhoudswerkzaamheden aan de weg, die in 2028 van start gaan. De toename van het aantal ongelukken is voor de provincie vooralsnog geen aanleiding om op korte termijn al veiligheidsmaatregelen te treffen. ‘Op dit moment zijn er geen aanvullende verkeersmaatregelen voorzien vooruitlopend op de lopende analyses’, zegt Hamers. ‘Eerst moet zorgvuldig worden vastgesteld welke maatregelen effectief, uitvoerbaar en proportioneel zijn.’ Daarbij spelen volgens haar onder meer de haalbaarheid en het beschikbare geld een rol. ‘Tegelijkertijd realiseren wij ons dat de recente ongevallen aanleiding geven om de situatie op de N46 nauwlettend te blijven volgen.’ De politie benadrukt dat er wel bij de provincie aan de bel wordt getrokken als blijkt dat ongevallen direct het resultaat zijn van de inrichting van de weg. ‘Als we concluderen dat het aan de veiligheid van de weg heeft gelegen, dan zijn de lijntjes kort’, zegt Nijenhuis. ‘Dus als blijkt dat er direct actie ondernomen moet worden, dan geven we dat aan.’ Heb jij gevaarlijke situaties meegemaakt op de Eemshavenweg? Of mijd je de weg zelfs helemaal? Laat het ons weten",
+    "locations": [
+      "Friesland"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Friesland",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Eemshavenweg",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "N46",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Eemshavenweg",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Stadjer",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Eemshavenweg",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Stad en Eemshaven",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Michelle Hamers",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Hamers",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "N46",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Sven Nijenhuis",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "56.3"
+    ]
   }
 }

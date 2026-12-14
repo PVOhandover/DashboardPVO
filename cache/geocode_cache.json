@@ -1982,5 +1982,17 @@
   "Spaarndam": {
     "lat": 52.4127958,
     "lon": 4.6820132
+  },
+  "Friesland": {
+    "lat": 53.0923689,
+    "lon": 5.777043
+  },
+  "Kruisstraat": {
+    "lat": 51.7321399,
+    "lon": 5.395511
+  },
+  "provincie Zuid-Holland": {
+    "lat": 51.927373,
+    "lon": 4.7793445
   }
 }
