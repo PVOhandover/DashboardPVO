@@ -1994,5 +1994,9 @@
   "provincie Zuid-Holland": {
     "lat": 51.927373,
     "lon": 4.7793445
+  },
+  "Broekstraat": {
+    "lat": 50.8754628,
+    "lon": 4.6926066
   }
 }

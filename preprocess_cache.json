@@ -100357,5 +100357,232 @@
       "not_affected",
       "56.3"
     ]
+  },
+  "c4d3680522f57834c54919174c72524a": {
+    "feed": "Politie.nl",
+    "title": "Twee 16-jarige nepagenten aangehouden voor oplichting in Edam",
+    "url": "https://www.politie.nl/nieuws/2026/december/15/04-nepagenten-edam.html",
+    "published": "Tue, 15 Dec 2026 12:20:00 GMT",
+    "summary": "Een oudere dame werd opgebeld door een persoon die zich voordeed als agent van politie Purmerend. Deze ‘agent’ vertelde dat iemand sieraden zou ophalen om veilig te stellen. Dankzij een oplettende omstander is de politie gebeld. Toen de oplichters aan de deur verschenen, zijn ze op heterdaad aangehouden.",
+    "full_text": "De eerste verdachte, een 16-jarige meisje uit Purmerend, kwam maandag 14 december 2026 rond 15.30 uur aan de deur. Dit was in Edam. Ze wilde sieraden meenemen van de oudere dame en deed zich hierbij voor als agent. Een omstander heeft 112 gebeld, waarna het meisje op heterdaad werd aangehouden. Camerabeelden Uit camerabeelden blijkt dat het meisje op het adres kwam met een tweede verdachte. Die zou de eerste verdachte afgezet hebben vanuit een taxi. Na het opsporen van de taxi, bleek dat de tweede verdachte ook een passagier was geweest van dit voertuig. De beschrijving die de chauffeur gaf kwam overeen met het signalement dat omstanders eerder hadden gegeven. Bus Een aantal andere agenten die nog in de omgeving aan het speuren waren, zagen de tweede verdachte in een bus stappen. De bus is aan de kant gezet. Doordat het signalement overeenkwam met camerabeelden, is ook deze verdachte aangehouden voor oplichting. Dit betreft een 16-jarige jongen uit Purmerend. Meerdere casussen Beide verdachten zitten vast en moeten nog voorgeleid worden. Het 16-jarige meisje is ook verdacht van betrokkenheid bij meerdere andere nepagent casussen in Nederland. Nepagenten Nepagenten doen zich voor als iemand van de politie en gebruiken vaak allerlei verhalen om het vertrouwen te winnen. Hoe kunt u deze herkennen? Wij zullen als politie nooit waardevolle spullen of bankpassen komen ophalen. Wanneer u twijfelt of een nepagent voor uw deur staat: houd uw deur dicht en bel 112. Deze kunnen snel controleren of het om een echte agent gaat of niet. PL11002026305300",
+    "scraped_at": "2026-12-15T22:50:37.588408Z",
+    "id": "6c8c244239ebadb04fb860ffdbf3fdce070b1cd4a5b921368c8f4a1581ae876f",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/15/04-nepagenten-edam.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De eerste verdachte, een 16-jarige meisje uit Purmerend, kwam maandag 14 december 2026 rond 15.30 uur aan de deur. Dit was in Edam. Ze wilde sieraden meenemen van de oudere dame en deed zich hierbij voor als agent. Een omstander heeft 112 gebeld, waarna het meisje op heterdaad werd aangehouden. Camerabeelden Uit camerabeelden blijkt dat het meisje op het adres kwam met een tweede verdachte. Die zou de eerste verdachte afgezet hebben vanuit een taxi. Na het opsporen van de taxi, bleek dat de tweede verdachte ook een passagier was geweest van dit voertuig. De beschrijving die de chauffeur gaf kwam overeen met het signalement dat omstanders eerder hadden gegeven. Bus Een aantal andere agenten die nog in de omgeving aan het speuren waren, zagen de tweede verdachte in een bus stappen. De bus is aan de kant gezet. Doordat het signalement overeenkwam met camerabeelden, is ook deze verdachte aangehouden voor oplichting. Dit betreft een 16-jarige jongen uit Purmerend. Meerdere casussen Beide verdachten zitten vast en moeten nog voorgeleid worden. Het 16-jarige meisje is ook verdacht van betrokkenheid bij meerdere andere nepagent casussen in Nederland. Nepagenten Nepagenten doen zich voor als iemand van de politie en gebruiken vaak allerlei verhalen om het vertrouwen te winnen. Hoe kunt u deze herkennen? Wij zullen als politie nooit waardevolle spullen of bankpassen komen ophalen. Wanneer u twijfelt of een nepagent voor uw deur staat: houd uw deur dicht en bel 112. Deze kunnen snel controleren of het om een echte agent gaat of niet. PL11002026305300",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Edam",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304615609480185,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "49-53",
+      "sector_name": "Transportation and storage"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "PL11002026305300",
+        "sector_code": "49-53",
+        "sector_name": "Transportation and storage",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "49-53"
+    ]
+  },
+  "3db5a28514f2c60b88c58d029228fd24": {
+    "feed": "Politie.nl",
+    "title": "Politiemedewerker van het basisteam Roermond buiten functie gesteld",
+    "url": "https://www.politie.nl/nieuws/2026/december/15/politiemedewerker-basisteam-roermond-buiten-functie-gesteld.html",
+    "published": "Tue, 15 Dec 2026 08:41:00 GMT",
+    "summary": "Op maandag 7 december is een politiemedewerker van het basisteam Roermond buiten functie gesteld. Dit omdat er een disciplinair onderzoek naar de gedragingen van deze medewerker is gestart. Het onderzoek is gestart naar aanleiding van meldingen over grensoverschrijdend gedrag en het onvoldoende bewaken van professionele grenzen.",
+    "full_text": "Uit het onderzoek moet blijken of hier sprake is van plichtsverzuim en welke consequenties dat heeft. Toch zijn de gedragingen van dien aard, dat besloten is om deze medewerker gedurende het onderzoek buiten functie te stellen. Dat neemt niet weg dat iemand onschuldig is tot het tegendeel bewezen is. Een disciplinair onderzoek staat onder leiding van het bevoegd gezag (de eenheidsleiding) en onderzoekt of er sprake is van plichtsverzuim: heeft iemand zich gedragen zoals een politieambtenaar zich hoort te gedragen? Overigens hoeft dit niet altijd tot ontslag te leiden, dat hangt van het feit en de situatie af.",
+    "scraped_at": "2026-12-15T22:50:37.588834Z",
+    "id": "cb00f2fc7d7d3ffbc63e5ffd181078642c9fc47336bdf11f9dc2d5dfa13254f8",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/15/politiemedewerker-basisteam-roermond-buiten-functie-gesteld.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Uit het onderzoek moet blijken of hier sprake is van plichtsverzuim en welke consequenties dat heeft. Toch zijn de gedragingen van dien aard, dat besloten is om deze medewerker gedurende het onderzoek buiten functie te stellen. Dat neemt niet weg dat iemand onschuldig is tot het tegendeel bewezen is. Een disciplinair onderzoek staat onder leiding van het bevoegd gezag (de eenheidsleiding) en onderzoekt of er sprake is van plichtsverzuim: heeft iemand zich gedragen zoals een politieambtenaar zich hoort te gedragen? Overigens hoeft dit niet altijd tot ontslag te leiden, dat hangt van het feit en de situatie af.",
+    "locations": [
+      "blijken"
+    ],
+    "country": "BE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "blijken",
+        "BE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": []
+  },
+  "5437daa80c7e30e9fa5bb7c24331e218": {
+    "feed": "Omroep West - Economie",
+    "title": "Delft, Gouda en Westland in beeld bij onderzoek naar kleine kerncentrales",
+    "url": "https://www.omroepwest.nl/economie/5182269/delft-gouda-en-westland-in-beeld-bij-onderzoek-naar-kleine-kerncentrales",
+    "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "summary": "De industrie en glastuinbouw in Zuid-Holland kunnen baat hebben bij een mini-kerncentrale. Dat komt naar voren uit onderzoeken die de provincie heeft laten uitvoeren naar de mogelijkheden van zogeheten Small Modular Reactors (SMR's). De rapporten gaan vooral over de eisen waaraan een mogelijke locatie moet voldoen en welke rol een SMR kan spelen in het energiesysteem. Onder andere Delft, Gouda en het Westland worden als mogelijke locaties genoemd.",
+    "full_text": "REGIO - De industrie en glastuinbouw in Zuid-Holland kunnen baat hebben bij een mini-kerncentrale. Dat komt naar voren uit onderzoeken die de provincie heeft laten uitvoeren naar de mogelijkheden van zogeheten Small Modular Reactors (SMR's). De rapporten gaan vooral over de eisen waaraan een mogelijke locatie moet voldoen en welke rol een SMR kan spelen in het energiesysteem. Onder andere Delft, Gouda en het Westland worden als mogelijke locaties genoemd. 'Op basis van de uitkomsten van de onderzoeken is het niet mogelijk om specifieke voorkeurslocaties aan te wijzen', aldus het Zuid-Hollandse college. Dat heeft in opdracht van de coalitiepartijen Pro, VVD, BBB en CDA de potentie van modulaire kernreactoren in beeld gebracht, schrijft persbureau ANP. Met name de kleinere SMR's , met een elektrisch vermogen tot 50 megawatt (MWe), zouden 'op de lange termijn' (na 2040) een 'betekenisvolle bijdrage' kunnen leveren aan het Zuid-Hollandse energiesysteem, aldus het college. De grootste meerwaarde zit naar verwachting niet in de levering van elektriciteit, maar van warmte aan de industriële clusters en glastuinders. Uit onderzoek blijkt dat onder andere Delft, Gouda en Westland plaatsen zijn waar een mini-kerncentrale van pas kan komen. Waar de meeste gemeenten eerder juist afwijzend reageerden op onderzoeken naar kleine kerncentrales, was Westland juist positief . Een SMR is een kleine variant van een traditionele kerncentrale. Alleen in China en Rusland staan ze al. In Canada, Groot-Brittannië en de Verenigde Staten worden SMR's gebouwd of zijn er concrete plannen. De bouw kost nu nog miljarden, maar zou goedkoper moeten worden zodra er meer modulaire varianten op de markt zijn. Het Nederlandse kabinet houdt de ontwikkelingen in de gaten en heeft ook al diverse onderzoeken laten doen. Provincies zien eveneens potentie in de kleine reactoren. Gelderland is het verste en heeft al concrete locaties in beeld. Het huidige provinciebestuur hoopt dat rond 2035 de eerste SMR in Gelderland geopend kan worden. De provincie Zuid-Holland presenteert nu ook de uitkomsten van drie onderzoeken, waarvan er één is gemaakt in opdracht van Havenbedrijf Rotterdam. Adviesbureau Haskoning ziet op de Maasvlakte en het Botlekgebied toegevoegde waarde in een SMR die rechtstreeks elektriciteit en warmte kan leveren aan bedrijven. Een ander bureau, Quo Mare, wijst dus onder meer Delft, Gouda, Zwijndrecht en Westland aan als plekken waar een mini-kerncentrale van pas kan komen. Een uitgebreid onderzoek van Tractebel en Haskoning schetst vooral de randvoorwaarden, de (ruimtelijke) beperkingen die er in Zuid-Holland zijn en ook hoe een eventuele aanvraag voor de bouw van een SMR behandeld zou moeten worden. Binnen Provinciale Staten zijn de meningen over kernenergie heel verdeeld. De definitie van een SMR is volgens de Rijksoverheid als volgt:",
+    "scraped_at": "2026-12-15T22:51:06.554889Z",
+    "id": "3a7281ccaf0e24ba6bec321d5be41b4e32208afd7a55c04d95b184d9ae372bf0",
+    "canonical_url": "https://www.omroepwest.nl/economie/5182269/delft-gouda-en-westland-in-beeld-bij-onderzoek-naar-kleine-kerncentrales",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "REGIO - De industrie en glastuinbouw in Zuid-Holland kunnen baat hebben bij een mini-kerncentrale. Dat komt naar voren uit onderzoeken die de provincie heeft laten uitvoeren naar de mogelijkheden van zogeheten Small Modular Reactors (SMR's). De rapporten gaan vooral over de eisen waaraan een mogelijke locatie moet voldoen en welke rol een SMR kan spelen in het energiesysteem. Onder andere Delft, Gouda en het Westland worden als mogelijke locaties genoemd. 'Op basis van de uitkomsten van de onderzoeken is het niet mogelijk om specifieke voorkeurslocaties aan te wijzen', aldus het Zuid-Hollandse college. Dat heeft in opdracht van de coalitiepartijen Pro, VVD, BBB en CDA de potentie van modulaire kernreactoren in beeld gebracht, schrijft persbureau ANP. Met name de kleinere SMR's , met een elektrisch vermogen tot 50 megawatt (MWe), zouden 'op de lange termijn' (na 2040) een 'betekenisvolle bijdrage' kunnen leveren aan het Zuid-Hollandse energiesysteem, aldus het college. De grootste meerwaarde zit naar verwachting niet in de levering van elektriciteit, maar van warmte aan de industriële clusters en glastuinders. Uit onderzoek blijkt dat onder andere Delft, Gouda en Westland plaatsen zijn waar een mini-kerncentrale van pas kan komen. Waar de meeste gemeenten eerder juist afwijzend reageerden op onderzoeken naar kleine kerncentrales, was Westland juist positief . Een SMR is een kleine variant van een traditionele kerncentrale. Alleen in China en Rusland staan ze al. In Canada, Groot-Brittannië en de Verenigde Staten worden SMR's gebouwd of zijn er concrete plannen. De bouw kost nu nog miljarden, maar zou goedkoper moeten worden zodra er meer modulaire varianten op de markt zijn. Het Nederlandse kabinet houdt de ontwikkelingen in de gaten en heeft ook al diverse onderzoeken laten doen. Provincies zien eveneens potentie in de kleine reactoren. Gelderland is het verste en heeft al concrete locaties in beeld. Het huidige provinciebestuur hoopt dat rond 2035 de eerste SMR in Gelderland geopend kan worden. De provincie Zuid-Holland presenteert nu ook de uitkomsten van drie onderzoeken, waarvan er één is gemaakt in opdracht van Havenbedrijf Rotterdam. Adviesbureau Haskoning ziet op de Maasvlakte en het Botlekgebied toegevoegde waarde in een SMR die rechtstreeks elektriciteit en warmte kan leveren aan bedrijven. Een ander bureau, Quo Mare, wijst dus onder meer Delft, Gouda, Zwijndrecht en Westland aan als plekken waar een mini-kerncentrale van pas kan komen. Een uitgebreid onderzoek van Tractebel en Haskoning schetst vooral de randvoorwaarden, de (ruimtelijke) beperkingen die er in Zuid-Holland zijn en ook hoe een eventuele aanvraag voor de bouw van een SMR behandeld zou moeten worden. Binnen Provinciale Staten zijn de meningen over kernenergie heel verdeeld. De definitie van een SMR is volgens de Rijksoverheid als volgt:",
+    "locations": [
+      "Gouda"
+    ],
+    "country": "NL",
+    "country_score": 0.8571428571428571,
+    "country_evidence": [
+      [
+        "Zuid-Holland",
+        "NL"
+      ],
+      [
+        "Gouda",
+        "NL"
+      ],
+      [
+        "Westland",
+        "NL"
+      ],
+      [
+        "Gouda",
+        "NL"
+      ],
+      [
+        "Westland",
+        "NL"
+      ],
+      [
+        "Westland",
+        "NL"
+      ],
+      [
+        "Canada",
+        "BE"
+      ],
+      [
+        "Gelderland",
+        "NL"
+      ],
+      [
+        "Gelderland",
+        "NL"
+      ],
+      [
+        "provincie Zuid-Holland",
+        "NL"
+      ],
+      [
+        "Gouda",
+        "NL"
+      ],
+      [
+        "Zwijndrecht",
+        "BE"
+      ],
+      [
+        "Westland",
+        "NL"
+      ],
+      [
+        "Zuid-Holland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "REGIO",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Small Modular Reactors",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "SMR's",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "SMR",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Delft",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Pro",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "VVD",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "BBB",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "CDA",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "ANP",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
   }
 }
