@@ -100584,5 +100584,47 @@
     "all_sectors_in_article": [
       "00"
     ]
+  },
+  "89159a6977c8c66bbab94900d3f24d7a": {
+    "feed": "L1 Nieuws",
+    "title": "Fietser gewond na botsing met auto: automobilist rijdt door",
+    "url": "https://www.l1.nl/112/3288534/fietser-gewond-na-botsing-met-auto-automobilist-rijdt-door",
+    "published": "Tue, 15 Dec 2026 19:11:27 GMT",
+    "summary": "Een fietser is dinsdagmiddag gewond geraakt toen hij met zijn elektrische crossfiets tegen een auto botste in Stramproy. De automobilist reed na de botsing door.",
+    "full_text": "Een fietser is dinsdagmiddag gewond geraakt toen hij met zijn elektrische crossfiets tegen een auto botste in Stramproy. De automobilist reed na de botsing door. Het ongeval gebeurde op de fietsoversteek bij de T-splitsing van Savelveld met de Maaseikerweg (N292). De jongeman op de elektrische crossfiets botste tegen een afslaande auto. Voorbijgangers stopte om hulp te verlenen aan het slachtoffer, schrijft de lokale nieuwssite WeertdeGekste . Hij werd in een ambulance onderzocht en voor controle naar het ziekenhuis gebracht. De politie hielp bij de afwikkeling van het ongeval.",
+    "scraped_at": "2026-12-16T14:06:15.276080Z",
+    "id": "5e384e818efd1af7f8287460db8a2916d53c660891461ff9856c9650a0f5d97a",
+    "canonical_url": "https://www.l1.nl/112/3288534/fietser-gewond-na-botsing-met-auto-automobilist-rijdt-door",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een fietser is dinsdagmiddag gewond geraakt toen hij met zijn elektrische crossfiets tegen een auto botste in Stramproy. De automobilist reed na de botsing door. Het ongeval gebeurde op de fietsoversteek bij de T-splitsing van Savelveld met de Maaseikerweg (N292). De jongeman op de elektrische crossfiets botste tegen een afslaande auto. Voorbijgangers stopte om hulp te verlenen aan het slachtoffer, schrijft de lokale nieuwssite WeertdeGekste . Hij werd in een ambulance onderzocht en voor controle naar het ziekenhuis gebracht. De politie hielp bij de afwikkeling van het ongeval.",
+    "locations": [
+      "Stramproy"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Stramproy",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "86",
+      "sector_name": "Human health activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "WeertdeGekste",
+        "sector_code": "86",
+        "sector_name": "Human health activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "86"
+    ]
   }
 }
