@@ -100626,5 +100626,651 @@
     "all_sectors_in_article": [
       "86"
     ]
+  },
+  "7eb65eca99573f5cf7162ac487fd8fa0": {
+    "feed": "Politie.nl",
+    "title": "Arnhemse kelderbox blijkt opslagplaats voor ruim 200 kilo zwaar vuurwerk",
+    "url": "https://www.politie.nl/nieuws/2026/december/17/02-arnhemse-kelderbox-blijkt-opslagplaats-voor-ruim-200-kilo-zwaar-vuurwerk.html",
+    "published": "Thu, 17 Dec 2026 09:44:00 GMT",
+    "summary": "Op dinsdag 15 december heeft de politie in een kelderbox aan de Van Galenstraat in Arnhem ruim 200 kilo zwaar vuurwerk aangetroffen. Deze locatie kwam naar voren in een lopend onderzoek. Er zijn twee verdachten aangehouden.",
+    "full_text": "Afbeelding is ter illustratie De politie deed al langer onderzoek naar illegale handel in professioneel vuurwerk. Zo kwam een kelderbox aan de Van Galenstraat in Arnhem in beeld. Toen de politie daar naar binnen ging, trof die voor ruim 200 kilo aan cobra’s en nitraten aan. Een 22-jarige man uit Deventer en een 25-jarige man uit Beuningen zijn aangehouden voor het bezitten van en handelen in zwaar vuurwerk. De man uit Deventer is inmiddels heengezonden, maar blijft wel verdachte. De verdachte uit Beuningen zit vast. Verder onderzoek Het vuurwerk is meegenomen door een professioneel bedrijf. Het wordt geanalyseerd en daarna vernietigd. De betrokkenheid van de twee verdachten bij de handel wordt nader onderzocht. Gevaren van vuurwerk Het opslaan van meer dan 200 kilo zwaar vuurwerk komt met enorme risico’s. Als hier brand was ontstaan, had dat levensbedreigende situaties kunnen veroorzaken voor de omwonenden. Het opsporen van vuurwerk is het hele jaar, maar met name in aanloop naar de jaarwisseling extra belangrijk. Vuurwerk kan soms zo zwaar zijn als een explosief. Vuurwerk dat wordt opgeslagen in woningen, bedrijfspanden, garage- of kelderboxen is levensgevaarlijk en verboden. Daarnaast wordt het vaak in gevaarlijke omstandigheden bewaard. Dat maakt de kans op explosies, brand en letsel nog groter en is dus een groot risico voor omwonenden. Vermoedens van handel of opslag van vuurwerk? Meld dit! Heb je informatie dat iemand in jouw omgeving vuurwerk heeft opgeslagen of verhandeld? Meld het bij de politie via 0900 8844. Je kunt ook anoniem melden via Meld Misdaad Anoniem (0800-7000). Is er sprake van een gevaarlijke situatie waarbij direct opgetreden moet worden? Bel dan met 112. Iedere partij vuurwerk die wij van straat halen, voorkomt incidenten en helpt jouw wijk veiliger te maken.",
+    "scraped_at": "2026-12-17T09:27:05.452888Z",
+    "id": "640b43fb3172c197a35f02781578afe20a2eb7cea21388452376bcbbc4b23282",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/17/02-arnhemse-kelderbox-blijkt-opslagplaats-voor-ruim-200-kilo-zwaar-vuurwerk.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Afbeelding is ter illustratie De politie deed al langer onderzoek naar illegale handel in professioneel vuurwerk. Zo kwam een kelderbox aan de Van Galenstraat in Arnhem in beeld. Toen de politie daar naar binnen ging, trof die voor ruim 200 kilo aan cobra’s en nitraten aan. Een 22-jarige man uit Deventer en een 25-jarige man uit Beuningen zijn aangehouden voor het bezitten van en handelen in zwaar vuurwerk. De man uit Deventer is inmiddels heengezonden, maar blijft wel verdachte. De verdachte uit Beuningen zit vast. Verder onderzoek Het vuurwerk is meegenomen door een professioneel bedrijf. Het wordt geanalyseerd en daarna vernietigd. De betrokkenheid van de twee verdachten bij de handel wordt nader onderzocht. Gevaren van vuurwerk Het opslaan van meer dan 200 kilo zwaar vuurwerk komt met enorme risico’s. Als hier brand was ontstaan, had dat levensbedreigende situaties kunnen veroorzaken voor de omwonenden. Het opsporen van vuurwerk is het hele jaar, maar met name in aanloop naar de jaarwisseling extra belangrijk. Vuurwerk kan soms zo zwaar zijn als een explosief. Vuurwerk dat wordt opgeslagen in woningen, bedrijfspanden, garage- of kelderboxen is levensgevaarlijk en verboden. Daarnaast wordt het vaak in gevaarlijke omstandigheden bewaard. Dat maakt de kans op explosies, brand en letsel nog groter en is dus een groot risico voor omwonenden. Vermoedens van handel of opslag van vuurwerk? Meld dit! Heb je informatie dat iemand in jouw omgeving vuurwerk heeft opgeslagen of verhandeld? Meld het bij de politie via 0900 8844. Je kunt ook anoniem melden via Meld Misdaad Anoniem (0800-7000). Is er sprake van een gevaarlijke situatie waarbij direct opgetreden moet worden? Bel dan met 112. Iedere partij vuurwerk die wij van straat halen, voorkomt incidenten en helpt jouw wijk veiliger te maken.",
+    "locations": [
+      "Arnhem"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Arnhem",
+        "NL"
+      ],
+      [
+        "Deventer",
+        "NL"
+      ],
+      [
+        "Deventer",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Meld Misdaad Anoniem",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "c1bc4a30eb6e0068b7ec248321054dff": {
+    "feed": "Politie.nl",
+    "title": "Hoeveelheid eetbare drugs aangetroffen in bedrijfspand Spijkenisse",
+    "url": "https://www.politie.nl/nieuws/2026/december/16/07-hoeveelheid-eetbare-drugs-aangetroffen-in-bedrijfspand-spijkenisse.html",
+    "published": "Wed, 16 Dec 2026 14:50:00 GMT",
+    "summary": "Bij een bedrijfspand aan de Fermiweg in Spijkenisse is dinsdag 15 december rond 7.00 uur een grote hoeveelheid verdovende middelen aangetroffen. De politie trof een professioneel ingerichte productieplaats aan waar zogeheten ‘edibles’ (eetbare drugs) werden gemaakt.  Er zijn geen wapens aangetroffen. In totaal zijn vier personen aangehouden.",
+    "full_text": "Edibels kunnen koekjes of snoepjes zijn waar verdovende middelen in verwerkt zijn. Bij een bestuurlijke controle door gemeente en politie van een garagebox in Spijkenisse, troffen agenten op 14 december al een partij verdovende middelen aan. De eigenaar (een 46-jarige man uit Spijkenisse) is vervolgens buiten heterdaad aangehouden. In het bedrijfspand van de eigenaar van de garage waren op het moment van de instap drie personen aanwezig. Het betreft twee vrouwen van 36 en 38 jaar en een man van 20 jaar, allen uit Spijkenisse. Zij zijn aangehouden. We zijn de hele dag bezig geweest om alle goederen uit het pand te halen en veilig te stellen. De verdovende middelen worden vernietigd. De Landelijkje Faciliteit Ontmantelen (LFO), deed ter plaatse onderzoek of er daadwerkelijk verdovende middelen in de koekjes of snoepjes zitten.",
+    "scraped_at": "2026-12-17T09:27:05.463433Z",
+    "id": "c0e34c8cf59d55196214d37d42746a46a974e03bfd11532c190770dd7fb0ce93",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/16/07-hoeveelheid-eetbare-drugs-aangetroffen-in-bedrijfspand-spijkenisse.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Edibels kunnen koekjes of snoepjes zijn waar verdovende middelen in verwerkt zijn. Bij een bestuurlijke controle door gemeente en politie van een garagebox in Spijkenisse, troffen agenten op 14 december al een partij verdovende middelen aan. De eigenaar (een 46-jarige man uit Spijkenisse) is vervolgens buiten heterdaad aangehouden. In het bedrijfspand van de eigenaar van de garage waren op het moment van de instap drie personen aanwezig. Het betreft twee vrouwen van 36 en 38 jaar en een man van 20 jaar, allen uit Spijkenisse. Zij zijn aangehouden. We zijn de hele dag bezig geweest om alle goederen uit het pand te halen en veilig te stellen. De verdovende middelen worden vernietigd. De Landelijkje Faciliteit Ontmantelen (LFO), deed ter plaatse onderzoek of er daadwerkelijk verdovende middelen in de koekjes of snoepjes zitten.",
+    "locations": [
+      "Spijkenisse",
+      "Spijkenisse",
+      "Spijkenisse"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Spijkenisse",
+        "NL"
+      ],
+      [
+        "Spijkenisse",
+        "NL"
+      ],
+      [
+        "Spijkenisse",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Landelijkje Faciliteit",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "LFO",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "253f80b1d5d673a65d8e11b9c6a6ec71": {
+    "feed": "L1 Nieuws",
+    "title": "Inspectie zag eerder tekortkomingen bij Sittardse zorginstelling",
+    "url": "https://www.l1.nl/gezondheid/3288696/inspectie-zag-eerder-tekortkomingen-bij-sittardse-zorginstelling",
+    "published": "Thu, 17 Dec 2026 06:20:11 GMT",
+    "summary": "Bij zorgorganisatie Connyzorg in Sittard, waar de politie onderzoek doet naar mogelijke misstanden rondom de opvang en begeleiding van cliënten, constateerde de Inspectie Gezondheidszorg en Jeugd (IGJ) in 2024 al tekortkomingen. Zo waren zorgplannen jarenlang niet bijgewerkt, werden incidenten onvoldoende geregistreerd en kon de organisatie niet voor elke medewerker een geldige Verklaring Omtrent Gedrag (VOG) tonen.",
+    "full_text": "Bij zorgorganisatie Connyzorg in Sittard, waar de politie onderzoek doet naar mogelijke misstanden rondom de opvang en begeleiding van cliënten, constateerde de Inspectie Gezondheidszorg en Jeugd (IGJ) in 2024 al tekortkomingen. Zo waren zorgplannen jarenlang niet bijgewerkt, werden incidenten onvoldoende geregistreerd en kon de organisatie niet voor elke medewerker een geldige Verklaring Omtrent Gedrag (VOG) tonen. De inspectie zegt dit jaar twee meldingen over de zorgaanbieder te hebben ontvangen. De politie maakte 9 december bekend dat twee personen zijn aangehouden in een onderzoek naar mogelijke misstanden bij de opvang- en begeleidingsorganisatie in Sittard. Het onderzoek richt zich op vestigingen aan de Milaanstraat en het Kerkplein. Beide verdachten zijn betrokken bij de Connyzorg. Over hun identiteit en de precieze verdenkingen doet de politie geen mededelingen. Waarover die meldingen die dit jaar binnenkwamen over Connyzorg en van wie ze afkomstig zijn, kan de Inspectie niet zeggen. De meldingen kunnen afkomstig zijn van cliënten, familieleden, mensen uit de buurt of andere betrokkenen. Volgens de IGJ moet 'iedereen zich vrij en veilig voelen om klachten en signalen over de zorg te melden.' Daarom kan de toezichthouder vanwege wettelijke beperkingen geen inhoudelijke informatie over individuele meldingen delen. Uit het rapport blijkt dat de zorg bij Connyzorg grotendeels niet voldeed aan de getoetste normen. De inspectie bracht in september 2024 een onaangekondigd bezoek aan de organisatie, die op dat moment dagbesteding bood aan vijf mensen met een verstandelijke beperking. Vooral de vastlegging van zorgafspraken en het bewaken van de kwaliteit en veiligheid schoten tekort. Zo was een zorgplan voor het laatst geëvalueerd in maart 2021, ruim drie jaar voor het bezoek. Ook werd onvoldoende bijgehouden welke stappen werden gezet om persoonlijke zorgdoelen te bereiken. De bestuurder, die destijds ook de enige vaste zorgverlener was, verklaarde dat zij niet uitgebreid rapporteerde omdat zij alleen werkte. Volgens de inspectie bracht dat risico's met zich mee. Wanneer de bestuurder zou uitvallen, kon een vervanger niet eenvoudig achterhalen welke begeleiding cliënten nodig hadden. Een andere bevinding ging over het beheer van cliëntgeld. De bestuurder beheerde het geld van een cliënt, omdat die volgens haar moeite had om verantwoord met geld om te gaan. De cliënt en diens vertegenwoordiger bevestigden dat deze afspraak was gemaakt. Maar de inspectie constateerde dat de afspraak niet was vastgelegd in het cliëntdossier. Connyzorg kon tijdens het bezoek geen geldige Verklaring Omtrent het Gedrag (VOG) tonen. Daarnaast ontbrak een overzicht van incidenten en werden gebeurtenissen niet systematisch onderzocht om herhaling te voorkomen. De bestuurder kon bovendien niet aangeven wanneer een incident bij de inspectie gemeld moest worden. Ook had Connyzorg geen kwaliteitsplan en werd niet structureel onderzocht hoe tevreden cliënten waren over de zorg. Verder bleek de bestuurder niet geschoold in de Wet zorg en dwang. Die beschermt kwetsbare cliënten tegen onvrijwillige zorg. Ondanks de tekortkomingen sprak de inspectie in 2024 vertrouwen uit in de bestuurder. Cliënten kregen volgens de toezichthouder respectvolle zorg, positieve begeleiding en hadden ruimte om zelf keuzes te maken. Ook kende de bestuurder de persoonlijke behoeften van cliënten goed. De toezichthouder concludeert dat Connyzorg bewust was van de tekortkomingen en openstond voor verbetering. De IGJ laat verder weten dat er geen extra toezicht is ingesteld en geen maatregelen aan Connyzorg zijn opgelegd. Wanneer de inspectie opnieuw een bezoek brengt is onbekend. Dat gebeurt op willekeurige basis.",
+    "scraped_at": "2026-12-17T09:27:07.424649Z",
+    "id": "ab6838637511b3a42c166a866c408aaecb07f63f96c318756b3ed30e6495ca2a",
+    "canonical_url": "https://www.l1.nl/gezondheid/3288696/inspectie-zag-eerder-tekortkomingen-bij-sittardse-zorginstelling",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Bij zorgorganisatie Connyzorg in Sittard, waar de politie onderzoek doet naar mogelijke misstanden rondom de opvang en begeleiding van cliënten, constateerde de Inspectie Gezondheidszorg en Jeugd (IGJ) in 2024 al tekortkomingen. Zo waren zorgplannen jarenlang niet bijgewerkt, werden incidenten onvoldoende geregistreerd en kon de organisatie niet voor elke medewerker een geldige Verklaring Omtrent Gedrag (VOG) tonen. De inspectie zegt dit jaar twee meldingen over de zorgaanbieder te hebben ontvangen. De politie maakte 9 december bekend dat twee personen zijn aangehouden in een onderzoek naar mogelijke misstanden bij de opvang- en begeleidingsorganisatie in Sittard. Het onderzoek richt zich op vestigingen aan de Milaanstraat en het Kerkplein. Beide verdachten zijn betrokken bij de Connyzorg. Over hun identiteit en de precieze verdenkingen doet de politie geen mededelingen. Waarover die meldingen die dit jaar binnenkwamen over Connyzorg en van wie ze afkomstig zijn, kan de Inspectie niet zeggen. De meldingen kunnen afkomstig zijn van cliënten, familieleden, mensen uit de buurt of andere betrokkenen. Volgens de IGJ moet 'iedereen zich vrij en veilig voelen om klachten en signalen over de zorg te melden.' Daarom kan de toezichthouder vanwege wettelijke beperkingen geen inhoudelijke informatie over individuele meldingen delen. Uit het rapport blijkt dat de zorg bij Connyzorg grotendeels niet voldeed aan de getoetste normen. De inspectie bracht in september 2024 een onaangekondigd bezoek aan de organisatie, die op dat moment dagbesteding bood aan vijf mensen met een verstandelijke beperking. Vooral de vastlegging van zorgafspraken en het bewaken van de kwaliteit en veiligheid schoten tekort. Zo was een zorgplan voor het laatst geëvalueerd in maart 2021, ruim drie jaar voor het bezoek. Ook werd onvoldoende bijgehouden welke stappen werden gezet om persoonlijke zorgdoelen te bereiken. De bestuurder, die destijds ook de enige vaste zorgverlener was, verklaarde dat zij niet uitgebreid rapporteerde omdat zij alleen werkte. Volgens de inspectie bracht dat risico's met zich mee. Wanneer de bestuurder zou uitvallen, kon een vervanger niet eenvoudig achterhalen welke begeleiding cliënten nodig hadden. Een andere bevinding ging over het beheer van cliëntgeld. De bestuurder beheerde het geld van een cliënt, omdat die volgens haar moeite had om verantwoord met geld om te gaan. De cliënt en diens vertegenwoordiger bevestigden dat deze afspraak was gemaakt. Maar de inspectie constateerde dat de afspraak niet was vastgelegd in het cliëntdossier. Connyzorg kon tijdens het bezoek geen geldige Verklaring Omtrent het Gedrag (VOG) tonen. Daarnaast ontbrak een overzicht van incidenten en werden gebeurtenissen niet systematisch onderzocht om herhaling te voorkomen. De bestuurder kon bovendien niet aangeven wanneer een incident bij de inspectie gemeld moest worden. Ook had Connyzorg geen kwaliteitsplan en werd niet structureel onderzocht hoe tevreden cliënten waren over de zorg. Verder bleek de bestuurder niet geschoold in de Wet zorg en dwang. Die beschermt kwetsbare cliënten tegen onvrijwillige zorg. Ondanks de tekortkomingen sprak de inspectie in 2024 vertrouwen uit in de bestuurder. Cliënten kregen volgens de toezichthouder respectvolle zorg, positieve begeleiding en hadden ruimte om zelf keuzes te maken. Ook kende de bestuurder de persoonlijke behoeften van cliënten goed. De toezichthouder concludeert dat Connyzorg bewust was van de tekortkomingen en openstond voor verbetering. De IGJ laat verder weten dat er geen extra toezicht is ingesteld en geen maatregelen aan Connyzorg zijn opgelegd. Wanneer de inspectie opnieuw een bezoek brengt is onbekend. Dat gebeurt op willekeurige basis.",
+    "locations": [
+      "Sittard"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Sittard",
+        "DE"
+      ],
+      [
+        "Sittard",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6304614602696039,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "IGJ",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Omtrent Gedrag",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "VOG",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "IGJ",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "VOG",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "IGJ",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "56.3"
+    ]
+  },
+  "eeac47740fdb795a0483b4a612f52fc6": {
+    "feed": "L1 Nieuws",
+    "title": "Bisdom reageert krampachtig op nieuwe misbruikzaak: 'Kerk had kunnen rechtzetten wat fout is gegaan'",
+    "url": "https://www.l1.nl/mens-en-maatschappij/3289503/bisdom-reageert-krampachtig-op-nieuwe-misbruikzaak-kerk-had-kunnen-rechtzetten-wat-fout-is-gegaan",
+    "published": "Wed, 16 Dec 2026 19:54:41 GMT",
+    "summary": "Hij is al enkele jaren met pensioen, journalist Joep Dohmen uit Heerlen. De journalist schreef onder meer boeken over corruptie in Limburg ('De Vriendenrepubliek') en het misbruik in de katholieke kerk ('Vrome Zondaars'). In de NRC kwam hij woensdag met een achtergrondverhaal over weggemoffeld grootschalig kindermisbruik door de katholieke koster Leo M. in Maastricht.",
+    "full_text": "Hij is al enkele jaren met pensioen, journalist Joep Dohmen uit Heerlen. De journalist schreef onder meer boeken over corruptie in Limburg ('De Vriendenrepubliek') en het misbruik in de katholieke kerk ('Vrome Zondaars'). In de NRC kwam hij woensdag met een achtergrondverhaal over weggemoffeld grootschalig kindermisbruik door de katholieke koster Leo M. in Maastricht. Over dit onderwerp is de KRO-NCRV-documentaire 'In Godsnaam' gemaakt. Op de kop af precies vijftien jaar geleden, op 16 december 2011, kwam de commissie-Deetman met het schokkende rapport over misbruik in de katholieke kerk. Sinds de Tweede Wereldoorlog zijn duizenden jongens seksueel misbruikt door geestelijken. Maar in vrijwel alle gevallen gingen de daders vrijuit. Alle affaires zijn inmiddels wel bekend, dachten velen. Maar dat bleek niet het geval. \"Kennelijk weten we nog steeds niet alles over het seksueel misbruiken van kinderen. We dachten dat de kerk zelf wel alles had gemeld aan de commissie. Maar blijkbaar is deze enorme zaak onder de radar gebleven\", zegt de journalist. Dohmen wilde weten hoe het nu is met de slachtoffers van toen en of ze kregen waar ze recht op hadden. Na de commissie-Deetman kwam er een schaderegeling voor slachtoffers. Een klachtencommissie bepaalde of een klacht gegrond was, waarna een compensatiecommissie de hoogte van het smartengeld bepaalde. De meest ernstige gevallen konden rekenen op een vergoeding van 100.000 euro, uit te keren door de instelling waar het misbruik had plaatsgevonden. De journalist ontdekte dat de inmiddels overleden koster Leo M. naast een groot aantal misbruikzaken in Huize St. Jozef in Cadier en Keer ook verantwoordelijk was voor tientallen nieuwe gevallen in de Maastrichtse Sint-Servaasbasiliek. Over het misbruik was meer dan genoeg bekend: diverse aangiftes, een bekennende dader en een strafdossier dat bij justitie op tafel lag. Maar de zaak werd geseponeerd. \"Het gaat hier om één van de grootste misbruikzaken die Nederland gekend heeft, die volledig onder de radar bleef\", aldus Dohmen. \"Dat is niet alleen de schuld van de kerk, maar ook van de politie en het Openbaar Ministerie in Maastricht destijds. Men wist ervan, iedereen wist ervan dat het met de mantel der liefde werd bedekt. De hoofdofficier zei destijds dat de kerk de zaak zelf wel zou afhandelen.\" De journalist vervolgt: \"Voor de kerk zelf was het natuurlijk van groot belang dat de Sint-Servaasbasiliek niet in opspraak raakte. Want de kerk is heilig, die moest beschermd worden. En wat het meest pijnlijke is dat voor de slachtoffers, toen jongens van 11 of 12 jaar, er helemaal geen hulp was. Er mocht niet over gesproken worden, er moest gezwegen worden, geen psychologische hulp, geen slachtofferhulp. Nul.\" Dohmen sprak uitgebreid met twee slachtoffers die door koster Leo gruwelijk waren misbruikt in Maastricht. Volgens de regeling kwamen ze in aanmerking voor de maximale compensatie van 100.000 euro uit te keren door het bisdom Roermond. Maar ze kregen uiteindelijk ieder maar 25.000 euro. De journalist vroeg om een reactie bij het bisdom dat nauwelijks wilde reageren. Dohmen: \"We zijn bij de Bisschoppenconferentie geweest, we hebben gemaild, we hebben een gesprek gehad maar ze wilden niet meewerken op camera. Aan het bisdom Roermond zijn elf vragen gesteld en maar eentje is er beantwoord. Dat had toch ook wel anders gekund.\" Het bisdom laat woensdag weten dat de uitspraak van het meldpunt inderdaad niet is overgenomen, omdat \"de zaak binnen een veel bredere context dan alleen de kerk speelde.\" NRC citeert de toenmalige bisschop Frans Wiertz die vond dat de misdienaren en andere jongens in de vrije tijd van de geestelijke waren misbruikt en niet als koster. Dat de jongens op zijn werkplek waren betast en verkracht \"maakt het misbruik in dat gebouw nog niet tot een onder verantwoordelijkheid van de kerk vallend misbruik\", schreef Wiertz destijds in zijn verweer. Volgens Dohmen is overal in het land het advies van het meldpunt overgenomen, behalve in Limburg: \"Hier lopen mannen rond in Maastricht die ouder zijn dan vijftig jaar en wiens leven is verwoest. Daar had de kerk anders op kunnen reageren. Wat de kerk in het verleden fout heeft gedaan, daar kun je nu weinig meer aan doen. Maar je had nu wel kunnen rechtzetten wat toen fout gegaan is. En dat is helaas niet gebeurd.\"",
+    "scraped_at": "2026-12-17T09:27:10.253505Z",
+    "id": "a4745bd32496df41c5cb3e2762ea787e4cbfce699112f199ac86cf7dcb238bee",
+    "canonical_url": "https://www.l1.nl/mens-en-maatschappij/3289503/bisdom-reageert-krampachtig-op-nieuwe-misbruikzaak-kerk-had-kunnen-rechtzetten-wat-fout-is-gegaan",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Hij is al enkele jaren met pensioen, journalist Joep Dohmen uit Heerlen. De journalist schreef onder meer boeken over corruptie in Limburg ('De Vriendenrepubliek') en het misbruik in de katholieke kerk ('Vrome Zondaars'). In de NRC kwam hij woensdag met een achtergrondverhaal over weggemoffeld grootschalig kindermisbruik door de katholieke koster Leo M. in Maastricht. Over dit onderwerp is de KRO-NCRV-documentaire 'In Godsnaam' gemaakt. Op de kop af precies vijftien jaar geleden, op 16 december 2011, kwam de commissie-Deetman met het schokkende rapport over misbruik in de katholieke kerk. Sinds de Tweede Wereldoorlog zijn duizenden jongens seksueel misbruikt door geestelijken. Maar in vrijwel alle gevallen gingen de daders vrijuit. Alle affaires zijn inmiddels wel bekend, dachten velen. Maar dat bleek niet het geval. \"Kennelijk weten we nog steeds niet alles over het seksueel misbruiken van kinderen. We dachten dat de kerk zelf wel alles had gemeld aan de commissie. Maar blijkbaar is deze enorme zaak onder de radar gebleven\", zegt de journalist. Dohmen wilde weten hoe het nu is met de slachtoffers van toen en of ze kregen waar ze recht op hadden. Na de commissie-Deetman kwam er een schaderegeling voor slachtoffers. Een klachtencommissie bepaalde of een klacht gegrond was, waarna een compensatiecommissie de hoogte van het smartengeld bepaalde. De meest ernstige gevallen konden rekenen op een vergoeding van 100.000 euro, uit te keren door de instelling waar het misbruik had plaatsgevonden. De journalist ontdekte dat de inmiddels overleden koster Leo M. naast een groot aantal misbruikzaken in Huize St. Jozef in Cadier en Keer ook verantwoordelijk was voor tientallen nieuwe gevallen in de Maastrichtse Sint-Servaasbasiliek. Over het misbruik was meer dan genoeg bekend: diverse aangiftes, een bekennende dader en een strafdossier dat bij justitie op tafel lag. Maar de zaak werd geseponeerd. \"Het gaat hier om één van de grootste misbruikzaken die Nederland gekend heeft, die volledig onder de radar bleef\", aldus Dohmen. \"Dat is niet alleen de schuld van de kerk, maar ook van de politie en het Openbaar Ministerie in Maastricht destijds. Men wist ervan, iedereen wist ervan dat het met de mantel der liefde werd bedekt. De hoofdofficier zei destijds dat de kerk de zaak zelf wel zou afhandelen.\" De journalist vervolgt: \"Voor de kerk zelf was het natuurlijk van groot belang dat de Sint-Servaasbasiliek niet in opspraak raakte. Want de kerk is heilig, die moest beschermd worden. En wat het meest pijnlijke is dat voor de slachtoffers, toen jongens van 11 of 12 jaar, er helemaal geen hulp was. Er mocht niet over gesproken worden, er moest gezwegen worden, geen psychologische hulp, geen slachtofferhulp. Nul.\" Dohmen sprak uitgebreid met twee slachtoffers die door koster Leo gruwelijk waren misbruikt in Maastricht. Volgens de regeling kwamen ze in aanmerking voor de maximale compensatie van 100.000 euro uit te keren door het bisdom Roermond. Maar ze kregen uiteindelijk ieder maar 25.000 euro. De journalist vroeg om een reactie bij het bisdom dat nauwelijks wilde reageren. Dohmen: \"We zijn bij de Bisschoppenconferentie geweest, we hebben gemaild, we hebben een gesprek gehad maar ze wilden niet meewerken op camera. Aan het bisdom Roermond zijn elf vragen gesteld en maar eentje is er beantwoord. Dat had toch ook wel anders gekund.\" Het bisdom laat woensdag weten dat de uitspraak van het meldpunt inderdaad niet is overgenomen, omdat \"de zaak binnen een veel bredere context dan alleen de kerk speelde.\" NRC citeert de toenmalige bisschop Frans Wiertz die vond dat de misdienaren en andere jongens in de vrije tijd van de geestelijke waren misbruikt en niet als koster. Dat de jongens op zijn werkplek waren betast en verkracht \"maakt het misbruik in dat gebouw nog niet tot een onder verantwoordelijkheid van de kerk vallend misbruik\", schreef Wiertz destijds in zijn verweer. Volgens Dohmen is overal in het land het advies van het meldpunt overgenomen, behalve in Limburg: \"Hier lopen mannen rond in Maastricht die ouder zijn dan vijftig jaar en wiens leven is verwoest. Daar had de kerk anders op kunnen reageren. Wat de kerk in het verleden fout heeft gedaan, daar kun je nu weinig meer aan doen. Maar je had nu wel kunnen rechtzetten wat toen fout gegaan is. En dat is helaas niet gebeurd.\"",
+    "locations": [
+      "Limburg"
+    ],
+    "country": "NL",
+    "country_score": 0.7142857142857143,
+    "country_evidence": [
+      [
+        "Heerlen",
+        "NL"
+      ],
+      [
+        "Limburg",
+        "DE"
+      ],
+      [
+        "Maastricht",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Maastricht",
+        "NL"
+      ],
+      [
+        "Limburg",
+        "DE"
+      ],
+      [
+        "Maastricht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6809353327149118,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "katholieke kerk",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "NRC",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "commissie-Deetman",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "katholieke kerk",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "commissie-Deetman",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Leo M.",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Cadier",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie in Maastricht",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Sint-Servaasbasiliek",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Roermond",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00",
+      "not_affected"
+    ]
+  },
+  "35ddf69a864419773ebadbf375a0ce59": {
+    "feed": "L1 Nieuws",
+    "title": "Oud-rechercheur opgelucht over onthulling misbruikaffaire: 'Het werd in de doofpot gestopt'",
+    "url": "https://www.l1.nl/misdaad/3288899/oud-rechercheur-opgelucht-over-onthulling-misbruikaffaire-het-werd-in-de-doofpot-gestopt",
+    "published": "Wed, 16 Dec 2026 16:03:15 GMT",
+    "summary": "Decennialang bleef de zaak buiten de publiciteit, ondanks politieonderzoek en zelfs een bekentenis. Voor Jack van Kleef, een Maastrichtse voormalig rechercheur jeugd- en zedenzaken, is het een pijnlijke geschiedenis. Hij werkte in 1981 mee aan het onderzoek naar Leo M., de man die jarenlang tientallen jongens misbruikte. Nu de affaire na 45 jaar alsnog aan het licht komt, is Van Kleef opgelucht.",
+    "full_text": "Jarenlang misbruikte Koster Leo M. zeker 25 minderjarige jongens in Maastricht. M. werkte in de jaren zeventig en tachtig zo'n vijf jaar als koster van de Sint-Servaasbasiliek in Maastricht. Eerder werkte hij in een andere kerk in Maastricht en ook was hij jeugdleider bij Huize St. Jozef in Cadier en Keer. In 1981 viel de koster door de mand en werd hij gearresteerd. Ondanks zijn bekentenis en verklaringen van slachtoffers werd hij nooit vervolgd. De politie, justitie en de kerk hielden de zaak buiten de publiciteit. Ook bij latere landelijke onderzoeken naar misbruik binnen de katholieke kerk bleef de affaire buiten beeld. Journalisten Joep Dohmen en Bart Nijpels brengen de zaak na 45 jaar alsnog aan het licht in hun KRO-NCRV-documentaire In Godsnaam . 💬 WhatsApp ons! Heb jij een tip of opmerking voor de redactie? Stuur ons een bericht via WhatsApp of stuur een mail naar redactie@l1.nl !",
+    "scraped_at": "2026-12-17T09:27:14.009479Z",
+    "id": "907a288064b86173f099ecfb950bffd982e0ce68fc4cda95ea54ba5381bbdc7f",
+    "canonical_url": "https://www.l1.nl/misdaad/3288899/oud-rechercheur-opgelucht-over-onthulling-misbruikaffaire-het-werd-in-de-doofpot-gestopt",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Jarenlang misbruikte Koster Leo M. zeker 25 minderjarige jongens in Maastricht. M. werkte in de jaren zeventig en tachtig zo'n vijf jaar als koster van de Sint-Servaasbasiliek in Maastricht. Eerder werkte hij in een andere kerk in Maastricht en ook was hij jeugdleider bij Huize St. Jozef in Cadier en Keer. In 1981 viel de koster door de mand en werd hij gearresteerd. Ondanks zijn bekentenis en verklaringen van slachtoffers werd hij nooit vervolgd. De politie, justitie en de kerk hielden de zaak buiten de publiciteit. Ook bij latere landelijke onderzoeken naar misbruik binnen de katholieke kerk bleef de affaire buiten beeld. Journalisten Joep Dohmen en Bart Nijpels brengen de zaak na 45 jaar alsnog aan het licht in hun KRO-NCRV-documentaire In Godsnaam . 💬 WhatsApp ons! Heb jij een tip of opmerking voor de redactie? Stuur ons een bericht via WhatsApp of stuur een mail naar redactie@l1.nl !",
+    "locations": [
+      "Maastricht"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Maastricht",
+        "NL"
+      ],
+      [
+        "Maastricht",
+        "NL"
+      ],
+      [
+        "Maastricht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "56.3",
+      "sector_name": "Beverage serving activities"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "St. Jozef",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Cadier",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Ook",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "katholieke kerk",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      },
+      {
+        "company_name": "Bart Nijpels",
+        "sector_code": "56.3",
+        "sector_name": "Beverage serving activities",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "56.3"
+    ]
+  },
+  "4f151c4c1a39dba213e3cba395e37a8f": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws: Woning in Marum op slot na vondst harddrugs • Auto's botsen in Nieuwolda",
+    "url": "https://www.rtvnoord.nl/112/1460040/112-nieuws-woning-in-marum-op-slot-na-vondst-harddrugs-autos-botsen-in-nieuwolda",
+    "published": "Thu, 17 Dec 2026 08:40:06 GMT",
+    "summary": "In dit 112-blog houden we je deze donderdag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Een woning aan de Jetske Tyaartsheerd in Marum is voor drie maanden gesloten vanwege de vondst van harddrugs. Vanwege de hoeveelheid drugs die werd aangetroffen, vermoedt de politie dat er sprake is van drugshandel. Of er iemand is aangehouden is niet bekend. Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Om de kans op herhaling, overlast en gevaar te verkleinen, heeft burgemeester Ard van der Tuuk van de gemeente Westerkwartier besloten de woning te sluiten. 'In onze gemeente stellen we paal en perk aan deze ongewenste handel', aldus de burgemeester. Op de Gereweg (N362) bij Nieuwolda zijn twee auto's op elkaar gebotst bij een kruising. Beide auto's liepen hierdoor schade op. De politie heeft de uitvoegstrook waar het ongeluk gebeurde tijdelijk afgesloten.",
+    "scraped_at": "2026-12-17T09:27:56.919701Z",
+    "id": "67fa59b1682dbe2179cd4b39cb6a6ea25271d56ed929b9c7dadb29d757be36e2",
+    "canonical_url": "https://www.rtvnoord.nl/112/1460040/112-nieuws-woning-in-marum-op-slot-na-vondst-harddrugs-autos-botsen-in-nieuwolda",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een woning aan de Jetske Tyaartsheerd in Marum is voor drie maanden gesloten vanwege de vondst van harddrugs. Vanwege de hoeveelheid drugs die werd aangetroffen, vermoedt de politie dat er sprake is van drugshandel. Of er iemand is aangehouden is niet bekend. Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. Om de kans op herhaling, overlast en gevaar te verkleinen, heeft burgemeester Ard van der Tuuk van de gemeente Westerkwartier besloten de woning te sluiten. 'In onze gemeente stellen we paal en perk aan deze ongewenste handel', aldus de burgemeester. Op de Gereweg (N362) bij Nieuwolda zijn twee auto's op elkaar gebotst bij een kruising. Beide auto's liepen hierdoor schade op. De politie heeft de uitvoegstrook waar het ongeluk gebeurde tijdelijk afgesloten.",
+    "locations": [
+      "Marum"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Marum",
+        "NL"
+      ],
+      [
+        "Nieuwolda",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304614602696039,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Jetske Tyaartsheerd",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "1bf8af3d553728af6431808964cd9f07": {
+    "feed": "RTV Noord",
+    "title": "Verdeling bezuinigingen RUG bekend, faculteiten en diensten nu aan zet",
+    "url": "https://www.rtvnoord.nl/onderwijs/1459950/verdeling-bezuinigingen-rug-bekend-faculteiten-en-diensten-nu-aan-zet",
+    "published": "Thu, 17 Dec 2026 06:00:00 GMT",
+    "summary": "Het bestuur van de Rijksuniversiteit Groningen haalt een deel van de geplande bezuinigingen weg bij de faculteiten. Volgens het bestuur vormen onderwijs en onderzoek de hoofdtaak en moeten die zo veel mogelijk worden gespaard.",
+    "full_text": "Het bestuur van de Rijksuniversiteit Groningen haalt een deel van de geplande bezuinigingen weg bij de faculteiten. Volgens het bestuur vormen onderwijs en onderzoek de hoofdtaak en moeten die zo veel mogelijk worden gespaard. Als gevolg daarvan moeten de centrale ondersteunende diensten meer inleveren dan eerst de bedoeling was. Eind vorige week stemde de Universiteitsraad achter gesloten deuren in met het bezuinigingsscenario. Daarna zijn faculteiten en diensten geïnformeerd over hun aandeel. In totaal moet de RUG 45 miljoen euro bezuinigen. De faculteiten ‘Economie en Bedrijfskunde’ en ‘Rechten’ moeten relatief veel inleveren, omdat de studentenaantallen daar naar verwachting het hardst teruglopen, zegt RUG-woordvoerder Anja Hulshof. ‘Doordat studentenaantallen dalen zullen ze ook minder kosten hebben. Ze hoeven minder te faciliteren.’ Omdat Medische Wetenschappen met de studie geneeskunde een vast aantal studenten heeft, levert die faculteit nauwelijks in. Het universiteitsbestuur heeft volgens Hulshof wel degelijk gekozen voor het scenario waarbij de pijn zo gelijkmatig mogelijk wordt verdeeld. De vijfenveertig miljoen die de RUG moet bezuinigen komt neer op een kleine vijf procent van de begroting. Per faculteit variëren de bezuinigingen van drie tot zeven procent. Die verschillen komen voor een groot deel dus door de prognoses van het aantal studenten. Laurent Jensma, docent IT-recht en voorzitter van de Faculteitsraad, noemt de 2,7 miljoen euro die Rechten moet bezuinigen ‘heel erg veel. Zo’n vijfentachtig procent van onze uitgaven gaat naar personeel. Een flexibele schil hebben we al niet meer. Wat overblijft zijn kosten voor IT en het gebouw en dat soort dingen. Daar valt niets te halen. Dat betekent dat ons faculteitsbestuur nu voor het eerst zegt: gedwongen ontslagen zijn niet uitgesloten.’ Aan de andere kant had het nog erger kunnen uitpakken, zegt Jensma een beetje als een boer met kiespijn. 'Eerder kregen we vaak zo'n tien procent van bezuinigingen op ons bordje. Dit is zo'n zes procent. In die zin valt het misschien nog wel mee. Maar gezien de bezuinigingen die we al hebben gehad, raakt dit ons heel hard.' Of alle faculteiten hun deel van de opgave echt moeten bezuinigen, is nog de vraag. Een deel krijgt namelijk extra inkomsten. Zo heeft het Rijk voor een aantal sectoren geld uitgetrokken, bedoeld om het onderwijs en onderzoek daarin te versterken. De ene faculteit krijgt niets, de ander heeft al geld ontvangen en er zijn ook faculteiten die dit nog kunnen verwachten. Het bestuur heeft ervoor gekozen deze sectorgelden niet mee te nemen bij het verdelen van de bezuinigingen. Daardoor zal de pijn bij de ene faculteit relatief meevallen, terwijl de ander daadwerkelijk moet snijden. Naast de sectorplannen komt er nog meer geld naar bepaalde faculteiten. Zo heeft het Rijk de Nationale Talentstrategie opgesteld, voor de aanpak van de krappe arbeidsmarkt en zijn er Beethoven-gelden voor het opleiden van extra technici. Dit soort extra inkomsten kan de pijn hier en daar verzachten. De diensten moeten 15,7 miljoen euro bezuinigen. Dat is 3,4 miljoen meer dan in een ander scenario, dat ook overwogen is. De diensten nemen nu zo’n 35 procent voor hun rekening. De grootste dienst is University Services, waar onder meer personeelszaken en de studentenadministratie onder vallen. Verder gaat het om het Centrum voor Informatie Technologie en de Universiteitsbibliotheek. Het is nu aan de diensten en faculteiten zelf om plannen te maken: waar willen ze op besparen? Gedwongen ontslagen zijn daarbij niet uitgesloten en de verwachting is dat er gesneden moet worden in het aantal opleidingen. Ook wordt gedacht aan het sluiten van het Universiteitsmuseum. De plannen leveren ze rond de zomer in bij het bestuur, dat er volgend studiejaar een besluit over neemt. Ondertussen zijn de financiële prognoses voor de RUG minder rood dan gedacht. De universiteit stevent dit jaar toch niet af op een tekort van twaalf miljoen euro. Zoals het er nu naar uitziet, eindigt de RUG zelfs met zwarte cijfers. Dat komt volgens RUG-bestuurder Hans Biemans doordat al ingezette besparingsmaatregelen hun vruchten afwerpen. Het gaat om onder meer terughoudendheid bij het invullen van vacatures, het wegwerken van de verlofberg en minder extern inhuren. Het universiteitsbestuur heeft de Universiteitsraad toegezegd nog voor de zomer een evaluatiemoment in te lassen. Dan is er een beter beeld van het effect van de al ingezette maatregelen en is ook duidelijk hoeveel geld er vanuit Den Haag komt.",
+    "scraped_at": "2026-12-17T09:27:58.562007Z",
+    "id": "6a832b85181fd72928767184de7da0eec06f5e70e066dd1b8075170558b80115",
+    "canonical_url": "https://www.rtvnoord.nl/onderwijs/1459950/verdeling-bezuinigingen-rug-bekend-faculteiten-en-diensten-nu-aan-zet",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Het bestuur van de Rijksuniversiteit Groningen haalt een deel van de geplande bezuinigingen weg bij de faculteiten. Volgens het bestuur vormen onderwijs en onderzoek de hoofdtaak en moeten die zo veel mogelijk worden gespaard. Als gevolg daarvan moeten de centrale ondersteunende diensten meer inleveren dan eerst de bedoeling was. Eind vorige week stemde de Universiteitsraad achter gesloten deuren in met het bezuinigingsscenario. Daarna zijn faculteiten en diensten geïnformeerd over hun aandeel. In totaal moet de RUG 45 miljoen euro bezuinigen. De faculteiten ‘Economie en Bedrijfskunde’ en ‘Rechten’ moeten relatief veel inleveren, omdat de studentenaantallen daar naar verwachting het hardst teruglopen, zegt RUG-woordvoerder Anja Hulshof. ‘Doordat studentenaantallen dalen zullen ze ook minder kosten hebben. Ze hoeven minder te faciliteren.’ Omdat Medische Wetenschappen met de studie geneeskunde een vast aantal studenten heeft, levert die faculteit nauwelijks in. Het universiteitsbestuur heeft volgens Hulshof wel degelijk gekozen voor het scenario waarbij de pijn zo gelijkmatig mogelijk wordt verdeeld. De vijfenveertig miljoen die de RUG moet bezuinigen komt neer op een kleine vijf procent van de begroting. Per faculteit variëren de bezuinigingen van drie tot zeven procent. Die verschillen komen voor een groot deel dus door de prognoses van het aantal studenten. Laurent Jensma, docent IT-recht en voorzitter van de Faculteitsraad, noemt de 2,7 miljoen euro die Rechten moet bezuinigen ‘heel erg veel. Zo’n vijfentachtig procent van onze uitgaven gaat naar personeel. Een flexibele schil hebben we al niet meer. Wat overblijft zijn kosten voor IT en het gebouw en dat soort dingen. Daar valt niets te halen. Dat betekent dat ons faculteitsbestuur nu voor het eerst zegt: gedwongen ontslagen zijn niet uitgesloten.’ Aan de andere kant had het nog erger kunnen uitpakken, zegt Jensma een beetje als een boer met kiespijn. 'Eerder kregen we vaak zo'n tien procent van bezuinigingen op ons bordje. Dit is zo'n zes procent. In die zin valt het misschien nog wel mee. Maar gezien de bezuinigingen die we al hebben gehad, raakt dit ons heel hard.' Of alle faculteiten hun deel van de opgave echt moeten bezuinigen, is nog de vraag. Een deel krijgt namelijk extra inkomsten. Zo heeft het Rijk voor een aantal sectoren geld uitgetrokken, bedoeld om het onderwijs en onderzoek daarin te versterken. De ene faculteit krijgt niets, de ander heeft al geld ontvangen en er zijn ook faculteiten die dit nog kunnen verwachten. Het bestuur heeft ervoor gekozen deze sectorgelden niet mee te nemen bij het verdelen van de bezuinigingen. Daardoor zal de pijn bij de ene faculteit relatief meevallen, terwijl de ander daadwerkelijk moet snijden. Naast de sectorplannen komt er nog meer geld naar bepaalde faculteiten. Zo heeft het Rijk de Nationale Talentstrategie opgesteld, voor de aanpak van de krappe arbeidsmarkt en zijn er Beethoven-gelden voor het opleiden van extra technici. Dit soort extra inkomsten kan de pijn hier en daar verzachten. De diensten moeten 15,7 miljoen euro bezuinigen. Dat is 3,4 miljoen meer dan in een ander scenario, dat ook overwogen is. De diensten nemen nu zo’n 35 procent voor hun rekening. De grootste dienst is University Services, waar onder meer personeelszaken en de studentenadministratie onder vallen. Verder gaat het om het Centrum voor Informatie Technologie en de Universiteitsbibliotheek. Het is nu aan de diensten en faculteiten zelf om plannen te maken: waar willen ze op besparen? Gedwongen ontslagen zijn daarbij niet uitgesloten en de verwachting is dat er gesneden moet worden in het aantal opleidingen. Ook wordt gedacht aan het sluiten van het Universiteitsmuseum. De plannen leveren ze rond de zomer in bij het bestuur, dat er volgend studiejaar een besluit over neemt. Ondertussen zijn de financiële prognoses voor de RUG minder rood dan gedacht. De universiteit stevent dit jaar toch niet af op een tekort van twaalf miljoen euro. Zoals het er nu naar uitziet, eindigt de RUG zelfs met zwarte cijfers. Dat komt volgens RUG-bestuurder Hans Biemans doordat al ingezette besparingsmaatregelen hun vruchten afwerpen. Het gaat om onder meer terughoudendheid bij het invullen van vacatures, het wegwerken van de verlofberg en minder extern inhuren. Het universiteitsbestuur heeft de Universiteitsraad toegezegd nog voor de zomer een evaluatiemoment in te lassen. Dan is er een beter beeld van het effect van de al ingezette maatregelen en is ook duidelijk hoeveel geld er vanuit Den Haag komt.",
+    "locations": [
+      "Universiteitsbibliotheek",
+      "Den Haag"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Den Haag",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6300548038123391,
+    "sme_probability": 0.6304617553614768,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Rijksuniversiteit Groningen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "RUG",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Anja Hulshof",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Medische Wetenschappen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "RUG",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Jensma",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Jensma",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "University Services",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Centrum voor Informatie Technologie",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Universiteitsmuseum",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "cdd46021f8b11d402a4ed838b5079343": {
+    "feed": "RTV Noord",
+    "title": "Na twintig jaar alsnog een Wereldbazar in Winschoten?",
+    "url": "https://www.rtvnoord.nl/economie/1459652/na-twintig-jaar-alsnog-een-wereldbazar-in-winschoten",
+    "published": "Wed, 16 Dec 2026 05:30:00 GMT",
+    "summary": "De gemeente Oldambt houdt nog steeds rekening met de komst van de Wereldbazar. Het omstreden vastgoedproject van initiatiefnemer Sedat Güren moet een toeristische trekpleister worden voor Winschoten. Gemeente en initiatiefnemer zijn na twintig jaar nog altijd met elkaar in gesprek.",
+    "full_text": "De gemeente Oldambt houdt nog steeds rekening met de komst van de Wereldbazar. Het omstreden vastgoedproject van initiatiefnemer Sedat Güren moet een toeristische trekpleister worden voor Winschoten. Gemeente en initiatiefnemer zijn na twintig jaar nog altijd met elkaar in gesprek. De Wereldbazar is al sinds 2006 onderwerp van discussie in Winschoten en omgeving. De oorspronkelijke initiatiefnemers Sedat Güren en Petra van Gaanderen wilden aan de Papierbaan in Winschoten een overdekte markt bouwen van zo’n 20.000 vierkante meter, ongeveer zes voetbalvelden groot. In het overdekte winkelcentrum met twee verdiepingen moeten meer dan 500 ondernemers worden gehuisvest. Geschatte kosten anno 2026: tussen de 38 en 40 miljoen euro. Van Gaanderen is er inmiddels niet meer bij betrokken, maar Güren wel. Na een lange strijd, tot aan de Raad van State toe, is de Wereldbazar nog altijd niet van tafel. Sterker nog, de bouwplannen zijn dit jaar opnieuw kenbaar gemaakt bij de gemeente Oldambt. Achter Güren staat een drietal investeerders: Barteld de Ruiter, Joop Bouwhuis en Alex de Groot. De Groot was jarenlang een van de aandeelhouders van De Groot Installatietechniek uit Emmen, een serieuze speler in Noordoost-Nederland met een jaaromzet van 200 miljoen euro. Güren schermt daarnaast met potentiële investeerders in de bouw van de overdekte markthal. ‘Dit project gaat er komen’, is Güren ervan overtuigd. ‘We zijn al twintig jaar bezig en we hebben veel tegenwerking gehad, ook van de gemeente Oldambt. Maar er staat ons niets meer in de weg om de Wereldbazar te bouwen.’ De investeerders achter de Wereldbazar hebben bewondering voor Güren. 'Sedat heeft een geweldig doorzettingsvermogen', zegt De Groot. 'Hij is na twintig jaar strijden nog steeds enthousiast. Ik ben er sinds 2009 bij betrokken en het is ongelooflijk dat hij nooit heeft opgegeven. Dit project heeft zoveel tegenstand en tegenslag gehad.' Dat de Wereldbazar er nog altijd niet staat, heeft alles te maken met de weerstand die het project vanaf het begin heeft opgeroepen. Vooral de winkeliers in het centrum van Winschoten hebben zich jarenlang tegen de komst van de megamarkt verzet. Zij vrezen dat de nieuwe winkelbestemming aan de rand van de stad klanten en omzet wegtrekt uit het bestaande winkelgebied, met mogelijk nog meer leegstand als gevolg. Ook de gemeente Oldambt heeft zich niet zonder meer achter de plannen geschaard. Er waren jarenlang discussies over de voorwaarden waaronder het project mogelijk gemaakt kon worden. De initiatiefnemers verweten de gemeente op hun beurt dat zij de voortgang vertraagde en steeds nieuwe eisen stelde. In 2019 kwam het zelfs tot een rechtszaak, waarin de Wereldbazar de gemeente aansprakelijk stelde voor miljoenen euro's aan vertragingsschade. De rechtbank wees die claim uiteindelijk af. Ook bij de Raad van State liep het project meerdere keren vast. In 2015 en 2016 werden twee bestemmingsplannen vernietigd. De rechter oordeelde dat de plannen in strijd waren met de provinciale omgevingsverordening. De bezwaren kwamen onder meer van de Vereniging Handel en Nijverheid Winschoten en Stichting Carillon, die de belangen van winkeliers in het centrum behartigen. Een nieuw bestemmingsplan uit 2017 leidde opnieuw tot een procedure. Retail Club Winschoten en Stichting Carillon bleven waarschuwen voor de gevolgen voor de bestaande winkels. De Raad van State verklaarde hun bezwaren in december 2019 ongegrond. De gemeente mocht volgens de hoogste bestuursrechter uitgaan van de onderzoeken waaruit bleek dat de Wereldbazar nauwelijks tot verdringing van bestaande winkels zou leiden. Ook woog mee dat het aanbod vooral gericht zou zijn op recreatief winkelen, met exotische producten, souvenirs en ambachtelijke artikelen. Daarmee verdween een belangrijk juridisch obstakel voor de komst van de Wereldbazar. De jarenlange discussie over de economische gevolgen voor het centrum van Winschoten was echter niet zomaar voorbij. De gemeente Oldambt bevestigt dat de plannen voor de Wereldbazar nog altijd onderwerp van gesprek zijn. 'Dit voorjaar is het laatste gesprek geweest tussen de gemeente Oldambt, de Bazar en de aannemer', meldt een woordvoerder. Op de website van het project staat dat er een omgevingsvergunning is aangevraagd. Dat klopt volgens de gemeente niet. 'Van de op de website vermelde aanvraag omgevingsvergunning is tot op de dag van vandaag geen sprake.' Dat betekent dat er op dit moment nog geen formele vergunningaanvraag ligt waarop de gemeente een besluit kan nemen. Volgens Güren komt dat doordat hij eerst andere zaken moest oplossen. ‘Ik heb nu een huurovereenkomst met de buurman afgesloten om zijn terrein voor twintig jaar te huren’, meldt hij. ‘Nu dat is geregeld, gaan we aan de slag met de aanvraag van de omgevingsvergunning. Onze bouwer Willy Naessens gaat daarmee aan de slag. Ik verwacht dat we de aanvraag voor de omgevingsvergunning komend voorjaar naar de gemeente versturen.’ Na het indienen van de aanvraag moet duidelijk worden of en op welke voorwaarden de gemeente Oldambt instemt met de bouw van de Wereldbazar.",
+    "scraped_at": "2026-12-17T09:28:17.437375Z",
+    "id": "55d3a01f9f42e6dbaaeb93926a71fc48bf29c3975f0172fb214305af2e9347cf",
+    "canonical_url": "https://www.rtvnoord.nl/economie/1459652/na-twintig-jaar-alsnog-een-wereldbazar-in-winschoten",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De gemeente Oldambt houdt nog steeds rekening met de komst van de Wereldbazar. Het omstreden vastgoedproject van initiatiefnemer Sedat Güren moet een toeristische trekpleister worden voor Winschoten. Gemeente en initiatiefnemer zijn na twintig jaar nog altijd met elkaar in gesprek. De Wereldbazar is al sinds 2006 onderwerp van discussie in Winschoten en omgeving. De oorspronkelijke initiatiefnemers Sedat Güren en Petra van Gaanderen wilden aan de Papierbaan in Winschoten een overdekte markt bouwen van zo’n 20.000 vierkante meter, ongeveer zes voetbalvelden groot. In het overdekte winkelcentrum met twee verdiepingen moeten meer dan 500 ondernemers worden gehuisvest. Geschatte kosten anno 2026: tussen de 38 en 40 miljoen euro. Van Gaanderen is er inmiddels niet meer bij betrokken, maar Güren wel. Na een lange strijd, tot aan de Raad van State toe, is de Wereldbazar nog altijd niet van tafel. Sterker nog, de bouwplannen zijn dit jaar opnieuw kenbaar gemaakt bij de gemeente Oldambt. Achter Güren staat een drietal investeerders: Barteld de Ruiter, Joop Bouwhuis en Alex de Groot. De Groot was jarenlang een van de aandeelhouders van De Groot Installatietechniek uit Emmen, een serieuze speler in Noordoost-Nederland met een jaaromzet van 200 miljoen euro. Güren schermt daarnaast met potentiële investeerders in de bouw van de overdekte markthal. ‘Dit project gaat er komen’, is Güren ervan overtuigd. ‘We zijn al twintig jaar bezig en we hebben veel tegenwerking gehad, ook van de gemeente Oldambt. Maar er staat ons niets meer in de weg om de Wereldbazar te bouwen.’ De investeerders achter de Wereldbazar hebben bewondering voor Güren. 'Sedat heeft een geweldig doorzettingsvermogen', zegt De Groot. 'Hij is na twintig jaar strijden nog steeds enthousiast. Ik ben er sinds 2009 bij betrokken en het is ongelooflijk dat hij nooit heeft opgegeven. Dit project heeft zoveel tegenstand en tegenslag gehad.' Dat de Wereldbazar er nog altijd niet staat, heeft alles te maken met de weerstand die het project vanaf het begin heeft opgeroepen. Vooral de winkeliers in het centrum van Winschoten hebben zich jarenlang tegen de komst van de megamarkt verzet. Zij vrezen dat de nieuwe winkelbestemming aan de rand van de stad klanten en omzet wegtrekt uit het bestaande winkelgebied, met mogelijk nog meer leegstand als gevolg. Ook de gemeente Oldambt heeft zich niet zonder meer achter de plannen geschaard. Er waren jarenlang discussies over de voorwaarden waaronder het project mogelijk gemaakt kon worden. De initiatiefnemers verweten de gemeente op hun beurt dat zij de voortgang vertraagde en steeds nieuwe eisen stelde. In 2019 kwam het zelfs tot een rechtszaak, waarin de Wereldbazar de gemeente aansprakelijk stelde voor miljoenen euro's aan vertragingsschade. De rechtbank wees die claim uiteindelijk af. Ook bij de Raad van State liep het project meerdere keren vast. In 2015 en 2016 werden twee bestemmingsplannen vernietigd. De rechter oordeelde dat de plannen in strijd waren met de provinciale omgevingsverordening. De bezwaren kwamen onder meer van de Vereniging Handel en Nijverheid Winschoten en Stichting Carillon, die de belangen van winkeliers in het centrum behartigen. Een nieuw bestemmingsplan uit 2017 leidde opnieuw tot een procedure. Retail Club Winschoten en Stichting Carillon bleven waarschuwen voor de gevolgen voor de bestaande winkels. De Raad van State verklaarde hun bezwaren in december 2019 ongegrond. De gemeente mocht volgens de hoogste bestuursrechter uitgaan van de onderzoeken waaruit bleek dat de Wereldbazar nauwelijks tot verdringing van bestaande winkels zou leiden. Ook woog mee dat het aanbod vooral gericht zou zijn op recreatief winkelen, met exotische producten, souvenirs en ambachtelijke artikelen. Daarmee verdween een belangrijk juridisch obstakel voor de komst van de Wereldbazar. De jarenlange discussie over de economische gevolgen voor het centrum van Winschoten was echter niet zomaar voorbij. De gemeente Oldambt bevestigt dat de plannen voor de Wereldbazar nog altijd onderwerp van gesprek zijn. 'Dit voorjaar is het laatste gesprek geweest tussen de gemeente Oldambt, de Bazar en de aannemer', meldt een woordvoerder. Op de website van het project staat dat er een omgevingsvergunning is aangevraagd. Dat klopt volgens de gemeente niet. 'Van de op de website vermelde aanvraag omgevingsvergunning is tot op de dag van vandaag geen sprake.' Dat betekent dat er op dit moment nog geen formele vergunningaanvraag ligt waarop de gemeente een besluit kan nemen. Volgens Güren komt dat doordat hij eerst andere zaken moest oplossen. ‘Ik heb nu een huurovereenkomst met de buurman afgesloten om zijn terrein voor twintig jaar te huren’, meldt hij. ‘Nu dat is geregeld, gaan we aan de slag met de aanvraag van de omgevingsvergunning. Onze bouwer Willy Naessens gaat daarmee aan de slag. Ik verwacht dat we de aanvraag voor de omgevingsvergunning komend voorjaar naar de gemeente versturen.’ Na het indienen van de aanvraag moet duidelijk worden of en op welke voorwaarden de gemeente Oldambt instemt met de bouw van de Wereldbazar.",
+    "locations": [
+      "gemeente Oldambt"
+    ],
+    "country": "NL",
+    "country_score": 0.875,
+    "country_evidence": [
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "Emmen",
+        "DE"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ],
+      [
+        "gemeente Oldambt",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "47",
+      "sector_name": "Retail trade"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Wereldbazar",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Wereldbazar",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Geschatte",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Van Gaanderen",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Raad van State",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Wereldbazar",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Barteld de Ruiter",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Joop Bouwhuis",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Alex de Groot",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      },
+      {
+        "company_name": "Wereldbazar",
+        "sector_code": "47",
+        "sector_name": "Retail trade",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "47"
+    ]
   }
 }
