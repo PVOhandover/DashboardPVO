@@ -2002,5 +2002,13 @@
   "Universiteitsbibliotheek": {
     "lat": 50.8779975,
     "lon": 4.7073196
+  },
+  "Bleiswijk": {
+    "lat": 52.0109579,
+    "lon": 4.5310837
+  },
+  "Tegelen": {
+    "lat": 51.3429314,
+    "lon": 6.1362198
   }
 }
