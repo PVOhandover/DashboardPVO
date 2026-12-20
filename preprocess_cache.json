@@ -101970,5 +101970,175 @@
       "00",
       "not_affected"
     ]
+  },
+  "40cbab47f089a0f76fafd8f0d1137476": {
+    "feed": "Politie.nl",
+    "title": "15-jarige jongen aangehouden voor meerdere aanrandingen in Sliedrecht",
+    "url": "https://www.politie.nl/nieuws/2026/december/19/07-15-jarige-jongen-aangehouden-voor-meerdere-aanrandingen-in-sliedrecht.html",
+    "published": "Sat, 19 Dec 2026 11:07:00 GMT",
+    "summary": "De politie heeft zaterdag 19 december een 15-jarige jongen uit Dordrecht aangehouden. Hij wordt ervan verdacht meerdere vrouwen ongewenst te hebben aangeraakt op straat.",
+    "full_text": "Het gaat om meerdere incidenten sinds begin november in de gemeente Sliedrecht. De politie doet verder onderzoek naar de zaken en staat in nauw contact met de slachtoffers die aangifte hebben gedaan. Centrum Seksueel Geweld Het Centrum Seksueel Geweld biedt professionele hulp aan iedereen die een nare seksuele ervaring heeft gehad of seksueel misbruik heeft meegemaakt. Het maakt niet uit of dat nu kort of lang(er) geleden is gebeurd. Kijk voor meer informatie op www.centrumseksueelgeweld.nl of bel (anoniem) naar 0800-0188.",
+    "scraped_at": "2026-12-20T09:08:32.747137Z",
+    "id": "5e53c986f12a815803c652d42c9d08e6ada0f5a4fb7beedb9587b7acf0192f44",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/19/07-15-jarige-jongen-aangehouden-voor-meerdere-aanrandingen-in-sliedrecht.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Het gaat om meerdere incidenten sinds begin november in de gemeente Sliedrecht. De politie doet verder onderzoek naar de zaken en staat in nauw contact met de slachtoffers die aangifte hebben gedaan. Centrum Seksueel Geweld Het Centrum Seksueel Geweld biedt professionele hulp aan iedereen die een nare seksuele ervaring heeft gehad of seksueel misbruik heeft meegemaakt. Het maakt niet uit of dat nu kort of lang(er) geleden is gebeurd. Kijk voor meer informatie op www.centrumseksueelgeweld.nl of bel (anoniem) naar 0800-0188.",
+    "locations": [
+      "gemeente Sliedrecht"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "gemeente Sliedrecht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Seksueel Geweld",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      },
+      {
+        "company_name": "Het Centrum",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      },
+      {
+        "company_name": "Seksueel Geweld",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      },
+      {
+        "company_name": "Kijk",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": []
+  },
+  "f7d4c528ccad0e7b57c5363f5938aed4": {
+    "feed": "L1 Nieuws",
+    "title": "Oplegger zonder kentekenplaten achtergelaten in Wellerlooi",
+    "url": "https://www.l1.nl/112/3290828/oplegger-zonder-kentekenplaten-achtergelaten-in-wellerlooi",
+    "published": "Sat, 19 Dec 2026 16:35:51 GMT",
+    "summary": "In Wellerlooi heeft de politie zaterdagmorgen een achtergelaten oplegger aangetroffen.",
+    "full_text": "In Wellerlooi heeft de politie zaterdagmorgen een achtergelaten oplegger aangetroffen. De kentekenplaten waren van de oplegger gedraaid. Verschillende diensten van de politie waren in de ochtend aanwezig aan de Heerenvenweg in Wellerlooi. De Forensische Opsporing en de Landelijke Faciliteit Ontmantelen onderzochten een achtergelaten witte oplegger. In de oplegger werden containers aangetroffen van 1000 liter. Het betrof witte, kubusvormige containers die gebruikt worden voor het transport van vloeistoffen. Ook werden vaten van 200 liter aangetroffen met vloeistof erin. Het is niet duidelijk om wat voor vloeistof het gaat.",
+    "scraped_at": "2026-12-20T09:08:40.350170Z",
+    "id": "a3564b5cace0435210c19e65a99966af1f339592902e16b3d80b23fe88f37e59",
+    "canonical_url": "https://www.l1.nl/112/3290828/oplegger-zonder-kentekenplaten-achtergelaten-in-wellerlooi",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "In Wellerlooi heeft de politie zaterdagmorgen een achtergelaten oplegger aangetroffen. De kentekenplaten waren van de oplegger gedraaid. Verschillende diensten van de politie waren in de ochtend aanwezig aan de Heerenvenweg in Wellerlooi. De Forensische Opsporing en de Landelijke Faciliteit Ontmantelen onderzochten een achtergelaten witte oplegger. In de oplegger werden containers aangetroffen van 1000 liter. Het betrof witte, kubusvormige containers die gebruikt worden voor het transport van vloeistoffen. Ook werden vaten van 200 liter aangetroffen met vloeistof erin. Het is niet duidelijk om wat voor vloeistof het gaat.",
+    "locations": [
+      "Wellerlooi",
+      "Wellerlooi"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Wellerlooi",
+        "NL"
+      ],
+      [
+        "Wellerlooi",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "49-53",
+      "sector_name": "Transportation and storage"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Landelijke Faciliteit Ontmantelen",
+        "sector_code": "49-53",
+        "sector_name": "Transportation and storage",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "49-53"
+    ]
+  },
+  "3b6edacc1e9650f487fcabac23fba4fc": {
+    "feed": "RTV Noord",
+    "title": "112-nieuws: Auto in sloot beland, bestuurder gevlogen • Voetganger gewond bij aanrijding in Opende",
+    "url": "https://www.rtvnoord.nl/112/1460581/112-nieuws-auto-in-sloot-beland-bestuurder-gevlogen-voetganger-gewond-bij-aanrijding-in-opende",
+    "published": "Sun, 20 Dec 2026 08:57:58 GMT",
+    "summary": "In dit 112-blog houden we je deze zondag op de hoogte van het laatste 112-nieuws. Je vindt hier een overzicht van ongelukken, branden, storingen en misdrijven.",
+    "full_text": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. en 40-jarige automobilist uit de gemeente Eemsdelta is in de nacht van vrijdag op zaterdag op de N46 bij Middelstum aangehouden na onveilig rijgedrag. Op het bureau bleek dat hij te veel alcohol had gedronken. Vanwege die overtreding, het rijgedrag en een snelheidsovertreding van 83 kilometer per uur is zijn rijbewijs ingevorderd. De zaak gaat naar het Openbaar Ministerie. Een auto is van de weg geraakt en in een sloot beland op de N983 bij Oldehove. Brandweer en politie rukten uit, maar troffen niemand meer bij het voertuig aan. Het is onduidelijk waar de bestuurder is gebleven. Een bergingsbedrijf sleept de auto weg. Een voetganger is vannacht aangereden door een automobiliste op de kruising van de Bossingel en de Kolonieweg in Opende. Hij is met beenletsel naar het ziekenhuis gebracht. De auto raakte beschadigd aan de voorruit en zijkant. Een fietser is vannacht gewond geraakt op het fietspad langs de N372, ter hoogte van de J.P. Santeeweg. Ambulancepersoneel heeft de fietser behandeld. Vervoer naar het ziekenhuis was niet nodig. De politie onderzoekt hoe het ongeluk kon gebeuren.",
+    "scraped_at": "2026-12-20T09:09:25.933080Z",
+    "id": "22f1a5060ee0be56531678eaefcfeb3d86ba07607dc191c9d1b4ac4b9c542316",
+    "canonical_url": "https://www.rtvnoord.nl/112/1460581/112-nieuws-auto-in-sloot-beland-bestuurder-gevlogen-voetganger-gewond-bij-aanrijding-in-opende",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Heb je meer informatie over een incident of heb je een andere 112-tip die je met ons wilt bespreken? Mail ons of app naar 050-3199999. en 40-jarige automobilist uit de gemeente Eemsdelta is in de nacht van vrijdag op zaterdag op de N46 bij Middelstum aangehouden na onveilig rijgedrag. Op het bureau bleek dat hij te veel alcohol had gedronken. Vanwege die overtreding, het rijgedrag en een snelheidsovertreding van 83 kilometer per uur is zijn rijbewijs ingevorderd. De zaak gaat naar het Openbaar Ministerie. Een auto is van de weg geraakt en in een sloot beland op de N983 bij Oldehove. Brandweer en politie rukten uit, maar troffen niemand meer bij het voertuig aan. Het is onduidelijk waar de bestuurder is gebleven. Een bergingsbedrijf sleept de auto weg. Een voetganger is vannacht aangereden door een automobiliste op de kruising van de Bossingel en de Kolonieweg in Opende. Hij is met beenletsel naar het ziekenhuis gebracht. De auto raakte beschadigd aan de voorruit en zijkant. Een fietser is vannacht gewond geraakt op het fietspad langs de N372, ter hoogte van de J.P. Santeeweg. Ambulancepersoneel heeft de fietser behandeld. Vervoer naar het ziekenhuis was niet nodig. De politie onderzoekt hoe het ongeluk kon gebeuren.",
+    "locations": [
+      "Oldehove"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Oldehove",
+        "NL"
+      ],
+      [
+        "Opende",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6809353327149118,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "N46",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "N983",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "J.P. Santeeweg",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "00"
+    ]
   }
 }
