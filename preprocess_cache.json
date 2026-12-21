@@ -102140,5 +102140,216 @@
       "not_affected",
       "00"
     ]
+  },
+  "b553d3da7da34572166d0339eccf2ec3": {
+    "feed": "Politie.nl",
+    "title": "Twee minderjaren gewond bij steekincident ’s-Hertogenbosch",
+    "url": "https://www.politie.nl/nieuws/2026/december/20/09-twee-minderjaren-gewond-bij-steekincident-s-hertogenbosch.html",
+    "published": "Sun, 20 Dec 2026 13:08:00 GMT",
+    "summary": "De politie doet onderzoek naar een steekincident tussen twee minderjarige jongens op de Hofstad in ’s-Hertogenbosch. Ook hield de politie een 69-jarige man aan voor betrokkenheid bij het incident. De jongens zijn buiten levensgevaar.",
+    "full_text": "Agenten kregen rond 17.30 uur een melding van een steekincident op de Hofstad in ’s-Hertogenbosch. Aan het incident zou een conflict tussen de twee jongeren vooraf zijn gegaan. Op de locatie troffen de agenten een gewonde jongeman, die aangaf gestoken te zijn. In de zoektocht naar een verdachte in de omgeving troffen we de andere jongen aan op de Zuid-Willemsvaart. Hij was ernstig gewond en had meerdere steekwonden. Beide jongens werden aan hun verwondingen behandeld in het ziekenhuis. Eén van heeft inmiddels het ziekenhuis verlaten en zit vast. De jongens zijn vooralsnog allebei verdachte in het onderzoek. Ook zou er een man betrokken zijn geraakt bij het conflict. Hij zou met geweld tussen beide gekomen zijn. Het gaat om een 69-jarige man uit ’s-Hertogenbosch. Hij is aangehouden en we onderzoeken zijn betrokkenheid. De politie onderzoekt de toedracht van het steekincident. Specialisten van de forensische opsporing (FO) hebben ter plaatse onderzoek gedaan op de twee locaties waar de jongens werden gevonden. Onder meer wordt onderzocht wat de aanleiding van het conflict was en welke rol de betrokkenen daarbij hebben gespeeld.",
+    "scraped_at": "2026-12-21T10:15:29.987889Z",
+    "id": "a670704b8afa43240e4fcc278589dd7ae4075c0b7b12ac66ac6fa1a465069f50",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/20/09-twee-minderjaren-gewond-bij-steekincident-s-hertogenbosch.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Agenten kregen rond 17.30 uur een melding van een steekincident op de Hofstad in ’s-Hertogenbosch. Aan het incident zou een conflict tussen de twee jongeren vooraf zijn gegaan. Op de locatie troffen de agenten een gewonde jongeman, die aangaf gestoken te zijn. In de zoektocht naar een verdachte in de omgeving troffen we de andere jongen aan op de Zuid-Willemsvaart. Hij was ernstig gewond en had meerdere steekwonden. Beide jongens werden aan hun verwondingen behandeld in het ziekenhuis. Eén van heeft inmiddels het ziekenhuis verlaten en zit vast. De jongens zijn vooralsnog allebei verdachte in het onderzoek. Ook zou er een man betrokken zijn geraakt bij het conflict. Hij zou met geweld tussen beide gekomen zijn. Het gaat om een 69-jarige man uit ’s-Hertogenbosch. Hij is aangehouden en we onderzoeken zijn betrokkenheid. De politie onderzoekt de toedracht van het steekincident. Specialisten van de forensische opsporing (FO) hebben ter plaatse onderzoek gedaan op de twee locaties waar de jongens werden gevonden. Onder meer wordt onderzocht wat de aanleiding van het conflict was en welke rol de betrokkenen daarbij hebben gespeeld.",
+    "locations": [
+      "Hofstad"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Hofstad",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "jongeman",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "62"
+    ]
+  },
+  "c4889413bca3378ec8fd1775145c3c98": {
+    "feed": "NOS.nl (Economie)",
+    "title": "Laagste rapportcijfer voor Nederlands ondernemersklimaat in drie jaar tijd",
+    "url": "https://nos.nl/l/2644863",
+    "published": "Mon, 21 Dec 2026 09:42:23 +0100",
+    "summary": "<p>Bijna een vierde van de bedrijven in Nederland overweegt om binnen twee jaar naar het buitenland te vertrekken. Dat blijkt uit de Monitor Ondernemingsklimaat 2026. Bij bedrijven die al internationaal actief zijn overweegt zelfs 40 procent delen naar het buitenland te verplaatsen.</p>\n        <p>Sinds 2023 wordt dit onderzoek uitgevoerd, waarbij ondernemers wordt gevraagd welk cijfer ze het Nederlandse ondernemersklimaat geven. Dit jaar was dat het laagste cijfer sinds het begin van de onderzoeken: een 5,6.</p>\n        <p>De redenen daarvoor komen niet uit de lucht vallen, zegt onderzoeker Henk Volberda. \"Voorspelbaarheid van de overheid, het belastingklimaat, regeldruk en ook negatief sentiment over grote bedrijven spelen allemaal een rol.\"</p>\n        <h2>'Wake-upcall'</h2>\n        <p>Na Shell, Unilever en DSM kondigde Boskalis vorige week ook <a href=\"https://nos.nl/artikel/2644474-baggeraar-boskalis-vertrekt-na-116-jaar-uit-nederland\">zijn vertrek</a> uit Nederland aan, na 116 jaar. \"Dat is toch wel een heel slecht signaal voor het Nederlandse vestigingsklimaat\", zegt Volberda. Een 'wake-upcall' noemde premier Jetten de verhuizing van Boskalis.</p>\n        <p>Maar bedrijven die overwegen om te vertrekken gaan niet daadwerkelijk allemaal weg. Want Nederland behoort wereldwijd ook al jaren tot de top 10-landen op het gebied concurrentiekracht en innovatie. En dit jaar stijgt het zelfs op die ranglijsten.</p>\n        <p>Op het gebied van concurrentie van plek 10 naar 8 en op de Global Innovation Index van plek 8 naar 7. \"Internationaal behoudt Nederland de sterke positie\", zegt Volberda.</p>",
+    "full_text": "NOS Nieuws • vandaag, 09:42 Bijna een vierde van de bedrijven in Nederland overweegt om binnen twee jaar naar het buitenland te vertrekken. Dat blijkt uit de Monitor Ondernemingsklimaat 2026. Bij bedrijven die al internationaal actief zijn overweegt zelfs 40 procent delen naar het buitenland te verplaatsen. Sinds 2023 wordt dit onderzoek uitgevoerd, waarbij ondernemers wordt gevraagd welk cijfer ze het Nederlandse ondernemersklimaat geven. Dit jaar was dat het laagste cijfer sinds het begin van de onderzoeken: een 5,6. De redenen daarvoor komen niet uit de lucht vallen, zegt onderzoeker Henk Volberda. \"Voorspelbaarheid van de overheid, het belastingklimaat, regeldruk en ook negatief sentiment over grote bedrijven spelen allemaal een rol.\" 'Wake-upcall' Na Shell, Unilever en DSM kondigde Boskalis vorige week ook zijn vertrek uit Nederland aan, na 116 jaar. \"Dat is toch wel een heel slecht signaal voor het Nederlandse vestigingsklimaat\", zegt Volberda. Een 'wake-upcall' noemde premier Jetten de verhuizing van Boskalis. Maar bedrijven die overwegen om te vertrekken gaan niet daadwerkelijk allemaal weg. Want Nederland behoort wereldwijd ook al jaren tot de top 10-landen op het gebied concurrentiekracht en innovatie. En dit jaar stijgt het zelfs op die ranglijsten. Op het gebied van concurrentie van plek 10 naar 8 en op de Global Innovation Index van plek 8 naar 7. \"Internationaal behoudt Nederland de sterke positie\", zegt Volberda.",
+    "scraped_at": "2026-12-21T10:14:07.815365Z",
+    "id": "f1028dce3068950d693a306571dc18f9c842eaf7c6c2887a32df75d2827d5fe5",
+    "canonical_url": "https://nos.nl/l/2644863",
+    "published_ts": "2026-12-21T08:42:23Z",
+    "source_type": "rss",
+    "clean_geo": "NOS Nieuws • vandaag, 09:42 Bijna een vierde van de bedrijven in Nederland overweegt om binnen twee jaar naar het buitenland te vertrekken. Dat blijkt uit de Monitor Ondernemingsklimaat 2026. Bij bedrijven die al internationaal actief zijn overweegt zelfs 40 procent delen naar het buitenland te verplaatsen. Sinds 2023 wordt dit onderzoek uitgevoerd, waarbij ondernemers wordt gevraagd welk cijfer ze het Nederlandse ondernemersklimaat geven. Dit jaar was dat het laagste cijfer sinds het begin van de onderzoeken: een 5,6. De redenen daarvoor komen niet uit de lucht vallen, zegt onderzoeker Henk Volberda. \"Voorspelbaarheid van de overheid, het belastingklimaat, regeldruk en ook negatief sentiment over grote bedrijven spelen allemaal een rol.\" 'Wake-upcall' Na Shell, Unilever en DSM kondigde Boskalis vorige week ook zijn vertrek uit Nederland aan, na 116 jaar. \"Dat is toch wel een heel slecht signaal voor het Nederlandse vestigingsklimaat\", zegt Volberda. Een 'wake-upcall' noemde premier Jetten de verhuizing van Boskalis. Maar bedrijven die overwegen om te vertrekken gaan niet daadwerkelijk allemaal weg. Want Nederland behoort wereldwijd ook al jaren tot de top 10-landen op het gebied concurrentiekracht en innovatie. En dit jaar stijgt het zelfs op die ranglijsten. Op het gebied van concurrentie van plek 10 naar 8 en op de Global Innovation Index van plek 8 naar 7. \"Internationaal behoudt Nederland de sterke positie\", zegt Volberda.",
+    "locations": [
+      "Nederland"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ],
+      [
+        "Nederland",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "00",
+      "sector_name": "General business"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "NOS",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Henk Volberda",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "DSM",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Volberda",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Jetten",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Global Innovation",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      },
+      {
+        "company_name": "Volberda",
+        "sector_code": "00",
+        "sector_name": "General business",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "00"
+    ]
+  },
+  "6145a52716110e4da2ce012831d0ae16": {
+    "feed": "RTV Noord",
+    "title": "Boetes voor deelnemers aan kerstlichtjestocht in Midden-Groningen",
+    "url": "https://www.rtvnoord.nl/verkeer/1460604/boetes-voor-deelnemers-aan-kerstlichtjestocht-in-midden-groningen",
+    "published": "Sun, 20 Dec 2026 17:00:00 GMT",
+    "summary": "Twaalf auto’s vol gekleurde lampjes en aan het eind van de rit een boete van 200 euro per voertuig. Dat overkwam vrijdagavond deelnemers aan een kerstlichtjestocht in Sappemeer. De stoet reed rond om mensen in de donkere dagen een hart onder de riem te steken, zoals mensen die een dierbare hebben verloren. Het bericht over de bekeuringen riep veel reacties op.",
+    "full_text": "Twaalf auto’s vol gekleurde lampjes en aan het eind van de rit een boete van 200 euro per voertuig. Dat overkwam vrijdagavond deelnemers aan een kerstlichtjestocht in Sappemeer. De stoet reed rond om mensen in de donkere dagen een hart onder de riem te steken, zoals mensen die een dierbare hebben verloren. Het bericht over de bekeuringen riep veel reacties op. De zogenoemde Lichtjestour is geen officiële optocht. Groepen rijden met versierde auto’s door dorpen en langs locaties waar bewoners extra aandacht kunnen gebruiken. ‘Er komen steeds meer groepen die dit doen’, schrijft een medewerker van een verzorgingstehuis in Hoogezand. ‘Erg mooie, blije gezichten en veel mensen die hebben genoten!’ Volgens de organisatie is het bekend dat de verlichting niet is toegestaan. De organisator gaf aan dat de deelnemers weten dat zij een risico nemen en dit zelf dragen. Een betrokkene stelt dat de rit rustig verliep en dat de rijders rekening hielden met de veiligheid. ‘De verlichting stond alleen aan binnen de bebouwde kom, niet erbuiten. Er waren twaalf auto's, allemaal met portofoons met elkaar in contact.’ De handelswijze van de politie zorgde online voor discussie over de rol van zowel politie als gemeente. Een deel van de reageerders vindt dat de agenten vanwege het initiatief soepeler hadden mogen optreden. ‘Deze mensen deden geen kwaad, alleen maar goed’, reageert iemand. Een ander schrijft: ‘De politie en ook de handhaving mogen in dit soort gevallen wel wat meer empathie tonen en met de hand over het hart strijken.’ Tegelijkertijd is er ook steun voor het optreden. ‘Bijzondere verlichting voeren mag nu eenmaal niet; volgens mij is dat niet moeilijk te begrijpen’, aldus een andere reageerder. In de nasleep van de ophef reageerde burgemeester Van Lente van Midden-Groningen op de vragen over de bekeuringen. Zij benadrukte dat de gemeente niet over deze boetes gaat. ‘De politie doet dit onder het gezag van het Openbaar Ministerie en de officier van justitie, want het gaat over de Wegenverkeerswet’, schrijft ze. ‘Maar onder wiens gezag het ook is, de politie handhaaft de wet.’ ‘Ik denk dat deze verlichting volgens de wet niet mag, omdat de verkeersveiligheid van anderen er wel door wordt beïnvloed’, aldus Van Lente. Als alternatief noemt ze een formele aanvraag: ‘Een tocht met verlichte voertuigen (bijv. trekkers of auto's) kan wellicht wel als evenement.’ Daarvoor moeten organisatoren zich vooraf melden bij de gemeente. ‘Zou je het tevoren kunnen bespreken. Ik denk dat je dan best een eind kunt komen: carnavalswagens mogen normaal ook niet op de weg, maar wel als onderdeel van dat evenement.’ Volgens haar werkte dat zo in haar vorige gemeente Dalfsen. Meerdere inwoners vroegen of Van Lente de boetes kon intrekken. Ook daar gaat ze naar eigen zeggen niet over. ‘Ik kán deze boetes niet verscheuren, want het is onder het gezag van de officier van justitie en het Openbaar Ministerie dat deze zijn gegeven.’ Van Lente geeft aan dat zij begrip heeft voor de frustratie over de gang van zaken. ‘Ik snap dat er spontane ideeën opkomen, maar dat de politie een wet handhaaft, kun je de politie en justitie niet kwalijk nemen.’ Zaterdagochtend stuurde zij de organisatie een privébericht om contact te leggen en te verkennen wat in de toekomst wel mogelijk is. De politie heeft nog niet gereageerd.",
+    "scraped_at": "2026-12-21T10:16:18.101584Z",
+    "id": "77a28f856cd1b2b4f4b0e464cb78847a7e89326d770718e5eb30e121270cab64",
+    "canonical_url": "https://www.rtvnoord.nl/verkeer/1460604/boetes-voor-deelnemers-aan-kerstlichtjestocht-in-midden-groningen",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Twaalf auto’s vol gekleurde lampjes en aan het eind van de rit een boete van 200 euro per voertuig. Dat overkwam vrijdagavond deelnemers aan een kerstlichtjestocht in Sappemeer. De stoet reed rond om mensen in de donkere dagen een hart onder de riem te steken, zoals mensen die een dierbare hebben verloren. Het bericht over de bekeuringen riep veel reacties op. De zogenoemde Lichtjestour is geen officiële optocht. Groepen rijden met versierde auto’s door dorpen en langs locaties waar bewoners extra aandacht kunnen gebruiken. ‘Er komen steeds meer groepen die dit doen’, schrijft een medewerker van een verzorgingstehuis in Hoogezand. ‘Erg mooie, blije gezichten en veel mensen die hebben genoten!’ Volgens de organisatie is het bekend dat de verlichting niet is toegestaan. De organisator gaf aan dat de deelnemers weten dat zij een risico nemen en dit zelf dragen. Een betrokkene stelt dat de rit rustig verliep en dat de rijders rekening hielden met de veiligheid. ‘De verlichting stond alleen aan binnen de bebouwde kom, niet erbuiten. Er waren twaalf auto's, allemaal met portofoons met elkaar in contact.’ De handelswijze van de politie zorgde online voor discussie over de rol van zowel politie als gemeente. Een deel van de reageerders vindt dat de agenten vanwege het initiatief soepeler hadden mogen optreden. ‘Deze mensen deden geen kwaad, alleen maar goed’, reageert iemand. Een ander schrijft: ‘De politie en ook de handhaving mogen in dit soort gevallen wel wat meer empathie tonen en met de hand over het hart strijken.’ Tegelijkertijd is er ook steun voor het optreden. ‘Bijzondere verlichting voeren mag nu eenmaal niet; volgens mij is dat niet moeilijk te begrijpen’, aldus een andere reageerder. In de nasleep van de ophef reageerde burgemeester Van Lente van Midden-Groningen op de vragen over de bekeuringen. Zij benadrukte dat de gemeente niet over deze boetes gaat. ‘De politie doet dit onder het gezag van het Openbaar Ministerie en de officier van justitie, want het gaat over de Wegenverkeerswet’, schrijft ze. ‘Maar onder wiens gezag het ook is, de politie handhaaft de wet.’ ‘Ik denk dat deze verlichting volgens de wet niet mag, omdat de verkeersveiligheid van anderen er wel door wordt beïnvloed’, aldus Van Lente. Als alternatief noemt ze een formele aanvraag: ‘Een tocht met verlichte voertuigen (bijv. trekkers of auto's) kan wellicht wel als evenement.’ Daarvoor moeten organisatoren zich vooraf melden bij de gemeente. ‘Zou je het tevoren kunnen bespreken. Ik denk dat je dan best een eind kunt komen: carnavalswagens mogen normaal ook niet op de weg, maar wel als onderdeel van dat evenement.’ Volgens haar werkte dat zo in haar vorige gemeente Dalfsen. Meerdere inwoners vroegen of Van Lente de boetes kon intrekken. Ook daar gaat ze naar eigen zeggen niet over. ‘Ik kán deze boetes niet verscheuren, want het is onder het gezag van de officier van justitie en het Openbaar Ministerie dat deze zijn gegeven.’ Van Lente geeft aan dat zij begrip heeft voor de frustratie over de gang van zaken. ‘Ik snap dat er spontane ideeën opkomen, maar dat de politie een wet handhaaft, kun je de politie en justitie niet kwalijk nemen.’ Zaterdagochtend stuurde zij de organisatie een privébericht om contact te leggen en te verkennen wat in de toekomst wel mogelijk is. De politie heeft nog niet gereageerd.",
+    "locations": [
+      "Hoogezand"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Hoogezand",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615852497031,
+    "sector_info": {
+      "sector_code": "62",
+      "sector_name": "Computer programming and consultancy"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Van Lente",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie en de officier van justitie, want het gaat",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Wegenverkeerswet’",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Van Lente",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "gemeente Dalfsen",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      },
+      {
+        "company_name": "Openbaar Ministerie",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Van Lente",
+        "sector_code": "62",
+        "sector_name": "Computer programming and consultancy",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected",
+      "62"
+    ]
   }
 }
