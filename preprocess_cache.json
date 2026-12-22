@@ -102351,5 +102351,123 @@
       "not_affected",
       "62"
     ]
+  },
+  "1cf4dc71b78319d531a86198501199d9": {
+    "feed": "Politie.nl",
+    "title": "Verdachte beroving aangehouden dankzij oplettende burgers",
+    "url": "https://www.politie.nl/nieuws/2026/december/22/05-verdachte-beroving-aangehouden-dankzij-oplettende-burgers.html",
+    "published": "Tue, 22 Dec 2026 10:49:00 GMT",
+    "summary": "Dinsdagmiddag 15 december komt er een melding binnen van een beroving aan de Karspeldreef. De politie gaat er snel op af en stuurt een Burgernet-melding uit met het signalement van de verdachte. Het duurt niet lang voordat de man wordt herkend en agenten hem kunnen aanhouden.",
+    "full_text": "Even voor 15.00 uur loopt een 18-jarige man voor een hotel aan de Karspeldreef wanneer hij onder dreiging van een vuurwapen zijn persoonlijke spullen moet afgeven. Nadat er 112 is gebeld, gaan agenten in de omgeving op zoek naar de verdachte. Ook wordt er een Burgernet-melding uitgestuurd om mensen te laten uitkijken naar de man. Niet veel later neemt een oplettende medewerker van een winkel verderop contact op met de politie, omdat de verdachte daar mogelijk binnen is. Vervolgens gaat de man er vandoor, maar uiteindelijk kan hij buiten aangehouden worden. Dezelfde medewerker zag bij het terugkijken van de bewakingsbeelden dat de man, voordat hij de winkel in loopt, kort halt houdt achter een pilaar. Bij deze pilaar blijkt een put te zitten en daar treft de politie later een echt vuurwapen aan. De politie bedankt de oplettende burgers voor hun hulp. Het laat zien dat de alertheid en betrokkenheid van burgers het verschil kunnen maken bij het opsporen van verdachten! De 22-jarige man uit Amsterdam zit op dit moment vast. Het onderzoek loopt.",
+    "scraped_at": "2026-12-22T09:59:16.734578Z",
+    "id": "c8f4a3d5b65d02fcdded671ab9f98681d0efc77592d62996c030a3b2a0602cad",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/22/05-verdachte-beroving-aangehouden-dankzij-oplettende-burgers.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Even voor 15.00 uur loopt een 18-jarige man voor een hotel aan de Karspeldreef wanneer hij onder dreiging van een vuurwapen zijn persoonlijke spullen moet afgeven. Nadat er 112 is gebeld, gaan agenten in de omgeving op zoek naar de verdachte. Ook wordt er een Burgernet-melding uitgestuurd om mensen te laten uitkijken naar de man. Niet veel later neemt een oplettende medewerker van een winkel verderop contact op met de politie, omdat de verdachte daar mogelijk binnen is. Vervolgens gaat de man er vandoor, maar uiteindelijk kan hij buiten aangehouden worden. Dezelfde medewerker zag bij het terugkijken van de bewakingsbeelden dat de man, voordat hij de winkel in loopt, kort halt houdt achter een pilaar. Bij deze pilaar blijkt een put te zitten en daar treft de politie later een echt vuurwapen aan. De politie bedankt de oplettende burgers voor hun hulp. Het laat zien dat de alertheid en betrokkenheid van burgers het verschil kunnen maken bij het opsporen van verdachten! De 22-jarige man uit Amsterdam zit op dit moment vast. Het onderzoek loopt.",
+    "locations": [
+      "Amsterdam"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Amsterdam",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6300548038123391,
+    "sector_info": {
+      "sector_code": "55",
+      "sector_name": "Accommodation"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "55"
+    ]
+  },
+  "aafa9245b4bcec2a4537bbf96beff4c9": {
+    "feed": "L1 Nieuws",
+    "title": "Zoon vertelt in Opsporing Verzocht hoe zijn 95-jarige moeder slachtoffer van bankhelpdeskfraude werd",
+    "url": "https://www.l1.nl/misdaad/3291736/zoon-vertelt-in-opsporing-verzocht-hoe-zijn-95-jarige-moeder-slachtoffer-van-bankhelpdeskfraude-werd",
+    "published": "Mon, 21 Dec 2026 20:35:13 GMT",
+    "summary": "Een 95-jarige Heerlense werd op 8 juni het slachtoffer van een nepagent die haar bankpas stal. Na herkenbare beelden van de verdachte is nu ook een uitgebreide reconstructie van het incident gedeeld.",
+    "full_text": "Een 95-jarige Heerlense werd op 8 juni het slachtoffer van een nepagent die haar bankpas stal. Na herkenbare beelden van de verdachte is nu ook een uitgebreide reconstructie van het incident gedeeld. Die reconstructie werd maandagavond in televisieprogramma Opsporing Verzocht getoond. Daarbij deelde haar zoon haar verhaal. De vrouw werd op 8 juni gebeld en in gesprek gehouden door iemand die beweerde dat criminelen bij haar geld konden. De persoon gaf de vrouw instructies om haar bankpas af te staan aan een koerier, om zo haar bezit veilig te stellen. Het lukte de criminelen de vrouw te overtuigen om haar pas, inclusief pincode, weg te geven aan de persoon die kort daarna aan de deur verscheen. Met haar pas werden diezelfde avond nog aankopen gedaan bij een juwelier in het Duitse Keulen, waar de verdachte werd vastgelegd door camera's. Eerst besloot de politie de beelden geblurd te delen, inmiddels zijn ze ook ongeblurd openbaar gemaakt . In de uitzending van Opsporing Verzocht kwam maandagavond haar zoon aan het woord. Hij vertelde wat zijn moeder is overkomen. \"Normale, fatsoenlijke mensen kunnen zich niet voorstellen dat er mensen zijn die op deze manier over de rug van kwetsbare ouderen geld afhandig maken\", zei hij over het misdrijf.",
+    "scraped_at": "2026-12-22T09:59:20.528948Z",
+    "id": "5e009ead33df69a4df76fc8d1d988a7f198b57de7068e0df13c10b13ec2fd336",
+    "canonical_url": "https://www.l1.nl/misdaad/3291736/zoon-vertelt-in-opsporing-verzocht-hoe-zijn-95-jarige-moeder-slachtoffer-van-bankhelpdeskfraude-werd",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een 95-jarige Heerlense werd op 8 juni het slachtoffer van een nepagent die haar bankpas stal. Na herkenbare beelden van de verdachte is nu ook een uitgebreide reconstructie van het incident gedeeld. Die reconstructie werd maandagavond in televisieprogramma Opsporing Verzocht getoond. Daarbij deelde haar zoon haar verhaal. De vrouw werd op 8 juni gebeld en in gesprek gehouden door iemand die beweerde dat criminelen bij haar geld konden. De persoon gaf de vrouw instructies om haar bankpas af te staan aan een koerier, om zo haar bezit veilig te stellen. Het lukte de criminelen de vrouw te overtuigen om haar pas, inclusief pincode, weg te geven aan de persoon die kort daarna aan de deur verscheen. Met haar pas werden diezelfde avond nog aankopen gedaan bij een juwelier in het Duitse Keulen, waar de verdachte werd vastgelegd door camera's. Eerst besloot de politie de beelden geblurd te delen, inmiddels zijn ze ook ongeblurd openbaar gemaakt . In de uitzending van Opsporing Verzocht kwam maandagavond haar zoon aan het woord. Hij vertelde wat zijn moeder is overkomen. \"Normale, fatsoenlijke mensen kunnen zich niet voorstellen dat er mensen zijn die op deze manier over de rug van kwetsbare ouderen geld afhandig maken\", zei hij over het misdrijf.",
+    "locations": [
+      "Keulen"
+    ],
+    "country": "DE",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Keulen",
+        "DE"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "47.7",
+      "sector_name": "Retail sale of other goods in specialised stores"
+    },
+    "companies_with_sectors": [],
+    "all_sectors_in_article": [
+      "47.7"
+    ]
+  },
+  "e6be28304250e50571c974fd48e7ed3f": {
+    "feed": "L1 Nieuws",
+    "title": "Dader filmde explosie bij Maastrichtse juwelier, pand zwaar beschadigd",
+    "url": "https://www.l1.nl/112/3291396/dader-filmde-explosie-bij-maastrichtse-juwelier-pand-zwaar-beschadigd",
+    "published": "Mon, 21 Dec 2026 12:49:42 GMT",
+    "summary": "De dader van de explosie bij de juwelier in Maastricht filmde zelf de ontploffing voordat hij wegrende. Dat laat de politie weten. Bij de ontploffing raakte niemand gewond. Er is niets buitgemaakt.",
+    "full_text": "De dader van de explosie bij de juwelier in Maastricht filmde zelf de ontploffing voordat hij wegrende. Dat laat de politie weten. Bij de ontploffing raakte niemand gewond. Er is niets buitgemaakt. \"Op camerabeelden is te zien dat een persoon, gekleed in het zwart, iets tegen het rolluik van het pand heeft bevestigd. Hij heeft de explosie daarna zelf gefilmd. Na de ontploffing is de persoon weggerend in de richting van de Alexander Battalaan\", zegt politiewoordvoerder Judith Verbaan. De politie vraagt dringend om meer informatie over deze persoon. Forse schade De politie kreeg om 2:20 uur meerdere meldingen van een flinke knal. \"Er is vermoedelijk zwaar vuurwerk gebruikt\", zegt woordvoerder Judith Verbaan. Het pand van de juwelier raakte zwaar beschadigd. Politiehonden De politie is meteen een onderzoek gestart. Met politiehonden is in de omgeving gezocht. De recherche en Forensische Opsporing hebben sporenonderzoek verricht. Wie er achter de explosie zit, is niet bekend. De juwelier wilde verder niet inhoudelijk reageren op de explosie.",
+    "scraped_at": "2026-12-22T09:59:25.972030Z",
+    "id": "f0b5ce09fd912fe106fbc8ecfaa64703b0ead795117854b17b2ff16499bbf13a",
+    "canonical_url": "https://www.l1.nl/112/3291396/dader-filmde-explosie-bij-maastrichtse-juwelier-pand-zwaar-beschadigd",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "De dader van de explosie bij de juwelier in Maastricht filmde zelf de ontploffing voordat hij wegrende. Dat laat de politie weten. Bij de ontploffing raakte niemand gewond. Er is niets buitgemaakt. \"Op camerabeelden is te zien dat een persoon, gekleed in het zwart, iets tegen het rolluik van het pand heeft bevestigd. Hij heeft de explosie daarna zelf gefilmd. Na de ontploffing is de persoon weggerend in de richting van de Alexander Battalaan\", zegt politiewoordvoerder Judith Verbaan. De politie vraagt dringend om meer informatie over deze persoon. Forse schade De politie kreeg om 2:20 uur meerdere meldingen van een flinke knal. \"Er is vermoedelijk zwaar vuurwerk gebruikt\", zegt woordvoerder Judith Verbaan. Het pand van de juwelier raakte zwaar beschadigd. Politiehonden De politie is meteen een onderzoek gestart. Met politiehonden is in de omgeving gezocht. De recherche en Forensische Opsporing hebben sporenonderzoek verricht. Wie er achter de explosie zit, is niet bekend. De juwelier wilde verder niet inhoudelijk reageren op de explosie.",
+    "locations": [
+      "Maastricht"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Maastricht",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Judith Verbaan",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      },
+      {
+        "company_name": "Judith Verbaan",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected"
+    ]
   }
 }
