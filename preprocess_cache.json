@@ -103341,5 +103341,63 @@
     "all_sectors_in_article": [
       "41-43"
     ]
+  },
+  "fb8a0728b6723d0b20abf7ea6fab3dab": {
+    "feed": "Politie.nl",
+    "title": "Verdachte schietincident Den Helder blijft langer vastzitten",
+    "url": "https://www.politie.nl/nieuws/2026/december/24/04-verdachte-schietincident-den-helder-blijft-langer-vastzitten.html",
+    "published": "Thu, 24 Dec 2026 16:11:00 GMT",
+    "summary": "De voorlopige hechtenis van een 21-jarige man uit Den Helder is met veertien dagen verlengd. De 21-jarige verdachte is op 24 december voorgeleid aan de rechter-commissaris, die besloten heeft zijn voorarrest te verlengen. Daarnaast in dit onderzoek op 23 december een vierde verdachte aangehouden.",
+    "full_text": "Verlenging voorarrest De 21-jarige man wordt verdacht van een poging tot moord dan wel doodslag in Den Helder in de nacht van 13 op 14 december. Daarbij raakte een 23-jarige man zwaargewond. Het slachtoffer werd omstreeks 02.00 uur ’s nachts neergeschoten in de woning aan de Kerkgracht. Hij raakte daarbij zwaargewond en ligt nog steeds in het ziekenhuis. Nieuwe aanhouding Verder is er woensdag 23 december een nieuwe verdachte aangehouden. Het gaat om een 14-jarige jongen uit Den Helder. Hij wordt verdacht van betrokkenheid bij het schietincident. Hij is na verhoor heengezonden, maar blijft verdachte Eerder werden al twee andere verdachten aangehouden. Een 30-jarige vrouw uit Den Helder en een 20-jarige man uit Heerhugowaard. De vrouw wordt verdacht van betrokkenheid bij het schietincident. Zij is heengezonden, maar blijft verdachte. De 20-jarige man zit nog vast op verdenking van het bezit van een vuurwapen. De politie zet het onderzoek voort. Tips Bent u getuige geweest van het schietincident? Of heeft u iets gezien of gehoord in de omgeving van de Kerkgracht en nog niet met de politie gesproken? Meld het dan direct. De politie ontvangt ook graag camerabeelden uit de omgeving van de Kerkgracht in Den Helder. Vul je het tipformulier in of bel de politie via 0900-8844. Anoniem tippen kan via 0800-7000. Graag onder vermelding van zaaknummer: PL11002026306218",
+    "scraped_at": "2026-12-25T10:02:04.130051Z",
+    "id": "740450980fb8e2bbe16abe69fc477c6b23f2598cc1dea650abdd788f95ec0cf6",
+    "canonical_url": "https://www.politie.nl/nieuws/2026/december/24/04-verdachte-schietincident-den-helder-blijft-langer-vastzitten.html",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Verlenging voorarrest De 21-jarige man wordt verdacht van een poging tot moord dan wel doodslag in Den Helder in de nacht van 13 op 14 december. Daarbij raakte een 23-jarige man zwaargewond. Het slachtoffer werd omstreeks 02.00 uur ’s nachts neergeschoten in de woning aan de Kerkgracht. Hij raakte daarbij zwaargewond en ligt nog steeds in het ziekenhuis. Nieuwe aanhouding Verder is er woensdag 23 december een nieuwe verdachte aangehouden. Het gaat om een 14-jarige jongen uit Den Helder. Hij wordt verdacht van betrokkenheid bij het schietincident. Hij is na verhoor heengezonden, maar blijft verdachte Eerder werden al twee andere verdachten aangehouden. Een 30-jarige vrouw uit Den Helder en een 20-jarige man uit Heerhugowaard. De vrouw wordt verdacht van betrokkenheid bij het schietincident. Zij is heengezonden, maar blijft verdachte. De 20-jarige man zit nog vast op verdenking van het bezit van een vuurwapen. De politie zet het onderzoek voort. Tips Bent u getuige geweest van het schietincident? Of heeft u iets gezien of gehoord in de omgeving van de Kerkgracht en nog niet met de politie gesproken? Meld het dan direct. De politie ontvangt ook graag camerabeelden uit de omgeving van de Kerkgracht in Den Helder. Vul je het tipformulier in of bel de politie via 0900-8844. Anoniem tippen kan via 0800-7000. Graag onder vermelding van zaaknummer: PL11002026306218",
+    "locations": [
+      "Den Helder"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Den Helder",
+        "NL"
+      ],
+      [
+        "Den Helder",
+        "NL"
+      ],
+      [
+        "Den Helder",
+        "NL"
+      ],
+      [
+        "Heerhugowaard",
+        "NL"
+      ],
+      [
+        "Den Helder",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6304615609480185,
+    "sector_info": {
+      "sector_code": "not_affected",
+      "sector_name": "Not affected by incident"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Anoniem",
+        "sector_code": "not_affected",
+        "sector_name": "Not affected by incident",
+        "is_victim": false
+      }
+    ],
+    "all_sectors_in_article": [
+      "not_affected"
+    ]
   }
 }
