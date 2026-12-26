@@ -103399,5 +103399,45 @@
     "all_sectors_in_article": [
       "not_affected"
     ]
+  },
+  "989dd584fcf94c0ac29ad5b1fd45e9fb": {
+    "feed": "L1 Nieuws",
+    "title": "Fietsster gewond bij botsing met auto in Leudal",
+    "url": "https://www.l1.nl/112/3293567/fietsster-gewond-bij-botsing-met-auto-in-leudal",
+    "published": "Fri, 25 Dec 2026 13:05:55 GMT",
+    "summary": "Een vrouw is vrijdagmiddag gewond geraakt bij een aanrijding op de Kanaalweg in Leudal. Ze werd op haar fiets geraakt door een afslaande auto.",
+    "full_text": "Een vrouw is vrijdagmiddag gewond geraakt bij een aanrijding op de Kanaalweg in Leudal. Ze werd op haar fiets geraakt door een afslaande auto. Zo laat een correspondent weten. Het zou gaan om een elektrische fiets. Het ongeval gebeurde rond 13:00 uur. Een automobilist zou rechtsaf zijn gegaan om de N280 richting Roermond op te rijden en daarbij werd de fietsster aangereden. Ambulance Een ambulance werd opgeroepen voor het ongeval. De politie onderzoekt hoe het ongeval heeft kunnen gebeuren. Hoe het nu met de fietsster gaat is niet bekend.",
+    "scraped_at": "2026-12-26T09:35:47.510259Z",
+    "id": "2fed248b9f24a650cc093e91f78de9be507dd3f2eda6bb74e097b896912e590f",
+    "canonical_url": "https://www.l1.nl/112/3293567/fietsster-gewond-bij-botsing-met-auto-in-leudal",
+    "published_ts": null,
+    "source_type": "rss",
+    "clean_geo": "Een vrouw is vrijdagmiddag gewond geraakt bij een aanrijding op de Kanaalweg in Leudal. Ze werd op haar fiets geraakt door een afslaande auto. Zo laat een correspondent weten. Het zou gaan om een elektrische fiets. Het ongeval gebeurde rond 13:00 uur. Een automobilist zou rechtsaf zijn gegaan om de N280 richting Roermond op te rijden en daarbij werd de fietsster aangereden. Ambulance Een ambulance werd opgeroepen voor het ongeval. De politie onderzoekt hoe het ongeval heeft kunnen gebeuren. Hoe het nu met de fietsster gaat is niet bekend.",
+    "locations": [
+      "Leudal"
+    ],
+    "country": "NL",
+    "country_score": 1.0,
+    "country_evidence": [
+      [
+        "Leudal",
+        "NL"
+      ]
+    ],
+    "crime_prob": 0.6030084814007092,
+    "sme_probability": 0.6030084814007092,
+    "sector_info": {
+      "sector_code": "unknown",
+      "sector_name": "Unclassified"
+    },
+    "companies_with_sectors": [
+      {
+        "company_name": "Roermond",
+        "sector_code": "unknown",
+        "sector_name": "Unclassified",
+        "is_victim": true
+      }
+    ],
+    "all_sectors_in_article": []
   }
 }
